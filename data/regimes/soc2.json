@@ -26,7 +26,7 @@
    "feature": "Finds your records of information and data quality checks in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc2_1.status}, with {walk.rows.soc2_cc2_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc2_1.status}; lines cited and read back from the files: {walk.rows.soc2_cc2_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -71,7 +71,7 @@
    "feature": "Finds your risk register and risk assessment in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc3_2.status}, with {walk.rows.soc2_cc3_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc3_2.status}; lines cited and read back from the files: {walk.rows.soc2_cc3_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -115,7 +115,7 @@
    "feature": "Finds your internal audits and control testing in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc4_1.status}, with {walk.rows.soc2_cc4_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc4_1.status}; lines cited and read back from the files: {walk.rows.soc2_cc4_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -160,7 +160,7 @@
    "feature": "Finds your policies and the procedures that put them into action in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc5_3.status}, with {walk.rows.soc2_cc5_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc5_3.status}; lines cited and read back from the files: {walk.rows.soc2_cc5_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -204,7 +204,7 @@
    "feature": "Finds your access control rules and authentication measures in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_1.status}, with {walk.rows.soc2_cc6_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_1.status}; lines cited and read back from the files: {walk.rows.soc2_cc6_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -249,7 +249,7 @@
    "feature": "Finds your joiner process: how access is requested and approved in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_2.status}, with {walk.rows.soc2_cc6_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_2.status}; lines cited and read back from the files: {walk.rows.soc2_cc6_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -294,7 +294,7 @@
    "feature": "Finds your access reviews and removals in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_3.status}, with {walk.rows.soc2_cc6_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_3.status}; lines cited and read back from the files: {walk.rows.soc2_cc6_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -339,7 +339,7 @@
    "feature": "Nothing you load is transmitted anywhere: no file and no request body leaves the device. Finds your own transmission controls, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_7.status}, with {walk.rows.soc2_cc6_7.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_7.status}; lines cited and read back from the files: {walk.rows.soc2_cc6_7.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -435,7 +435,7 @@
    "feature": "Finds your incident register and triage in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_3.status}, with {walk.rows.soc2_cc7_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_3.status}; lines cited and read back from the files: {walk.rows.soc2_cc7_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -480,7 +480,7 @@
    "feature": "Finds your incident response plan and its lessons learned in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_4.status}, with {walk.rows.soc2_cc7_4.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_4.status}; lines cited and read back from the files: {walk.rows.soc2_cc7_4.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -525,7 +525,7 @@
    "feature": "Finds your change management procedure and change records in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc8_1.status}, with {walk.rows.soc2_cc8_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc8_1.status}; lines cited and read back from the files: {walk.rows.soc2_cc8_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -570,7 +570,7 @@
    "feature": "Finds your supplier register and vendor assessments in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc9_2.status}, with {walk.rows.soc2_cc9_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc9_2.status}; lines cited and read back from the files: {walk.rows.soc2_cc9_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -615,7 +615,7 @@
    "feature": "Finds your data classification scheme in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_c1_1.status}, with {walk.rows.soc2_c1_1.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_c1_1.status}; lines cited: {walk.rows.soc2_c1_1.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -704,7 +704,7 @@
    "feature": "Finds your validation and reconciliation controls over processing in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.soc2_pi1_3.status}, with {walk.rows.soc2_pi1_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_pi1_3.status}; lines cited and read back from the files: {walk.rows.soc2_pi1_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {

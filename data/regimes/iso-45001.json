@@ -29,7 +29,7 @@
    "feature": "Finds your health and safety policy and its approval in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; the clause is judged by your auditor",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c5_2.status}, with {walk.rows.i45001_c5_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c5_2.status}; lines cited and read back from the files: {walk.rows.i45001_c5_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -75,7 +75,7 @@
    },
    "feature": "Finds records of consulting workers: committee minutes and representatives in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c5_4.status}, with {walk.rows.i45001_c5_4.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c5_4.status}; lines cited: {walk.rows.i45001_c5_4.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -122,7 +122,7 @@
    },
    "feature": "Finds your hazard register and the risk assessments behind it in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c6_1_2.status}, with {walk.rows.i45001_c6_1_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c6_1_2.status}; lines cited and read back from the files: {walk.rows.i45001_c6_1_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -170,7 +170,7 @@
    },
    "feature": "Finds your register of the legal requirements that bear on health and safety in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c6_1_3.status}, with {walk.rows.i45001_c6_1_3.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c6_1_3.status}; lines cited: {walk.rows.i45001_c6_1_3.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -217,7 +217,7 @@
    },
    "feature": "Finds health and safety training and competence records in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c7_2.status}, with {walk.rows.i45001_c7_2.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c7_2.status}; lines cited: {walk.rows.i45001_c7_2.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -264,7 +264,7 @@
    },
    "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c7_5_3.status}, with {walk.rows.i45001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c7_5_3.status}; lines cited and read back from the files: {walk.rows.i45001_c7_5_3.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -321,7 +321,7 @@
    },
    "feature": "Finds how hazards are removed or reduced: the order of controls you apply in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c8_1_2.status}, with {walk.rows.i45001_c8_1_2.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c8_1_2.status}; lines cited: {walk.rows.i45001_c8_1_2.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -368,7 +368,7 @@
    },
    "feature": "Finds your emergency procedure: evacuation, first aid and who is responsible in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c8_2.status}, with {walk.rows.i45001_c8_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c8_2.status}; lines cited and read back from the files: {walk.rows.i45001_c8_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -416,7 +416,7 @@
    },
    "feature": "Finds your evaluation of compliance with legal and other requirements in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c9_1_2.status}, with {walk.rows.i45001_c9_1_2.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c9_1_2.status}; lines cited: {walk.rows.i45001_c9_1_2.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -463,7 +463,7 @@
    },
    "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c9_2.status}, with {walk.rows.i45001_c9_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c9_2.status}; lines cited and read back from the files: {walk.rows.i45001_c9_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -510,7 +510,7 @@
    },
    "feature": "Finds your accident book and incident investigations, with the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i45001_c10_2.status}, with {walk.rows.i45001_c10_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c10_2.status}; lines cited and read back from the files: {walk.rows.i45001_c10_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {

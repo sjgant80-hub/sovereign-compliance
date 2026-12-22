@@ -32,7 +32,7 @@
    "feature": "Finds your retention schedule and retention periods in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the retention records you hold; the periods are yours to set",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_1_e.status}, with {walk.rows.ukdp_a5_1_e.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_1_e.status}; lines cited and read back from the files: {walk.rows.ukdp_a5_1_e.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -75,7 +75,7 @@
    },
    "feature": "Nothing leaves the device and no supplier holds a copy of what you load. Finds your own security measures in the files you load, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_1_f.status}, with {walk.rows.ukdp_a5_1_f.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_1_f.status}; lines cited and read back from the files: {walk.rows.ukdp_a5_1_f.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -129,7 +129,7 @@
    "feature": "The receipt is the accountability record: every mapping, every refusal and every sign-off in a hash chain that anyone holding your files can run again.",
    "scope": "the tool's part of your accountability record",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_2.status}, with {walk.rows.ukdp_a5_2.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_2.status}; lines cited and read back from the files: {walk.rows.ukdp_a5_2.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -182,7 +182,7 @@
    },
    "feature": "Finds your data protection policy and the measures it names in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a24_1.status}, with {walk.rows.ukdp_a24_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a24_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a24_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -223,7 +223,7 @@
    },
    "feature": "Minimisation is the architecture here, not a setting: the engine runs where your files already are. Nothing leaves the device and no supplier holds a copy of what you load.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a25_1.status}, with {walk.rows.ukdp_a25_1.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a25_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a25_1.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -275,7 +275,7 @@
    },
    "feature": "No one processes your files for you here: the kernel runs on your device, so the review engages no processor. Finds your own processor agreements, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a28_1.status}, with {walk.rows.ukdp_a28_1.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a28_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a28_1.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -327,7 +327,7 @@
    },
    "feature": "Finds your record of processing activities in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a30_1.status}, with {walk.rows.ukdp_a30_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a30_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a30_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -369,7 +369,7 @@
    },
    "feature": "Two measures, built in: processing that never leaves the device, and a hash-chained receipt in which a changed entry breaks every hash after it. Finds your own security measures, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a32_1.status}, with {walk.rows.ukdp_a32_1.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a32_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a32_1.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -422,7 +422,7 @@
    },
    "feature": "Finds your breach notification procedure and the 72-hour clock in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a33_1.status}, with {walk.rows.ukdp_a33_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a33_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a33_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -465,7 +465,7 @@
    "feature": "Finds your data protection impact assessments in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the assessment is yours to make; the console finds that it was made",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a35_1.status}, with {walk.rows.ukdp_a35_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a35_1.status}; lines cited and read back from the files: {walk.rows.ukdp_a35_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -562,7 +562,7 @@
    "feature": "Finds your appropriate policy document in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "applies where special category or criminal offence data is processed on a Schedule 1 condition",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_sch1_apd.status}, with {walk.rows.ukdp_sch1_apd.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_sch1_apd.status}; lines cited: {walk.rows.ukdp_sch1_apd.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -608,7 +608,7 @@
    "feature": "That is this console's design: it runs in your browser, on the machine that already holds the files. Finds where your own AI systems are hosted, or refuses.",
    "scope": "the ICO's AI guidance as published; the ICO has it under review after the Data (Use and Access) Act",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_local.status}, with {walk.rows.ukdp_ico_local.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_local.status}; lines cited and read back from the files: {walk.rows.ukdp_ico_local.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -661,7 +661,7 @@
    "feature": "Finds your DPIA for each AI system that touches personal data in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the ICO's AI guidance as published, under ICO review; the assessment itself is yours to make",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_dpia.status}, with {walk.rows.ukdp_ico_dpia.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_dpia.status}; lines cited and read back from the files: {walk.rows.ukdp_ico_dpia.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -703,7 +703,7 @@
    "feature": "The code is not a black box you rent: it is MIT-licensed, the review kernel is pinned byte for byte to the gated product, and every kernel is mutation-gated before it ships. Finds your own supplier assessments, or refuses.",
    "scope": "the ICO's AI guidance as published, under ICO review",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_supply.status}, with {walk.rows.ukdp_ico_supply.cites} cited lines read back from the files; mutation gate {gates.killed}/{gates.total}, {vendor.count} kernel files byte-identical to the live product",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_supply.status}; lines cited and read back from the files: {walk.rows.ukdp_ico_supply.cites}; mutation gate {gates.killed}/{gates.total}, {vendor.count} kernel files byte-identical to the live product",
     "href": "data/gates.json",
     "checks": [
      {
@@ -755,7 +755,7 @@
    },
    "feature": "Finds your documented processing activities in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_docs.status}, with {walk.rows.ukdp_ico_docs.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_docs.status}; lines cited and read back from the files: {walk.rows.ukdp_ico_docs.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -797,7 +797,7 @@
    },
    "feature": "Finds your breach register in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_breach.status}, with {walk.rows.ukdp_ico_breach.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_breach.status}; lines cited and read back from the files: {walk.rows.ukdp_ico_breach.cites}",
     "href": "data/walk.json",
     "checks": [
      {

@@ -29,7 +29,7 @@
    "feature": "Finds written quality objectives and the plan to reach them in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; the clause is judged by your auditor",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c6_2.status}, with {walk.rows.i9001_c6_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c6_2.status}; lines cited and read back from the files: {walk.rows.i9001_c6_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -120,7 +120,7 @@
    },
    "feature": "Finds training and competence records: who is trained, and to what in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_2.status}, with {walk.rows.i9001_c7_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_2.status}; lines cited and read back from the files: {walk.rows.i9001_c7_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -168,7 +168,7 @@
    },
    "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_5_3.status}, with {walk.rows.i9001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_5_3.status}; lines cited and read back from the files: {walk.rows.i9001_c7_5_3.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -225,7 +225,7 @@
    },
    "feature": "Finds your process controls: how work is planned, checked and released in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_1.status}, with {walk.rows.i9001_c8_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_1.status}; lines cited and read back from the files: {walk.rows.i9001_c8_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -273,7 +273,7 @@
    },
    "feature": "Finds your supplier register and the checks made on each supplier in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_4.status}, with {walk.rows.i9001_c8_4.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_4.status}; lines cited and read back from the files: {walk.rows.i9001_c8_4.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -320,7 +320,7 @@
    },
    "feature": "Looks for your identification and traceability records: version identifiers and lineage. The receipt names every document by hash. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_5_2.status}, with {walk.rows.i9001_c8_5_2.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_5_2.status}; lines cited and read back from the files: {walk.rows.i9001_c8_5_2.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -376,7 +376,7 @@
    },
    "feature": "Finds your record of nonconforming outputs and what was done about each in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_7.status}, with {walk.rows.i9001_c8_7.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_7.status}; lines cited: {walk.rows.i9001_c8_7.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -465,7 +465,7 @@
    },
    "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_2.status}, with {walk.rows.i9001_c9_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_2.status}; lines cited and read back from the files: {walk.rows.i9001_c9_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -512,7 +512,7 @@
    },
    "feature": "Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_3.status}, with {walk.rows.i9001_c9_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_3.status}; lines cited and read back from the files: {walk.rows.i9001_c9_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -558,7 +558,7 @@
    },
    "feature": "Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i9001_c10_2.status}, with {walk.rows.i9001_c10_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c10_2.status}; lines cited and read back from the files: {walk.rows.i9001_c10_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {

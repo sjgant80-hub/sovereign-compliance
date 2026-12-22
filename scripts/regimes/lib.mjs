@@ -19,8 +19,8 @@ const KINDS = {
   gate: { text: 'mutation gate {gates.killed}/{gates.total}, {vendor.count} kernel files byte-identical to the live product', checks: [{ artifact: 'gates', path: 'clean', expect: true }, { artifact: 'vendor', path: 'count', min: 1 }], href: 'data/gates.json' },
 };
 const TRUTH = {
-  evidenced: (id) => ({ text: `on the live walk's sample set it came out {walk.rows.${id}.status}, with {walk.rows.${id}.cites} cited lines read back from the files`, checks: [{ artifact: 'walk', path: `rows.${id}.status`, expect: 'evidenced' }, { artifact: 'walk', path: `rows.${id}.cites`, min: 1 }] }),
-  refused: (id) => ({ text: `on the live walk's sample set it came out {walk.rows.${id}.status}, with {walk.rows.${id}.cites} cited lines: no file there carries it`, checks: [{ artifact: 'walk', path: `rows.${id}.status`, expect: 'refused' }, { artifact: 'walk', path: `rows.${id}.cites`, expect: 0 }] }),
+  evidenced: (id) => ({ text: `on the live walk's sample set it came out {walk.rows.${id}.status}; lines cited and read back from the files: {walk.rows.${id}.cites}`, checks: [{ artifact: 'walk', path: `rows.${id}.status`, expect: 'evidenced' }, { artifact: 'walk', path: `rows.${id}.cites`, min: 1 }] }),
+  refused: (id) => ({ text: `on the live walk's sample set it came out {walk.rows.${id}.status}; lines cited: {walk.rows.${id}.cites}, because no file there carries it`, checks: [{ artifact: 'walk', path: `rows.${id}.status`, expect: 'refused' }, { artifact: 'walk', path: `rows.${id}.cites`, expect: 0 }] }),
   'to-a-person': (id) => ({ text: `on the live walk's sample set it came out {walk.rows.${id}.status}: the only line there does not stand as evidence, so a person decides`, checks: [{ artifact: 'walk', path: `rows.${id}.status`, expect: 'to-a-person' }] }),
 };
 

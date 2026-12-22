@@ -29,7 +29,7 @@
    "feature": "Finds the written scope of your AI management system: which AI systems and processes it covers in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; the clause is judged by your auditor",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c4_3.status}, with {walk.rows.i42001_c4_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c4_3.status}; lines cited and read back from the files: {walk.rows.i42001_c4_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -77,7 +77,7 @@
    },
    "feature": "Finds your AI policy, approved by top management, and who it binds in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c5_2.status}, with {walk.rows.i42001_c5_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c5_2.status}; lines cited and read back from the files: {walk.rows.i42001_c5_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -124,7 +124,7 @@
    },
    "feature": "Finds named roles, responsibilities and the authority to sign off AI systems. Human oversight is the sign-off: the receipt names who decided in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c5_3.status}, with {walk.rows.i42001_c5_3.cites} cited lines read back from the files; {walk.signoff.signoffs} reviewer sign-off chained onto it",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c5_3.status}; lines cited and read back from the files: {walk.rows.i42001_c5_3.cites}; {walk.signoff.signoffs} reviewer sign-off chained onto it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -180,7 +180,7 @@
    },
    "feature": "Finds a recorded AI risk assessment: the risks, their likelihood and impact, and who owns them in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_1_2.status}, with {walk.rows.i42001_c6_1_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_1_2.status}; lines cited and read back from the files: {walk.rows.i42001_c6_1_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -227,7 +227,7 @@
    },
    "feature": "Finds an impact assessment of each AI system on the people and groups it affects in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_1_4.status}, with {walk.rows.i42001_c6_1_4.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_1_4.status}; lines cited and read back from the files: {walk.rows.i42001_c6_1_4.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -275,7 +275,7 @@
    },
    "feature": "Finds written AI objectives and the plan to reach them in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_2.status}, with {walk.rows.i42001_c6_2.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_2.status}; lines cited: {walk.rows.i42001_c6_2.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -323,7 +323,7 @@
    "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "scope": "the lines your own records hold; the clause is judged by your auditor",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c7_5_3.status}, with {walk.rows.i42001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c7_5_3.status}; lines cited and read back from the files: {walk.rows.i42001_c7_5_3.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -380,7 +380,7 @@
    },
    "feature": "Finds the controls you apply when an AI system is built and released: release criteria, checks, approvals in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c8_1.status}, with {walk.rows.i42001_c8_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c8_1.status}; lines cited and read back from the files: {walk.rows.i42001_c8_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -428,7 +428,7 @@
    },
    "feature": "Finds how you monitor an AI system once it runs: performance measures and drift checks in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_1.status}, with {walk.rows.i42001_c9_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_1.status}; lines cited and read back from the files: {walk.rows.i42001_c9_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -476,7 +476,7 @@
    },
    "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_2.status}, with {walk.rows.i42001_c9_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_2.status}; lines cited and read back from the files: {walk.rows.i42001_c9_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -523,7 +523,7 @@
    },
    "feature": "Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_3.status}, with {walk.rows.i42001_c9_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_3.status}; lines cited and read back from the files: {walk.rows.i42001_c9_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -569,7 +569,7 @@
    },
    "feature": "Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i42001_c10_2.status}, with {walk.rows.i42001_c10_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c10_2.status}; lines cited and read back from the files: {walk.rows.i42001_c10_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {

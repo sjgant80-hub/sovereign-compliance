@@ -1,6 +1,6 @@
 {
- "url": "http://127.0.0.1:8827/index.html",
- "origin": "http://127.0.0.1:8827",
+ "url": "https://sjgant80-hub.github.io/sovereign-compliance/",
+ "origin": "https://sjgant80-hub.github.io",
  "at": "2026-12-22",
  "regimes": [
   {
@@ -35,7 +35,7 @@
   }
  ],
  "files": 35,
- "mapMs": 454,
+ "mapMs": 872,
  "rows": {
   "i42001_c4_3": {
    "status": "evidenced",

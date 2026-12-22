@@ -29,7 +29,7 @@
    "feature": "Finds your information security risk assessment and risk register: the risks, likelihood, impact and owner in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; the clause is judged by your auditor",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_c6_1_2.status}, with {walk.rows.i27001_c6_1_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_c6_1_2.status}; lines cited and read back from the files: {walk.rows.i27001_c6_1_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -76,7 +76,7 @@
    },
    "feature": "Finds your risk treatment plan and statement of applicability in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_c6_1_3.status}, with {walk.rows.i27001_c6_1_3.cites} cited lines: no file there carries it",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_c6_1_3.status}; lines cited: {walk.rows.i27001_c6_1_3.cites}, because no file there carries it",
     "href": "data/walk.json",
     "checks": [
      {
@@ -123,7 +123,7 @@
    },
    "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_c7_5_3.status}, with {walk.rows.i27001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_c7_5_3.status}; lines cited and read back from the files: {walk.rows.i27001_c7_5_3.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
@@ -180,7 +180,7 @@
    },
    "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_c9_2.status}, with {walk.rows.i27001_c9_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_c9_2.status}; lines cited and read back from the files: {walk.rows.i27001_c9_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -227,7 +227,7 @@
    },
    "feature": "Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_c9_3.status}, with {walk.rows.i27001_c9_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_c9_3.status}; lines cited and read back from the files: {walk.rows.i27001_c9_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -273,7 +273,7 @@
    },
    "feature": "Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_c10_2.status}, with {walk.rows.i27001_c10_2.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_c10_2.status}; lines cited and read back from the files: {walk.rows.i27001_c10_2.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -324,7 +324,7 @@
    "feature": "Finds your information security policy, its approval and its review in the files you load: it quotes the document, page and line, or refuses.",
    "scope": "the lines your own records hold; the clause is judged by your auditor",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_1.status}, with {walk.rows.i27001_a5_1.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_1.status}; lines cited and read back from the files: {walk.rows.i27001_a5_1.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -374,7 +374,7 @@
    },
    "feature": "Finds your access control rules and procedure: who may reach what, and how it is granted and removed in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_15.status}, with {walk.rows.i27001_a5_15.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_15.status}; lines cited and read back from the files: {walk.rows.i27001_a5_15.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -424,7 +424,7 @@
    },
    "feature": "Finds your supplier register and the security assessment kept for each supplier in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_19.status}, with {walk.rows.i27001_a5_19.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_19.status}; lines cited and read back from the files: {walk.rows.i27001_a5_19.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -474,7 +474,7 @@
    },
    "feature": "This console is the control: nothing is uploaded and no cloud service holds your evidence. Looks for your own cloud services record, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_23.status}, with {walk.rows.i27001_a5_23.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_23.status}; lines cited and read back from the files: {walk.rows.i27001_a5_23.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -534,7 +534,7 @@
    },
    "feature": "Finds your incident response procedure and incident register in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_24.status}, with {walk.rows.i27001_a5_24.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_24.status}; lines cited and read back from the files: {walk.rows.i27001_a5_24.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -584,7 +584,7 @@
    },
    "feature": "This console is the control for your evidence: it is read on your device and nothing leaves it. Looks for your own privacy and PII protection records, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_34.status}, with {walk.rows.i27001_a5_34.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a5_34.status}; lines cited and read back from the files: {walk.rows.i27001_a5_34.cites}; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -645,7 +645,7 @@
    },
    "feature": "Finds your awareness training register: who was trained, and when in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a6_3.status}, with {walk.rows.i27001_a6_3.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a6_3.status}; lines cited and read back from the files: {walk.rows.i27001_a6_3.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -695,7 +695,7 @@
    },
    "feature": "Finds your vulnerability scans and patching records in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_8.status}, with {walk.rows.i27001_a8_8.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_8.status}; lines cited and read back from the files: {walk.rows.i27001_a8_8.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -746,7 +746,7 @@
    },
    "feature": "This console is the control for your evidence: no upload, no request carries a body. Looks for your own data leakage prevention records, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_12.status}, with {walk.rows.i27001_a8_12.cites} cited lines: no file there carries it; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_12.status}; lines cited: {walk.rows.i27001_a8_12.cites}, because no file there carries it; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
     "href": "data/walk.json",
     "checks": [
      {
@@ -806,7 +806,7 @@
    },
    "feature": "Finds your backup schedule and restore tests in the files you load: it quotes the document, page and line, or refuses.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_13.status}, with {walk.rows.i27001_a8_13.cites} cited lines read back from the files",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_13.status}; lines cited and read back from the files: {walk.rows.i27001_a8_13.cites}",
     "href": "data/walk.json",
     "checks": [
      {
@@ -856,7 +856,7 @@
    },
    "feature": "Looks for your logging procedure and log retention, and quotes the line or refuses. Its own record of every decision is a hash chain. Its receipt is hash-chained: change one entry and every hash after it breaks.",
    "proof": {
-    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_15.status}, with {walk.rows.i27001_a8_15.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "text": "on the live walk's sample set it came out {walk.rows.i27001_a8_15.status}; lines cited and read back from the files: {walk.rows.i27001_a8_15.cites}; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
     "href": "data/walk.json",
     "checks": [
      {
