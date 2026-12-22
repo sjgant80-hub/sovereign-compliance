@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 1360 >>
+stream
+BT /F1 10.5 Tf 14 TL 56 780 Td (Northwind Analytics Ltd) Tj T* (AI Governance Policy) Tj T* (Document ID: POL-004 | Version 1.4 | Controlled document) Tj T* (Approved by: the Board. Review: every year.) Tj T* () Tj T* (1. Scope) Tj T* (This AI governance policy sets the scope of the AI management system: it covers every AI system Northwind Analytics builds, buys or uses.) Tj T* (The churn scoring model and the support triage assistant are the AI systems in scope today.) Tj T* () Tj T* (2. Principles) Tj T* (Northwind builds AI that is fair, explainable, safe and accountable to the people it affects.) Tj T* () Tj T* (3. Roles and responsibilities) Tj T* (The AI governance board oversees every AI system. The accountable owner of each system signs it off before release.) Tj T* (A named reviewer provides human oversight and can overrule any model output.) Tj T* () Tj T* (4. Assessment before deployment) Tj T* (An AI risk assessment is completed for each AI system before it is deployed and repeated every year.) Tj T* (An AI system impact assessment records who is affected and how.) Tj T* () Tj T* (5. Operation) Tj T* (Performance monitoring covers accuracy, drift and complaints. Releases follow the release criteria in the model card.) Tj T* () Tj T* (6. Review) Tj T* (The AI governance board reports to management review each quarter.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000001624 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1750
+%%EOF

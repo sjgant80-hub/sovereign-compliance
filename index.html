@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sovereign Compliance</title>
+<meta name="description" content="A compliance tool that refuses to mark a control met without proof. Load your own policies, logs and registers; every obligation in ISO/IEC 42001, ISO/IEC 27001, ISO 9001, ISO 45001, UK GDPR and SOC 2 is mapped to the line that evidences it, or refused. You sign; the auditor re-runs it. Nothing leaves your device.">
+<meta name="theme-color" content="#02070c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/* house.css — the AI Native house standard: one token sheet, one kit. Every page is built from these and nothing else.
+   HERO · RECEIPTS · THE STACK · THE GLASS · HONEST EXPANDER. The law of the page: the loudest true number leads, every
+   caveat waits behind a click, and no section is prose. Fonts are the house's three faces, served from the page. */
+@font-face{font-family:'Fraunces';src:url('vendor/fonts/fraunces/files/fraunces-latin-full-italic.woff2') format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('vendor/fonts/fraunces/files/fraunces-latin-full-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url('vendor/fonts/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('vendor/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2') format('woff2');font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;--bg:#02070c;--bg2:#060e18;--panel:#081320;--ink:#e9f2f6;--soft:#aebecb;--muted:#6f8698;--cyan:#49e8c8;--cyan-dim:#1f6a60;--gold:#ffcf6a;--red:#ff6b6b;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.055);--display:'Fraunces',Georgia,serif;--sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--gut:max(20px,env(safe-area-inset-left,0px));--gutr:max(20px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{line-height:1.5;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
+.mono{font-family:var(--mono)}
+em{font-style:italic;font-family:var(--display);font-weight:600}
+code{font:500 .88em var(--mono);color:var(--cyan);overflow-wrap:anywhere}
+.pass{color:var(--cyan)}.fail{color:var(--red)}.pend{color:var(--gold)}.dim{color:var(--muted)}
+
+/* HERO: the crystal behind the headline */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(120% 90% at 70% 18%,#0a1826 0%,var(--bg) 58%)}
+#crystal{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(2,7,12,.78) 0%,rgba(2,7,12,.34) 46%,rgba(2,7,12,0) 70%),radial-gradient(130% 110% at 50% 42%,transparent 50%,rgba(2,6,12,.7) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:12vh;pointer-events:none}
+.hero .wrap>*{pointer-events:auto}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,9vw,104px);line-height:.98;letter-spacing:-.02em;margin:18px 0 0;text-wrap:balance;max-width:14ch}
+h1 em{color:var(--cyan)}
+.sub{font-size:clamp(16px,2.3vw,21px);color:var(--soft);max-width:46ch;margin:26px 0 0;line-height:1.55}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:13.5px;letter-spacing:.02em;padding:13px 20px;min-height:46px;border-radius:999px;text-decoration:none;transition:.18s ease;white-space:nowrap;cursor:pointer;border:1px solid transparent;background:none;color:var(--ink)}
+.btn.primary{background:var(--cyan);color:#021310;font-weight:700}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px var(--cyan)}
+.btn.ghost{border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.facet{position:absolute;z-index:3;left:var(--gut);bottom:22px;font:500 12px/1.5 var(--mono);color:var(--soft);max-width:min(560px,calc(100vw - 40px));min-height:18px;pointer-events:none}
+.facet b{color:var(--ink);font-weight:500}
+
+/* SECTIONS */
+section{position:relative;z-index:2}
+.pad{padding-block:clamp(72px,11vh,140px)}
+.alt{background:linear-gradient(180deg,var(--bg),#040b14);border-top:1px solid var(--line2)}
+.deep{background:var(--bg2);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.kline{font-family:var(--mono);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin:0 0 20px}
+.claim{font-family:var(--display);font-weight:400;font-size:clamp(30px,5.2vw,58px);line-height:1.05;letter-spacing:-.015em;text-wrap:balance;max-width:20ch;margin:0}
+.claim b{font-weight:600}
+.claim em{color:var(--cyan)}
+.lede{color:var(--soft);font-size:clamp(15px,1.9vw,18px);line-height:1.6;max-width:52ch;margin:26px 0 0}
+.lede b{color:var(--ink);font-weight:600}
+
+/* RECEIPTS: the number is the hero */
+/* a receipt's number is sized by its own column (cqi), so a long before→after never pushes a receipt off the page:
+   by default a number of up to 11 characters fits; a row of short numbers (7 or fewer) may be marked .loud */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:64px;border-top:1px solid var(--line);padding-top:48px}
+.stats.loud{--fit:21cqi}
+.stat{min-width:0;container-type:inline-size}
+.stat .n{font-family:var(--mono);font-weight:700;font-size:clamp(30px,4.2vw,56px);font-size:clamp(30px,var(--fit,14.2cqi),76px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.stat .n .was{color:var(--muted)}.stat .n .arrow{color:var(--cyan-dim);padding:0 .12em}.stat .n .now{color:var(--cyan)}.stat .n .bad{color:var(--red)}.stat .n .wait{color:var(--gold)}
+.stat .lab{color:var(--soft);font-size:14px;margin-top:16px;line-height:1.5;max-width:28ch}
+.stat .lab b{color:var(--ink);font-weight:600}
+.src{display:inline-block;font:500 11px/1 var(--mono);letter-spacing:.06em;color:var(--muted);text-decoration:none;margin-top:10px;border-bottom:1px dotted var(--muted);padding-bottom:2px}
+.src:hover{color:var(--cyan);border-color:var(--cyan)}
+.wins{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:42px}
+.win{border:1px solid var(--line2);border-radius:16px;padding:26px 22px;background:var(--panel)}
+.win .wn{font-family:var(--mono);font-weight:700;font-size:clamp(26px,3.6vw,42px);color:var(--cyan);letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.win .wn .of{color:var(--muted)}
+.win .wl{color:var(--soft);font-size:13px;margin-top:12px;line-height:1.5}
+
+/* CARDS */
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.acts.two{grid-template-columns:repeat(2,1fr)}
+.act{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel),#050c15);border:1px solid var(--line2);border-radius:18px;padding:28px 24px 24px;text-decoration:none;transition:.2s ease;overflow:hidden}
+a.act:hover,.act.lift:hover{border-color:var(--cyan);transform:translateY(-4px);box-shadow:0 24px 60px -34px #000}
+.act::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(73,232,200,.10),transparent 60%)}
+.act:hover::before{opacity:1}
+.act .num{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--muted)}
+.act h3{font-family:var(--display);font-weight:500;font-size:26px;letter-spacing:-.01em;margin:14px 0 0}
+.act p{color:var(--soft);font-size:14.5px;line-height:1.55;margin:10px 0 0;flex:1}
+.act .go{font-family:var(--mono);font-size:12.5px;color:var(--cyan);margin-top:18px;display:inline-flex;gap:7px;align-items:center}
+
+/* THE STACK: one line per layer */
+.stack{margin-top:44px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:#040b13}
+.srow{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;border-top:1px solid var(--line2);padding:16px 22px;transition:.16s}
+.srow:first-child{border-top:none}
+.srow:hover{background:#08141f}
+.srow .d{font-family:var(--mono);font-size:12px;color:var(--cyan);letter-spacing:.12em}
+.srow .nm{display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap;min-width:0}
+.srow .nm b{font-family:var(--display);font-weight:500;font-size:19px}
+.srow .nm span{color:var(--soft);font-size:14px;min-width:0;overflow-wrap:anywhere}
+.srow.red .d{color:var(--red)}.srow.gold .d{color:var(--gold)}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tag.off{color:var(--muted);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.spark{display:block;width:100%;max-width:520px;height:64px;margin:12px 0 0}
+.tag.cy{color:var(--cyan);border:1px solid rgba(73,232,200,.32)}
+.tag.gd{color:var(--gold);border:1px solid rgba(255,207,106,.34);animation:breathe 2.4s ease-in-out infinite}
+.tag.rd{color:var(--red);border:1px solid rgba(255,107,107,.4)}
+/* in a stack row the words are soft; a verdict tag keeps its own colour there, so a failure reads red */
+.srow .nm .tag.off{color:var(--muted)}.srow .nm .tag.cy{color:var(--cyan)}.srow .nm .tag.gd{color:var(--gold)}.srow .nm .tag.rd{color:var(--red)}
+@keyframes breathe{50%{opacity:.55}}
+
+/* THE GLASS: it runs here, on the visitor's own device */
+.glass{margin-top:44px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#07121d,#040b13);padding:26px 24px;box-shadow:0 30px 80px -50px #000,inset 0 1px 0 rgba(255,255,255,.04)}
+.glass h3{font-family:var(--display);font-weight:500;font-size:24px;margin:0 0 6px}
+.glass .hint{color:var(--soft);font-size:14px;margin:0 0 16px;max-width:60ch}
+.glass .out{font:500 13px/1.6 var(--mono);color:var(--soft);margin:14px 0 0;min-height:22px}
+.glass textarea,.glass input,.glass select{font:500 13px/1.5 var(--mono);color:var(--ink);background:rgba(2,7,12,.75);border:1px solid var(--line);border-radius:10px;padding:10px 12px;max-width:100%;min-height:42px}
+.glass textarea{width:100%;min-height:128px}
+.glass label{font:500 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:inline-flex;flex-direction:column;gap:5px}
+.row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{border:1px solid var(--line2);border-radius:14px;padding:14px 16px;background:rgba(2,7,12,.5);min-width:0}
+.box h4{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+pre{font:500 12.5px/1.55 var(--mono);color:var(--ink);margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.wall svg{width:100%;height:auto;display:block}
+.wall rect{cursor:pointer;transition:opacity .15s}
+.wall rect:hover{opacity:.7}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:500 11.5px/1.4 var(--mono);color:var(--muted)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* PROOF + THE HONEST EXPANDER */
+.proof{text-align:center}
+.proof .hl{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(38px,8vw,88px);line-height:1;letter-spacing:-.02em;margin:0}
+.proof .hl .a{color:var(--muted)}.proof .hl .b{color:var(--cyan)}
+.proof .sub2{color:var(--soft);margin:24px auto 0;max-width:42ch;font-size:16px}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.plink{font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:11px 18px;border-radius:999px;transition:.18s;min-height:44px;display:inline-flex;align-items:center}
+.plink:hover{border-color:var(--cyan);color:var(--cyan)}
+details.honest{max-width:680px;margin:22px auto 0;border:1px solid var(--line2);border-radius:14px;background:#040b13;text-align:left}
+details.honest:first-of-type{margin-top:52px}
+details.honest summary{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--muted);padding:16px 20px;cursor:pointer;list-style:none;min-height:48px}
+details.honest summary::-webkit-details-marker{display:none}
+details.honest summary::before{content:"+ ";color:var(--cyan)}
+details.honest[open] summary::before{content:"– "}
+details.honest .in{padding:0 20px 20px;color:var(--soft);font-size:14px;line-height:1.6}
+details.honest .in p{margin:0 0 10px}
+details.honest .in b{color:var(--ink)}
+details.honest .in a{color:var(--cyan)}
+
+footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-index:2}
+.frow{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:22px}
+.taglist{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.9;letter-spacing:.02em}
+.taglist span{color:var(--cyan)}
+.fnote{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:14px;letter-spacing:.02em;line-height:1.8}
+.fnote a{color:var(--soft)}
+
+/* MOTION */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.acts{grid-template-columns:repeat(2,1fr)}.wins{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.stats{grid-template-columns:1fr;gap:40px}.two{grid-template-columns:1fr}.hero-shade{background:linear-gradient(180deg,rgba(2,7,12,.2) 0%,rgba(2,7,12,.82) 62%)}.hero{align-items:flex-end}.hero .wrap{padding-block:9vh}}
+@media(max-width:680px){.acts,.acts.two{grid-template-columns:1fr}.srow{grid-template-columns:48px minmax(0,1fr);padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.tag.gd{animation:none}.btn,.act{transition:none}}
+</style>
+<style>
+/* the working console — built on the house tokens */
+.sc-wrap{max-width:var(--fit);margin:0 auto}
+.sc-lead{color:var(--muted);max-width:62ch}
+.sc-tabs{display:flex;gap:.5rem;margin:1.2rem 0 1rem;flex-wrap:wrap}
+.sc-tab{font:600 .95rem/1 var(--sans);color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.7rem 1.1rem;cursor:pointer}
+.sc-tab[aria-selected="true"]{color:var(--ink);border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan)}
+.sc-panel{border:1px solid var(--line);border-radius:1rem;background:linear-gradient(180deg,var(--panel),var(--bg2));padding:1.2rem}
+.sc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:760px){.sc-grid{grid-template-columns:1fr}}
+.sc-box{border:1px solid var(--line);border-radius:.8rem;background:var(--bg2);padding:1rem}
+.sc-box h3{margin:0 0 .5rem;font:600 1rem/1.2 var(--sans)}
+.sc-drop{border:1.5px dashed var(--line2);border-radius:.8rem;padding:1.2rem;text-align:center;color:var(--muted);transition:border-color .15s,background .15s}
+.sc-drop.over{border-color:var(--cyan);background:rgba(73,232,200,.06)}
+.sc-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.8rem 0}
+.sc-in{width:100%;font:0.95rem/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.6rem;margin:.3rem 0 .5rem}
+.sc-words{width:100%;min-height:5rem;resize:vertical;font:0.82rem/1.45 var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.6rem;padding:.7rem}
+.sc-file-btn{position:relative;overflow:hidden}
+.sc-file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}
+.sc-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}
+.sc-chip{font:500 .72rem/1 var(--mono);color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:.4rem;padding:.3rem .45rem}
+.sc-chip.read{border-color:rgba(73,232,200,.5)}.sc-chip.partial{border-color:var(--gold)}.sc-chip.unread{border-color:var(--red)}
+.sc-summary{margin:1rem 0;color:var(--ink)}
+.sc-find{border:1px solid var(--line);border-left:3px solid var(--line2);border-radius:.6rem;background:var(--bg2);padding:.9rem 1rem;margin:.7rem 0}
+.sc-find.rd{border-left-color:var(--red)}.sc-find.gd{border-left-color:var(--gold)}.sc-find.cy{border-left-color:var(--cyan)}
+.sc-find-head{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:.4rem}
+.sc-ob{margin:.2rem 0 .5rem;color:var(--muted);font-size:.9rem}
+.sc-cite{margin:.5rem 0;padding-left:.8rem;border-left:2px solid var(--line)}
+.sc-at{font:500 .74rem/1 var(--mono);color:var(--cyan-dim)}
+.sc-cite blockquote{margin:.3rem 0;font:0.9rem/1.5 var(--sans);color:var(--ink)}
+.sc-doubt{margin:.5rem 0;padding:.6rem .8rem;border:1px solid var(--gold);border-radius:.5rem;background:rgba(255,207,106,.05);font-size:.9rem}
+.sc-refused{margin:.5rem 0;padding:.6rem .8rem;border:1px solid var(--red);border-radius:.5rem;background:rgba(255,107,107,.05);font-size:.9rem}
+.sc-src{font:500 .74rem/1.4 var(--mono);color:var(--cyan-dim)}
+.sc-sign-wrap{margin-top:.7rem;padding-top:.6rem;border-top:1px dashed var(--line);display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.sc-sign{font:0.85rem/1 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.4rem;padding:.35rem .5rem}
+.sc-filter{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0}
+.sc-filter button{font:600 .8rem/1 var(--sans);color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;cursor:pointer}
+.sc-filter button[aria-pressed="true"]{color:var(--ink);border-color:var(--cyan)}
+.sc-reviewer-lab{font:600 .85rem/1.4 var(--sans);color:var(--muted);display:flex;gap:.5rem;align-items:center}
+#sc-reviewer{font:0.95rem/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.5rem .7rem;min-width:14rem}
+.sc-checks{list-style:none;padding:0;margin:.6rem 0}
+.sc-checks li{padding:.35rem 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.sc-checks li.ok::before{content:"✓ ";color:var(--cyan)}.sc-checks li.no::before{content:"✗ ";color:var(--red)}
+.sc-layers{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.3rem 0}
+@media(max-width:760px){.sc-layers{grid-template-columns:1fr}}
+.sc-layer{border:1px solid var(--line);border-radius:.8rem;background:linear-gradient(180deg,var(--panel),var(--bg2));padding:1.1rem}
+.sc-layer b{display:block;margin:.55rem 0 .3rem;font:600 1.1rem/1.2 var(--sans);color:var(--ink)}
+.sc-layer p{color:var(--muted);font-size:.92rem;margin:0}
+.sc-layer.fire{border-color:var(--gold);box-shadow:inset 0 0 0 1px rgba(255,207,106,.35)}
+.chip{display:inline-block;font:500 .74rem/1.2 var(--mono);color:var(--cyan);border:1px solid rgba(73,232,200,.45);border-radius:999px;padding:.22rem .6rem;margin:.15rem .2rem .15rem 0;text-decoration:none;white-space:nowrap;background:rgba(73,232,200,.06)}
+.chip:hover{border-color:var(--cyan)}
+.chip.law{color:var(--gold);border-color:rgba(255,207,106,.5);background:rgba(255,207,106,.06)}
+.lawline{font:600 1.02rem/1.5 var(--mono);color:var(--cyan);margin:.2rem 0 .8rem}
+.mx-group{border:1px solid var(--line);border-radius:.8rem;background:var(--bg2);margin:.7rem 0;overflow:hidden}
+.mx-group summary{cursor:pointer;padding:1rem 1.1rem;display:flex;gap:1rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap;font:600 1.05rem/1.3 var(--sans);color:var(--ink)}
+.mx-group[open] summary{border-bottom:1px solid var(--line)}
+.mx-count{font:500 .78rem/1 var(--mono);color:var(--cyan)}
+table.mx{width:100%;border-collapse:collapse;font-size:.9rem}
+table.mx th{text-align:left;font:600 .7rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:.7rem 1.1rem}
+table.mx td{vertical-align:top;padding:.9rem 1.1rem;border-top:1px solid var(--line);width:33.3%}
+table.mx td p{margin:0 0 .45rem;color:var(--ink)}
+table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;margin:.3rem 0}
+.mx-cite,.mx-src{font:500 .74rem/1.4 var(--mono);color:var(--cyan-dim)}
+.mx-scope{display:block;font:500 .74rem/1.4 var(--mono);color:var(--gold);margin-top:.3rem}
+.mx-ok{color:var(--cyan);font-weight:600}
+.mx-wait{color:var(--gold)}
+@media(max-width:760px){table.mx thead{display:none}table.mx tr{display:block;border-top:1px solid var(--line);padding:.5rem 0}table.mx td{display:block;width:auto;border-top:0;padding:.45rem 1.1rem}table.mx td::before{content:attr(data-h);display:block;font:600 .66rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}}
+.mx-exposure{list-style:none;padding:0;margin:.4rem 0 0}
+.mx-exposure li{border-left:3px solid var(--red);padding:.1rem 0 .1rem .9rem;margin:1rem 0}
+.mx-exposure p{margin:0 0 .3rem;color:var(--ink);font-weight:600}
+.mx-exposure q{display:block;color:var(--muted);font-size:.86rem;line-height:1.45;margin:.25rem 0}
+.sc-note{color:var(--muted);font-size:.86rem}
+.sc-form{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;max-width:40rem}
+@media(max-width:620px){.sc-form{grid-template-columns:1fr}}
+.sc-form label{display:block;font:600 .82rem/1.4 var(--sans);color:var(--muted)}
+.sc-form input,.sc-form textarea{width:100%;font:0.95rem/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.6rem;margin-top:.3rem}
+.sc-form .wide{grid-column:1/-1}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's sealed claims: cyan when it passed, red when it failed, gold while it is still being sealed."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">AI Native Solutions · Sovereign Compliance</p>
+    <h1>A compliance tool that <em>refuses</em> to mark a control met without proof.</h1>
+    <p class="sub">Load your own policies, logs and registers. Every obligation in ISO/IEC 42001, 27001, ISO 9001, 45001, UK GDPR and SOC 2 is mapped to the line that evidences it, or refused. You sign. The auditor re-runs it. Nothing leaves your device.</p>
+    <div class="cta"><a class="btn primary" href="#console">Map your evidence →</a><a class="btn ghost" href="#result">See the sealed proof</a></div>
+  </div>
+  <p class="facet" id="facet" aria-live="polite">Sealing now · the gold faces are its claims</p>
+</header>
+
+<section class="pad" id="console">
+  <div class="wrap sc-wrap">
+    <p class="kline reveal">The working console</p>
+    <h2 class="claim reveal">Your records. Your machine. <b>Evidenced or refused.</b></h2>
+    <p class="sc-lead reveal">Choose a standard, load your own policies, logs and registers, and the gated kernel maps each obligation to the line that evidences it, here in the browser. Where no line does, it refuses.</p>
+    <p class="sc-lead reveal">You sign each mapping. Then export the evidence pack and a receipt an auditor can run again.</p>
+
+    <div class="sc-tabs reveal" role="tablist" aria-label="Choose a workflow">
+      <button class="sc-tab" id="sc-tab-map" role="tab" aria-selected="true" type="button">Map my evidence</button>
+      <button class="sc-tab" id="sc-tab-verify" role="tab" aria-selected="false" type="button">Verify a pack (auditor)</button>
+    </div>
+
+    <div class="sc-panel reveal" id="sc-panel-map" role="tabpanel" aria-labelledby="sc-tab-map">
+      <div class="sc-grid">
+        <div class="sc-box">
+          <h3>1 · Choose the standard</h3>
+          <select class="sc-in" id="sc-regime" aria-label="The standard to map your evidence against"></select>
+          <p class="sc-note" id="sc-regime-note"></p>
+          <h3 style="margin-top:1rem">2 · Load your evidence</h3>
+          <div class="sc-drop" id="sc-drop">Drop files here (PDF, text, CSV, HTML, email), or:
+            <div class="sc-row" style="justify-content:center">
+              <span class="btn ghost sc-file-btn" role="button">Choose files<input id="sc-files" type="file" multiple aria-label="Choose evidence files to map"></span>
+              <span class="btn ghost sc-file-btn" role="button">Choose a folder<input id="sc-folder" type="file" webkitdirectory aria-label="Choose a folder of evidence to map"></span>
+            </div>
+          </div>
+          <div class="sc-row"><button class="btn primary" id="sc-sample" type="button">Load the sample evidence</button><button class="btn ghost" id="sc-reset" type="button">Clear</button></div>
+          <p class="sc-note" id="sc-filelist"></p>
+        </div>
+        <div class="sc-box">
+          <h3>3 · Your organisation</h3>
+          <label class="sc-note" for="sc-names">The names your records carry: your company, your systems. A file counts as your evidence only if it names one.</label>
+          <input class="sc-in" id="sc-names" type="text" autocomplete="organization" placeholder="Acme Ltd, Acme, Atlas platform" aria-label="Your organisation and system names, separated by commas">
+          <label class="sc-note" for="sc-words">Your own words for an obligation (optional): one line each, the reference, a colon, then words.</label>
+          <textarea class="sc-words" id="sc-words" spellcheck="false" placeholder="8.15: running list of every sign-in; 9.2: audit pack" aria-label="Your own words for an obligation, one line each"></textarea>
+          <p class="sc-note" id="sc-words-status"></p>
+        </div>
+      </div>
+      <div class="sc-row" style="margin-top:1rem"><button class="btn primary" id="sc-map" type="button">Map evidence on this device →</button><button class="btn ghost" id="sc-map-all" type="button">Map all six standards</button></div>
+      <p class="sc-summary" id="sc-summary"></p>
+      <div class="sc-filter" id="sc-filter" role="group" aria-label="Show obligations by answer"></div>
+      <div id="sc-results"></div>
+      <div class="sc-box" style="margin-top:1rem">
+        <h3>4 · Sign off, then export</h3>
+        <p class="sc-note">You make every call: agree, send to a person, or overturn, on any obligation above. Each decision is chained onto the receipt under your name. A gap with no document is acknowledged on a chain from the receipt's head.</p>
+        <p class="sc-note" id="sc-sign-status"></p>
+        <div class="sc-row"><label class="sc-reviewer-lab">Reviewer <input id="sc-reviewer" type="text" placeholder="your name" autocomplete="name" aria-label="Reviewer name for sign-off"></label></div>
+        <div class="sc-row">
+          <button class="btn primary" id="sc-export-pack" type="button" disabled>Download evidence pack</button>
+          <button class="btn primary" id="sc-export-report" type="button" disabled>Download audit report</button>
+          <button class="btn primary" id="sc-export-receipt" type="button" disabled>Download receipt</button>
+          <button class="btn ghost" id="sc-verify" type="button" disabled>Re-run the receipt here</button>
+          <button class="btn ghost" id="sc-copy" type="button" disabled>Copy summary</button>
+          <button class="btn ghost" id="sc-save" type="button" disabled>Save in this browser</button>
+        </div>
+        <p class="sc-note" id="sc-export-status">The machine record is clock-free: the same files and words give the byte-identical receipt, so anyone holding your files can map again and compare.</p>
+        <ul class="sc-checks" id="sc-check-list"></ul>
+      </div>
+    </div>
+
+    <div class="sc-panel reveal" id="sc-panel-verify" role="tabpanel" aria-labelledby="sc-tab-verify" hidden>
+      <p class="sc-note">For the auditor. Load the evidence files you were given, then the evidence pack and the receipt. The page re-runs the chain, reads every citation back from the files, and re-derives every obligation from the receipt. Nothing is uploaded.</p>
+      <div class="sc-grid">
+        <div class="sc-box">
+          <h3>The evidence files</h3>
+          <div class="sc-row">
+            <span class="btn ghost sc-file-btn" role="button">Choose files<input id="sc-v-files" type="file" multiple aria-label="Choose the evidence files the pack was made from"></span>
+            <span class="btn ghost sc-file-btn" role="button">Choose a folder<input id="sc-v-folder" type="file" webkitdirectory aria-label="Choose the folder of evidence files the pack was made from"></span>
+          </div>
+          <p class="sc-note" id="sc-v-filelist"></p>
+        </div>
+        <div class="sc-box">
+          <h3>The pack and the receipt</h3>
+          <div class="sc-row"><span class="btn ghost sc-file-btn" role="button">Choose the two JSON files<input id="sc-v-json" type="file" multiple accept=".json,application/json" aria-label="Choose the evidence pack and the receipt"></span></div>
+          <p class="sc-note" id="sc-v-jsonlist"></p>
+        </div>
+      </div>
+      <div class="sc-row"><button class="btn primary" id="sc-v-run" type="button">Re-run the pack →</button><button class="btn ghost" id="sc-v-sample" type="button">Use the sample pack</button></div>
+      <p class="sc-summary" id="sc-v-summary"></p>
+      <ul class="sc-checks" id="sc-v-out"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="result">
+  <div class="wrap">
+    <p class="kline reveal">The result, sealed</p>
+    <h2 class="claim reveal">One sealed run. <b>Every number re-derived in your browser.</b></h2>
+    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. <span class="tag gd">sealing now</span></div></div></div>
+  </div>
+</section>
+
+<section class="pad" id="claims">
+  <div class="wrap">
+    <p class="kline reveal">The claims, written down first</p>
+    <h2 class="claim reveal">Nine claims, their pass marks fixed <b>before the run.</b></h2>
+    <div class="stack reveal" id="claimStack"><div class="srow gold"><div class="d">S1</div><div class="nm"><b>The working tool is real and sovereign</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S2</div><div class="nm"><b>The engine is imported, not rebuilt</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S3</div><div class="nm"><b>Every number on the page is sourced</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S4</div><div class="nm"><b>The mapping finds what is planted and refuses what is not</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S5</div><div class="nm"><b>Records written in other words are found</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S6</div><div class="nm"><b>An auditor can re-run the pack</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S7</div><div class="nm"><b>No customer data is captured</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S8</div><div class="nm"><b>The page passes the page law</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">S9</div><div class="nm"><b>Every compliance row is proven on the record</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div></div>
+  </div>
+</section>
+
+<section class="pad alt" id="reds">
+  <div class="wrap">
+    <p class="kline reveal">Where it is weak, in the open</p>
+    <h2 class="hl reveal"><span class="a">We show the reds.</span><br><span class="b">We don't hide them.</span></h2>
+    <p class="reveal" id="redLine"><span class="tag gd">sealing now</span></p>
+    <p class="reveal"><span class="tag gd">unfinished</span> The ISO standards are sold, not published. Each ISO row is paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
+    <p class="reveal"><span class="tag gd">unfinished</span> ISO 9001:2026 supersedes ISO 9001:2015. This build maps the 2015 clauses; the 2026 clause list becomes one more data file.</p>
+  </div>
+</section>
+
+<section class="pad proof" id="glass">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Judge the run again.</span></h2>
+    <p class="sub2 reveal">Your browser reads the recorded run and rules on every one of the nine claims with the same gated code that sealed them.</p>
+    <div class="glass reveal" style="text-align:left"><h3>Judge the run in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Judge it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <details class="honest reveal"><summary>What this does, and what it leaves to a person</summary><div class="in">
+      <p><b>One sealed run is one sealed run.</b> It is measured on the sample evidence set. It says nothing about files it has not seen.</p>
+      <p><b>Evidence found is not a control met.</b> The console finds the lines of your records that carry the words an auditor looks for. You sign each mapping; your auditor judges whether it satisfies the clause.</p>
+      <p><b>A failed claim stays.</b> The open red above is kept on this page, run after run.</p>
+      <p><b>A refusal is an answer.</b> Where no line of your records carries an obligation's words, the console says "no evidence found" and invents nothing.</p>
+      <p><b>No certificate is issued.</b> A certificate comes from an accredited body's audit, and a SOC 2 report from a CPA firm's. This produces the evidence those audits ask for.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works: why a cleverer model still cannot mark a control met without proof</p>
+    <h2 class="claim reveal">Three separate authorities. <b>The intelligence never writes the verdict.</b></h2>
+    <div class="sc-layers reveal">
+      <div class="sc-layer"><span class="tag cy">1 · proposes</span><b>Intelligence</b><p>Today the proposer matches the words of each standard's list in your records. A meaning layer, the-weave, is the next proposer. It can be clever and it can be wrong.</p></div>
+      <div class="sc-layer fire"><span class="tag gd">2 · verifies: the firewall</span><b>Evidence</b><p>The gated kernel checks that every citation exists, that the cited line holds the obligation's word and does not deny it, and refuses the unsupported.</p></div>
+      <div class="sc-layer"><span class="tag cy">3 · decides</span><b>Authority</b><p>The compliance officer signs the mapping or sends it to a person. The receipt records who decided.</p></div>
+    </div>
+    <p class="reveal">Traced on one real file: a customer questionnaire in the sample says "We do not operate a SIEM". The proposer matched the words of the monitoring obligation.</p>
+    <p class="reveal">The kernel read the line and saw the denial. It cannot stand as evidence, so the obligation goes to a person instead of turning green.</p>
+  </div>
+</section>
+
+<section class="pad alt" id="law">
+  <div class="wrap">
+    <p class="kline reveal">The standards it answers</p>
+    <h2 class="claim reveal">Every obligation. The feature that answers it. <b>The proof you can check.</b></h2>
+    <p class="lawline reveal" id="lawline">86 obligations · 8 regimes · 0 proven on the record · 86 unbacked</p>
+    <p class="sc-lead reveal">Each row quotes its primary source: a clause number and title for ISO, a short fragment for SOC 2, the words of the law for the UK. A row whose citation fails that check is withheld from this page.</p>
+    <p class="sc-lead reveal">ISO standards are sold, not published. Those rows are paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
+    <div id="matrix"><details class="mx-group"><summary><b>ISO/IEC 42001:2023 — AI management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)</b><span class="mx-count">0 of 12 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>4 Context of the organization → Determining the scope of the AI management system (clause 4.3).</p><q>4 Context of the organization</q> <q>4.3 Determining the scope of the AI management system</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 4.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds the written scope of your AI management system: which AI systems and processes it covers in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; the clause is judged by your auditor</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>5 Leadership → AI policy (clause 5.2).</p><q>5 Leadership</q> <q>5.2 AI policy</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 5.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your AI policy, approved by top management, and who it binds in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>5 Leadership → Roles, responsibilities and authorities (clause 5.3).</p><q>5 Leadership</q> <q>5.3 Roles, responsibilities and authorities</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 5.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds named roles, responsibilities and the authority to sign off AI systems. Human oversight is the sign-off: the receipt names who decided in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>6 Planning → AI risk assessment (clause 6.1.2).</p><q>6 Planning</q> <q>6.1.2 AI risk assessment</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 6.1.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds a recorded AI risk assessment: the risks, their likelihood and impact, and who owns them in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>6 Planning → AI system impact assessment (clause 6.1.4).</p><q>6 Planning</q> <q>6.1.4 AI system impact assessment</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 6.1.4, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds an impact assessment of each AI system on the people and groups it affects in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>6 Planning → AI objectives and planning to achieve them (clause 6.2).</p><q>6 Planning</q> <q>6.2 AI objectives and planning to achieve them</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 6.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds written AI objectives and the plan to reach them in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Control of documented information (clause 7.5.3).</p><q>7 Support</q> <q>7.5.3 Control of documented information</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 7.5.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p><span class="mx-scope">Scope: the lines your own records hold; the clause is judged by your auditor</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Operational planning and control (clause 8.1).</p><q>8 Operation</q> <q>8.1 Operational planning and control</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 8.1, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds the controls you apply when an AI system is built and released: release criteria, checks, approvals in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Monitoring, measurement, analysis and evaluation (clause 9.1).</p><q>9 Performance evaluation</q> <q>9.1 Monitoring, measurement, analysis and evaluation</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 9.1, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds how you monitor an AI system once it runs: performance measures and drift checks in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Internal audit (clause 9.2).</p><q>9 Performance evaluation</q> <q>9.2 Internal audit</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 9.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Management review (clause 9.3).</p><q>9 Performance evaluation</q> <q>9.3 Management review</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 9.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>10 Improvement → Nonconformity and corrective action (clause 10.2).</p><q>10 Improvement</q> <q>10.2 Nonconformity and corrective action</q> <a class="mx-cite" href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023, clause 10.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>ISO/IEC 27001:2022 — information security management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)</b><span class="mx-count">0 of 18 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>6 Planning → Information security risk assessment (clause 6.1.2).</p><q>6 Planning</q> <q>6.1.2 Information security risk assessment</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, clause 6.1.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your information security risk assessment and risk register: the risks, likelihood, impact and owner in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; the clause is judged by your auditor</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>6 Planning → Information security risk treatment (clause 6.1.3).</p><q>6 Planning</q> <q>6.1.3 Information security risk treatment</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, clause 6.1.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your risk treatment plan and statement of applicability in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Control of documented information (clause 7.5.3).</p><q>7 Support</q> <q>7.5.3 Control of documented information</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, clause 7.5.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Internal audit (clause 9.2).</p><q>9 Performance evaluation</q> <q>9.2 Internal audit</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, clause 9.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Management review (clause 9.3).</p><q>9 Performance evaluation</q> <q>9.3 Management review</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, clause 9.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>10 Improvement → Nonconformity and corrective action (clause 10.2).</p><q>10 Improvement</q> <q>10.2 Nonconformity and corrective action</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022, clause 10.2, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Organizational controls → Policies for information security (Annex A, control 5.1).</p><q>Annex A (normative) Information security controls reference</q> <q>5.1 Policies for information security</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 5.1, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your information security policy, its approval and its review in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; the clause is judged by your auditor</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Organizational controls → Access control (Annex A, control 5.15).</p><q>Annex A (normative) Information security controls reference</q> <q>5.15 Access control</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 5.15, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your access control rules and procedure: who may reach what, and how it is granted and removed in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Organizational controls → Information security in supplier relationships (Annex A, control 5.19).</p><q>Annex A (normative) Information security controls reference</q> <q>5.19 Information security in supplier relationships</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 5.19, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your supplier register and the security assessment kept for each supplier in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Organizational controls → Information security for use of cloud services (Annex A, control 5.23).</p><q>Annex A (normative) Information security controls reference</q> <q>5.23 Information security for use of cloud services</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 5.23, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>This console is the control: nothing is uploaded and no cloud service holds your evidence. Looks for your own cloud services record, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Organizational controls → Information security incident management planning and preparation (Annex A, control 5.24).</p><q>Annex A (normative) Information security controls reference</q> <q>5.24 Information security incident management planning and preparation</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 5.24, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your incident response procedure and incident register in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Organizational controls → Privacy and protection of PII (Annex A, control 5.34).</p><q>Annex A (normative) Information security controls reference</q> <q>5.34 Privacy and protection of PII</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 5.34, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>This console is the control for your evidence: it is read on your device and nothing leaves it. Looks for your own privacy and PII protection records, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>People controls → Information security awareness, education and training (Annex A, control 6.3).</p><q>Annex A (normative) Information security controls reference</q> <q>6.3 Information security awareness, education and training</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 6.3, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your awareness training register: who was trained, and when in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Technological controls → Management of technical vulnerabilities (Annex A, control 8.8).</p><q>Annex A (normative) Information security controls reference</q> <q>8.8 Management of technical vulnerabilities</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 8.8, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your vulnerability scans and patching records in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Technological controls → Data leakage prevention (Annex A, control 8.12).</p><q>Annex A (normative) Information security controls reference</q> <q>8.12 Data leakage prevention</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 8.12, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>This console is the control for your evidence: no upload, no request carries a body. Looks for your own data leakage prevention records, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Technological controls → Information backup (Annex A, control 8.13).</p><q>Annex A (normative) Information security controls reference</q> <q>8.13 Information backup</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 8.13, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your backup schedule and restore tests in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Technological controls → Logging (Annex A, control 8.15).</p><q>Annex A (normative) Information security controls reference</q> <q>8.15 Logging</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 8.15, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Looks for your logging procedure and log retention, and quotes the line or refuses. Its own record of every decision is a hash chain. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Technological controls → Monitoring activities (Annex A, control 8.16).</p><q>Annex A (normative) Information security controls reference</q> <q>8.16 Monitoring activities</q> <a class="mx-cite" href="https://www.iso.org/standard/27001" target="_blank" rel="noopener">ISO/IEC 27001:2022 Annex A, control 8.16, contents ↗</a> <a class="mx-cite" href="https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your security monitoring and alerting in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>ISO 9001:2015 — quality management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)</b><span class="mx-count">0 of 12 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>6 Planning → Quality objectives and planning to achieve them (clause 6.2).</p><q>6 Planning</q> <q>6.2 Quality objectives and planning to achieve them</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 6.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds written quality objectives and the plan to reach them in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; the clause is judged by your auditor</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Monitoring and measuring resources (clause 7.1.5).</p><q>7 Support</q> <q>7.1.5 Monitoring and measuring resources</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 7.1.5, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds calibration records and the register of measuring equipment in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Competence (clause 7.2).</p><q>7 Support</q> <q>7.2 Competence</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 7.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds training and competence records: who is trained, and to what in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Control of documented information (clause 7.5.3).</p><q>7 Support</q> <q>7.5.3 Control of documented information</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 7.5.3, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Operational planning and control (clause 8.1).</p><q>8 Operation</q> <q>8.1 Operational planning and control</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 8.1, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your process controls: how work is planned, checked and released in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Control of externally provided processes, products and services (clause 8.4).</p><q>8 Operation</q> <q>8.4 Control of externally provided processes, products and services</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 8.4, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your supplier register and the checks made on each supplier in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Identification and traceability (clause 8.5.2).</p><q>8 Operation</q> <q>8.5.2 Identification and traceability</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 8.5.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Looks for your identification and traceability records: version identifiers and lineage. The receipt names every document by hash. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Control of nonconforming outputs (clause 8.7).</p><q>8 Operation</q> <q>8.7 Control of nonconforming outputs</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 8.7, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your record of nonconforming outputs and what was done about each in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Customer satisfaction (clause 9.1.2).</p><q>9 Performance evaluation</q> <q>9.1.2 Customer satisfaction</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 9.1.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your customer satisfaction surveys and their results in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Internal audit (clause 9.2).</p><q>9 Performance evaluation</q> <q>9.2 Internal audit</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 9.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Management review (clause 9.3).</p><q>9 Performance evaluation</q> <q>9.3 Management review</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 9.3, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>10 Improvement → Nonconformity and corrective action (clause 10.2).</p><q>10 Improvement</q> <q>10.2 Nonconformity and corrective action</q> <a class="mx-cite" href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener">ISO 9001:2015, clause 10.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>ISO 45001:2018 — occupational health and safety management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)</b><span class="mx-count">0 of 11 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>5 Leadership and worker participation → OH&amp;S policy (clause 5.2).</p><q>5 Leadership and worker participation</q> <q>5.2 OH&amp;S policy</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 5.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your health and safety policy and its approval in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; the clause is judged by your auditor</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>5 Leadership and worker participation → Consultation and participation of workers (clause 5.4).</p><q>5 Leadership and worker participation</q> <q>5.4 Consultation and participation of workers</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 5.4, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds records of consulting workers: committee minutes and representatives in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>6 Planning → Hazard identification and assessment of risks and opportunities (clause 6.1.2).</p><q>6 Planning</q> <q>6.1.2 Hazard identification and assessment of risks and opportunities</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 6.1.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your hazard register and the risk assessments behind it in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>6 Planning → Determination of legal requirements and other requirements (clause 6.1.3).</p><q>6 Planning</q> <q>6.1.3 Determination of legal requirements and other requirements</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 6.1.3, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your register of the legal requirements that bear on health and safety in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Competence (clause 7.2).</p><q>7 Support</q> <q>7.2 Competence</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 7.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds health and safety training and competence records in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>7 Support → Control of documented information (clause 7.5.3).</p><q>7 Support</q> <q>7.5.3 Control of documented information</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 7.5.3, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Eliminating hazards and reducing OH&amp;S risks (clause 8.1.2).</p><q>8 Operation</q> <q>8.1.2 Eliminating hazards and reducing OH&amp;S risks</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 8.1.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds how hazards are removed or reduced: the order of controls you apply in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>8 Operation → Emergency preparedness and response (clause 8.2).</p><q>8 Operation</q> <q>8.2 Emergency preparedness and response</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 8.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your emergency procedure: evacuation, first aid and who is responsible in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Evaluation of compliance (clause 9.1.2).</p><q>9 Performance evaluation</q> <q>9.1.2 Evaluation of compliance</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 9.1.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your evaluation of compliance with legal and other requirements in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>9 Performance evaluation → Internal audit (clause 9.2).</p><q>9 Performance evaluation</q> <q>9.2 Internal audit</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 9.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>10 Improvement → Incident, nonconformity and corrective action (clause 10.2).</p><q>10 Improvement</q> <q>10.2 Incident, nonconformity and corrective action</q> <a class="mx-cite" href="https://www.iso.org/standard/63787.html" target="_blank" rel="noopener">ISO 45001:2018, clause 10.2, contents ↗</a> <a class="mx-cite" href="https://www.intertekinform.com/preview/1286998501315.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your accident book and incident investigations, with the corrective action taken in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>UK GDPR — as amended by the Data (Use and Access) Act 2025</b><span class="mx-count">0 of 11 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>Storage limitation: keep personal data identifiable for no longer than is necessary.</p><q>kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/5" target="_blank" rel="noopener">UK GDPR Article 5(1)(e) — storage limitation ↗</a></td><td data-h="How the console answers it"><p>Finds your retention schedule and retention periods in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the retention records you hold; the periods are yours to set</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The security principle: personal data is processed securely, shut to anyone unauthorised.</p><q>processed in a manner that ensures appropriate security of the personal data, including protection against unauthorised or unlawful processing</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/5" target="_blank" rel="noopener">UK GDPR Article 5(1)(f) — integrity and confidentiality ↗</a></td><td data-h="How the console answers it"><p>Nothing leaves the device and no supplier holds a copy of what you load. Finds your own security measures in the files you load, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Accountability: be able to demonstrate that you comply, not only comply.</p><q>The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/5" target="_blank" rel="noopener">UK GDPR Article 5(2) — accountability ↗</a></td><td data-h="How the console answers it"><p>The receipt is the accountability record: every mapping, every refusal and every sign-off in a hash chain that anyone holding your files can run again.</p><span class="mx-scope">Scope: the tool&#39;s part of your accountability record</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Responsibility of the controller: measures to ensure, and to be able to demonstrate, that processing complies, including data protection policies.</p><q>to ensure and to be able to demonstrate that processing is performed in accordance with this Regulation</q> <q>appropriate data protection policies</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/24" target="_blank" rel="noopener">UK GDPR Article 24 — responsibility of the controller ↗</a></td><td data-h="How the console answers it"><p>Finds your data protection policy and the measures it names in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Data protection by design: build minimisation into the means of processing, from the start.</p><q>implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/25" target="_blank" rel="noopener">UK GDPR Article 25(1) — data protection by design and by default ↗</a></td><td data-h="How the console answers it"><p>Minimisation is the architecture here, not a setting: the engine runs where your files already are. Nothing leaves the device and no supplier holds a copy of what you load.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Hand personal data only to processors that give sufficient guarantees.</p><q>the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/28" target="_blank" rel="noopener">UK GDPR Article 28(1) — processor ↗</a></td><td data-h="How the console answers it"><p>No one processes your files for you here: the kernel runs on your device, so the review engages no processor. Finds your own processor agreements, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Keep a record of processing activities under your responsibility.</p><q>shall maintain a record of processing activities under its responsibility</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/30" target="_blank" rel="noopener">UK GDPR Article 30(1) — records of processing activities ↗</a></td><td data-h="How the console answers it"><p>Finds your record of processing activities in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Security of processing: technical measures that match the risk.</p><q>the controller and the processor shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/32" target="_blank" rel="noopener">UK GDPR Article 32(1) — security of processing ↗</a></td><td data-h="How the console answers it"><p>Two measures, built in: processing that never leaves the device, and a hash-chained receipt in which a changed entry breaks every hash after it. Finds your own security measures, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Notify the regulator of a personal data breach without undue delay and, where feasible, within 72 hours.</p><q>without undue delay and, where feasible, not later than 72 hours after having become aware of it</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/33" target="_blank" rel="noopener">UK GDPR Article 33(1) — notification of a personal data breach ↗</a></td><td data-h="How the console answers it"><p>Finds your breach notification procedure and the 72-hour clock in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Assess high-risk processing before it starts: the data protection impact assessment.</p><q>the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/35" target="_blank" rel="noopener">UK GDPR Article 35(1) — data protection impact assessment ↗</a></td><td data-h="How the console answers it"><p>Finds your data protection impact assessments in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the assessment is yours to make; the console finds that it was made</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Since 5 February 2026 the UK&#39;s transfer rule is Article 44A: personal data may go to a third country only if a transfer condition is met.</p><q>A controller or processor may transfer personal data to a third country or an international organisation only if</q> <q>Art. 44A inserted (5.2.2026) by Data (Use and Access) Act 2025</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/44A" target="_blank" rel="noopener">UK GDPR Article 44A — general principles for transfers ↗</a></td><td data-h="How the console answers it"><p>No transfer happens in this console. Nothing leaves the device and no supplier holds a copy of what you load. Finds your own transfer mechanisms, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>Data Protection Act 2018</b><span class="mx-count">0 of 1 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>Where special category data is processed in reliance on a Schedule 1 condition, an appropriate policy document must be in place, retained and reviewed.</p><q>has an appropriate policy document in place</q> <q>retain the appropriate policy document</q> <a class="mx-cite" href="https://www.legislation.gov.uk/ukpga/2018/12/schedule/1" target="_blank" rel="noopener">Data Protection Act 2018, Schedule 1 — appropriate policy document ↗</a></td><td data-h="How the console answers it"><p>Finds your appropriate policy document in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: applies where special category or criminal offence data is processed on a Schedule 1 condition</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>ICO guidance — the UK data protection regulator</b><span class="mx-count">0 of 5 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>The ICO names a way to cut the personal data an AI system exposes: run it on the device that already holds the data, not on a cloud server.</p><q>host the ML model on the device from which the query is generated and which already collects and stores the individual&#39;s personal data</q> <q>rather than being hosted on a cloud server</q> <q>Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change.</q> <a class="mx-cite" href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/" target="_blank" rel="noopener">ICO, Guidance on AI and data protection: security and data minimisation ↗</a></td><td data-h="How the console answers it"><p>That is this console&#39;s design: it runs in your browser, on the machine that already holds the files. Finds where your own AI systems are hosted, or refuses.</p><span class="mx-scope">Scope: the ICO&#39;s AI guidance as published; the ICO has it under review after the Data (Use and Access) Act</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The ICO expects a data protection impact assessment for almost any use of AI on personal data.</p><q>In the vast majority of cases, the use of AI will involve a type of processing likely to result in a high risk to individuals&#39; rights and freedoms, and will therefore trigger the legal requirement for you to undertake a DPIA.</q> <a class="mx-cite" href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/" target="_blank" rel="noopener">ICO, Guidance on AI and data protection: accountability and governance ↗</a></td><td data-h="How the console answers it"><p>Finds your DPIA for each AI system that touches personal data in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the ICO&#39;s AI guidance as published, under ICO review; the assessment itself is yours to make</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The ICO warns that AI systems lean heavily on third-party code and suppliers, and asks for security across that whole chain.</p><q>your use of AI systems is also likely to rely heavily on third party code relationships with suppliers</q> <a class="mx-cite" href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/" target="_blank" rel="noopener">ICO, Guidance on AI and data protection: security and data minimisation ↗</a></td><td data-h="How the console answers it"><p>The code is not a black box you rent: it is MIT-licensed, the review kernel is pinned byte for byte to the gated product, and every kernel is mutation-gated before it ships. Finds your own supplier assessments, or refuses.</p><span class="mx-scope">Scope: the ICO&#39;s AI guidance as published, under ICO review</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The ICO&#39;s accountability checklist: document all the applicable information under Article 30(1).</p><q>we document all the applicable information under Article 30(1) of the UK GDPR</q> <a class="mx-cite" href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/" target="_blank" rel="noopener">ICO, Accountability and governance: documentation ↗</a></td><td data-h="How the console answers it"><p>Finds your documented processing activities in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The ICO: keep a record of any personal data breaches, whether or not you must notify.</p><q>You must also keep a record of any personal data breaches, regardless of whether you are required to notify.</q> <a class="mx-cite" href="https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/" target="_blank" rel="noopener">ICO, Personal data breaches: a guide ↗</a></td><td data-h="How the console answers it"><p>Finds your breach register in the files you load: it quotes the document, page and line, or refuses.</p></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details><details class="mx-group"><summary><b>SOC 2 — AICPA Trust Services Criteria: security, confidentiality, processing integrity (no report claimed)</b><span class="mx-count">0 of 16 proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody><tr><td data-h="Obligation"><p>Information used for internal control is relevant and of quality.</p><q>obtains or generates and uses relevant, quality information</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC2.1 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your records of information and data quality checks in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Risks to the entity&#39;s objectives are identified and analysed.</p><q>identifies risks to the achievement of its objectives</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC3.2 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your risk register and risk assessment in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The entity evaluates its controls, on an ongoing basis and separately.</p><q>performs ongoing and/or separate evaluations</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC4.1 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your internal audits and control testing in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Control activities are deployed through policies and procedures.</p><q>deploys control activities through policies that establish what is expected</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC5.3 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your policies and the procedures that put them into action in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Logical access security software, infrastructure and architectures protect information assets from security events.</p><q>logical access security software, infrastructure, and architectures over protected information assets</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.1 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your access control rules and authentication measures in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Users are registered and authorised before credentials are issued.</p><q>Prior to issuing system credentials and granting system access</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.2 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your joiner process: how access is requested and approved in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Access is authorised, modified and removed by role, with least privilege and segregation of duties.</p><q>authorizes, modifies, or removes access to data, software, functions, and other protected information assets</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.3 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your access reviews and removals in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>The transmission, movement and removal of information is restricted and protected.</p><q>restricts the transmission, movement, and removal of information</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.7 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Nothing you load is transmitted anywhere: no file and no request body leaves the device. Finds your own transmission controls, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>System components are monitored for anomalies that indicate malicious acts or errors.</p><q>monitors system components and the operation of those components for anomalies</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC7.2 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your security monitoring and alerting in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Security events are evaluated to decide whether they are incidents.</p><q>evaluates security events to determine whether they could or have resulted in a failure</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC7.3 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your incident register and triage in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>A defined incident-response programme understands, contains, remediates and communicates incidents.</p><q>responds to identified security incidents by executing a defined incident-response program</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC7.4 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your incident response plan and its lessons learned in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Changes to infrastructure, data, software and procedures are authorised, tested and approved.</p><q>tests, approves, and implements changes to infrastructure, data, software, and procedures</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC8.1 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your change management procedure and change records in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Risks from vendors and business partners are assessed and managed.</p><q>assesses and manages risks associated with vendors and business partners</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), CC9.2 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your supplier register and vendor assessments in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Confidential information is identified and maintained.</p><q>identifies and maintains confidential information</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), C1.1 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your data classification scheme in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Confidential information is disposed of.</p><q>disposes of confidential information</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), C1.2 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your disposal procedure and destruction certificates in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr><tr><td data-h="Obligation"><p>Policies and procedures over system processing produce products, services and reporting that meet objectives.</p><q>policies and procedures over system processing</q> <a class="mx-cite" href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" target="_blank" rel="noopener">AICPA, 2017 Trust Services Criteria (TSP Section 100), PI1.3 ↗</a> <a class="mx-cite" href="https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf" target="_blank" rel="noopener">archived copy ↗</a></td><td data-h="How the console answers it"><p>Finds your validation and reconciliation controls over processing in the files you load: it quotes the document, page and line, or refuses.</p><span class="mx-scope">Scope: the lines your own records hold; a SOC 2 report is the auditor&#39;s, not this tool&#39;s</span></td><td data-h="Proof you can check"><span class="mx-wait">not proven on the record: sealing now</span></td></tr></tbody></table></details></div>
+    <p class="sc-note reveal">Read back from the sources: <a href="data/cites.json">the verification record ↗</a> · <a href="data/regimes/index.json">the data ↗</a></p>
+  </div>
+</section>
+
+<section class="pad" id="about">
+  <div class="wrap">
+    <p class="kline reveal">The case: every claim with its proof beside it</p>
+    <h2 class="claim reveal">A cloud tool asks you to trust that it checked. <b>This one refuses to mark a control met without a real artifact.</b></h2>
+    <p class="reveal">Here a control reads as evidenced only where a line of your own record is quoted to its page and line. Where none is, it says so. <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.refusal">sealing now</a></p>
+    <p class="reveal">Re-run the whole evidence pack and the auditor gets the same answer from your files. Nothing in it rests on trusting us. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a></p>
+    <p class="reveal">It can miss records written in other words, and the red above says by how much. It cannot invent a line, and an auditor can read every citation back. <a class="chip" href="data/walk.json" data-bind="chip.mapped">sealing now</a> <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+
+    <details class="honest reveal"><summary>What an unprovable "we complied" costs, quoted from its source</summary><div class="in">
+      <p>None of this is a forecast. Each line is a statute or a catalogue record, quoted from its source and checked against it.</p>
+      <div id="exposure"><ul class="mx-exposure"><li><p>ISO 9001:2015 is a superseded edition: the Irish national standards body lists it as superseded from 21 September 2026 by ISO 9001:2026. The clauses mapped here are the 2015 edition&#39;s.</p><q>Superseded date 21-09-2026</q> <q>Superseded by I.S. EN ISO 9001:2026</q> <a class="mx-cite" href="https://shop.standards.ie/en-ie/standards/i-s-en-iso-9001-2015-865365_saig_nsai_nsai_2058210/" target="_blank" rel="noopener">NSAI catalogue: I.S. EN ISO 9001:2015 ↗</a></li><li><p>The UK GDPR&#39;s ceiling for breaching its basic processing principles: £17,500,000 or, for an undertaking, 4% of worldwide annual turnover, whichever is higher.</p><q>£17,500,000</q> <q>or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher</q> <q>the basic principles for processing</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/83" target="_blank" rel="noopener">UK GDPR Article 83(5) ↗</a></li><li><p>The ceiling for failing the controller&#39;s own obligations, among them security, records of processing, impact assessments and breach notification (Articles 25 to 39): £8,700,000 or, for an undertaking, 2% of worldwide annual turnover, whichever is higher.</p><q>£8,700,000</q> <q>or in the case of an undertaking, up to 2 % of the total worldwide annual turnover of the preceding financial year, whichever is higher</q> <q>the obligations of the controller and the processor pursuant to Articles 8, 11, 25 to 39 and 42 and 43</q> <a class="mx-cite" href="https://www.legislation.gov.uk/eur/2016/679/article/83" target="_blank" rel="noopener">UK GDPR Article 83(4) ↗</a></li></ul></div>
+    </div></details>
+
+    <details class="honest reveal"><summary>What it does for each role, each with its proof</summary><div class="in">
+      <p><b>What it is.</b> One console over six standards. The compliance officer picks a standard and loads policies, registers and logs; the gated kernel maps each obligation to a quoted line or refuses; the officer signs; the pack and the receipt export to the officer's own machine.</p>
+      <p><b>The CISO.</b> Your evidence never leaves the perimeter: no upload, no processor, no vendor copy. The network record is the proof, and the kernel is the same bytes as the gated product. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a> <a class="chip" href="kernels/defensible/VENDOR-HASHES.json" data-bind="chip.kernel">sealing now</a></p>
+      <p><b>The DPO and compliance officer.</b> The receipt is the accountability record: every mapping, refusal and sign-off, chained, and re-runnable by anyone holding your files. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a> <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+      <p><b>The auditor.</b> You are handed a pack and a receipt, and you do not have to take the company's word. A second tab re-runs the chain and reads every citation back from the files. <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a></p>
+      <p><b>The board.</b> The question stops being whether a vendor's dashboard is green. It becomes whether a line in your own record answers each obligation, and you can show it. <a class="chip" href="data/gates.json" data-bind="chip.gate">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.walk">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>Sovereign, versus the cloud compliance tools you pay for now</summary><div class="in">
+      <p>A hosted compliance platform asks for your policies, logs and registers. Here they stay on the machine that already holds them, so there is no upload to assess as a supplier and no processor to name. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a></p>
+      <p>Provable, not promised: a hosted tool asks you to trust its dashboard. The receipt lets anyone holding your files re-run the mapping and get the byte-identical answer. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a></p>
+      <p>The code is open under the MIT licence and you can host the page yourself, so the comparison is against a recurring subscription, not another one.</p>
+    </div></details>
+
+    <details class="honest reveal"><summary>One engine, two faces: the legal console and this one</summary><div class="in">
+      <p><b>Sovereign Law</b> reviews a disclosure bundle for a solicitor. This console maps a compliance officer's evidence to a standard. Both run the same cite-or-refuse kernel and the same data-driven matrix.</p>
+      <p>The engine is imported, not rebuilt: the kernel and the matrix are byte-identical to the live products they come from. <a class="chip" href="kernels/defensible/VENDOR-HASHES.json" data-bind="chip.kernel">sealing now</a> <a class="chip" href="kernels/matrix/VENDOR.json" data-bind="chip.engine">sealing now</a></p>
+      <p>A new standard is one data file in the regimes folder, named in its index. No engine file is touched, and the sixth ISO standard arrived exactly that way.</p>
+    </div></details>
+
+    <details class="honest reveal"><summary>How each standard was verified</summary><div class="in">
+      <p><b>ISO standards.</b> The clause number and title are read back from the contents pages of the standard's free preview, and the official ISO catalogue page is the cite. The wording of the requirements is not reproduced.</p>
+      <p><b>UK law and the ICO.</b> The words are read back from legislation.gov.uk and ico.org.uk, article by article. The Data (Use and Access) Act 2025 replaced Article 44 with Article 44A, and the transfers row cites 44A.</p>
+      <p><b>SOC 2.</b> A short fragment of each criterion is read back from the AICPA's own text, as the AICPA filed it with the U.S. SEC. A SOC 2 report is the CPA firm's, and none is claimed.</p>
+      <p>Every row is checked against its source before it is shown. A row that fails is withheld. <a class="chip" href="data/cites.json" data-bind="chip.law">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>Security and data protection, in three answers</summary><div class="in">
+      <p><b>Where the data is.</b> On your machine. The files are read, mapped and exported in the browser tab, and the live walk records every request the page makes. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a></p>
+      <p><b>What you keep.</b> The evidence pack and the receipt, saved to your own storage. You own the code (MIT licence) and can host the page yourself.</p>
+      <p><b>What an auditor gets.</b> A receipt that names your files and your words by hash, chains every decision, and re-runs to the byte: evidence of how the mapping was done that needs no trust in you or your supplier. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>The case for the board</summary><div class="in">
+      <p>You can put your whole evidence set against six standards without putting it on anyone else's machine. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a></p>
+      <p>Every number this product states is a record the board can re-derive, and the open red is on the page. The decision is not whether to trust a supplier's word. It is whether to run the gate yourself, and you can. <a class="chip" href="data/gates.json" data-bind="chip.gate">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.walk">sealing now</a></p>
+      <p>The exposure is already on the record, and so is the answer to it. <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>The blueprint: how it is built, organ by organ</summary><div class="in">
+      <p><b>The console</b> imports the gated kernel and the matrix engine. It reimplements neither.</p>
+      <p><b>The kernel</b> is vendored byte-for-byte from the live Defensible product and runs in your tab: its PDF reader (docdec), its review seam, and its receipt chain with the reviewer's sign-off. Every vendored file is hash-pinned and checked identical to the live product.</p>
+      <p><b>The matrix</b> is vendored byte-for-byte from Sovereign Law. Each standard is a data file: obligation, primary source, feature, proof, and the words the console looks for in your records.</p>
+      <p><b>The evidence layer</b> is one mutation-gated module. It writes the kernel's brief from the data, reads the kernel's citations back as obligations, and builds the pack. It reads no file and judges no document itself.</p>
+      <p><b>The gate</b> is witness and claudedidy: every logic file is mutation-gated and sealed before it ships, and this page is held to the house standard and the page law.</p>
+      <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+      <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="pad alt" id="contact">
+  <div class="wrap">
+    <p class="kline reveal">Start a conversation</p>
+    <h2 class="claim reveal">Talk to us about a pilot.</h2>
+    <p class="reveal sc-lead">This form takes only your name, organisation and email. Never send evidence here: your records stay on your own machine.</p>
+    <form class="sc-form reveal" id="sc-contact" onsubmit="return false">
+      <div><label for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name"></div>
+      <div><label for="c-org">Your organisation</label><input id="c-org" name="organisation" type="text" autocomplete="organization"></div>
+      <div class="wide"><label for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+      <div class="wide"><button class="btn primary" id="c-send" type="button">Prepare the email</button> <span class="sc-note" id="c-status">It opens your own email app with the message ready. Nothing is sent from this page.</span></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div><div class="brand">Sovereign Compliance</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
+    <div class="taglist"><span>›</span> Evidence you own. Proof you can re-run.<br><span>›</span> Quoted to the line, or refused.</div>
+  </div>
+</footer>
+<script type="module" src="./page/console.mjs"></script>
+<script type="module">
+// vendor/house/crystal.js, inlined byte for byte (imports read the scopes above; export removed)
+const CRYSTAL = (() => {
+// crystal.js — the house hero: a living crystal, drawn by one fragment shader. No library is fetched.
+//
+// It is a real solid, not a picture of one: a 32-faced gem (an icosahedron cut by a dodecahedron) that every pixel's
+// ray is intersected with exactly. Light is bent into the body, carried through it, turned back where it cannot leave
+// and bent out again, once for each of three colours, so the facets split light the way glass does. The body absorbs
+// as it carries; its edges burn; a slow lattice of light moves inside it.
+//
+// And it is bound to data. Each of the 32 faces holds a state the page gives it: dark, proven (cyan), sealing (gold,
+// breathing) or failed (red, kept). A page lights a face only for a receipt it has re-derived, so the crystal is the
+// record, not decoration. A face can be pointed at and pressed: the page is told which one.
+//
+//   mount(canvas, options) → { setFaces, setEnergy, setCentre, onHover, onPick, redraw, destroy, FACES }   or null
+// It decides nothing. With no WebGL the canvas is left as it is (the page's own background shows) and null is returned.
+
+const FACES = 32;
+const STATE = { dark: 0, proven: 1, sealing: 2, failed: 3 };
+const PHI = (1 + Math.sqrt(5)) / 2;
+const unit = (v) => { const l = Math.hypot(v[0], v[1], v[2]); return [v[0] / l, v[1] / l, v[2] / l]; };
+// ten icosahedron normals, then six dodecahedron normals; each stands for a pair of opposite faces (i and i + 16)
+const NORMALS = [[1, 1, 1], [-1, 1, 1], [1, -1, 1], [1, 1, -1], [0, 1, PHI + 1], [0, -1, PHI + 1], [PHI + 1, 0, 1], [-PHI - 1, 0, 1], [1, PHI + 1, 0], [-1, PHI + 1, 0], [0, PHI, 1], [0, -PHI, 1], [1, 0, PHI], [-1, 0, PHI], [PHI, 1, 0], [-PHI, 1, 0]].map(unit);
+const R_ICOSA = 1.2, R_CUT = 1.37, CAMERA = 5.2, FOV = 0.8284;
+
+const VERT = 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+const FRAG = `
+precision highp float;
+uniform vec2 uRes; uniform float uTime; uniform mat3 uRot; uniform mat3 uInv; uniform vec3 uCen;
+uniform vec3 uN[16]; uniform float uR[16]; uniform float uState[32]; uniform float uEnergy; uniform float uHot;
+const vec3 CYAN = vec3(0.286, 0.910, 0.784); const vec3 GOLD = vec3(1.0, 0.812, 0.416); const vec3 RED = vec3(1.0, 0.42, 0.42);
+float hash(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float hash3(vec3 p){ p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float noise(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(mix(hash3(i), hash3(i + vec3(1,0,0)), f.x), mix(hash3(i + vec3(0,1,0)), hash3(i + vec3(1,1,0)), f.x), f.y),
+             mix(mix(hash3(i + vec3(0,0,1)), hash3(i + vec3(1,0,1)), f.x), mix(hash3(i + vec3(0,1,1)), hash3(i + vec3(1,1,1)), f.x), f.y), f.z); }
+vec3 tint(float s){ return s < 0.5 ? vec3(0.0) : s < 1.5 ? CYAN : s < 2.5 ? GOLD : RED; }
+// the solid: sixteen pairs of planes. Where a ray enters and leaves, through which faces, and how near an edge.
+bool solid(vec3 ro, vec3 rd, out float tN, out float tF, out vec3 nN, out vec3 nF, out float sN, out float sF, out float eN, out float eF, out float iN){
+  tN = -1e9; tF = 1e9; float tN2 = -1e9; float tF2 = 1e9; nN = vec3(0.0); nF = vec3(0.0); sN = 0.0; sF = 0.0; iN = -1.0;
+  for (int i = 0; i < 16; i++){
+    vec3 n = uN[i]; float dn = dot(rd, n); dn = abs(dn) < 1e-5 ? 1e-5 : dn; float po = dot(ro, n);
+    float tp = (uR[i] - po) / dn; float tm = (-uR[i] - po) / dn;
+    float ta; float tb; vec3 na; vec3 nb; float sa; float sb; float ia;
+    if (dn < 0.0) { ta = tp; na = n; sa = uState[i]; ia = float(i); tb = tm; nb = -n; sb = uState[i + 16]; }
+    else { ta = tm; na = -n; sa = uState[i + 16]; ia = float(i) + 16.0; tb = tp; nb = n; sb = uState[i]; }
+    if (ta > tN) { tN2 = tN; tN = ta; nN = na; sN = sa; iN = ia; } else if (ta > tN2) { tN2 = ta; }
+    if (tb < tF) { tF2 = tF; tF = tb; nF = nb; sF = sb; } else if (tb < tF2) { tF2 = tb; }
+  }
+  eN = tN - tN2; eF = tF2 - tF;
+  return tN < tF && tF > 0.0;
+}
+// what the crystal reflects and bends: a dark sea, three lamps, a horizon, slow bars of light
+vec3 world(vec3 d){
+  vec3 c = mix(vec3(0.0006, 0.003, 0.006), vec3(0.006, 0.028, 0.042), pow(clamp(d.y * 0.5 + 0.5, 0.0, 1.0), 1.5));
+  c += CYAN * 2.2 * pow(max(dot(d, normalize(vec3(0.6, 0.7, 0.4))), 0.0), 26.0);
+  c += vec3(0.6, 0.8, 1.0) * 1.3 * pow(max(dot(d, normalize(vec3(-0.7, 0.3, 0.5))), 0.0), 60.0);
+  c += GOLD * 0.55 * pow(max(dot(d, normalize(vec3(0.1, -0.8, 0.5))), 0.0), 28.0);
+  c += vec3(0.15, 0.5, 0.45) * exp(-abs(d.y) * 14.0) * 0.12;
+  float bars = smoothstep(0.9, 1.0, sin(d.x * 9.0 + d.z * 5.0 + uTime * 0.07) * 0.5 + 0.5);
+  return c + vec3(0.5, 0.9, 0.85) * bars * 0.22 * smoothstep(-0.2, 0.6, d.y);
+}
+// one colour of light through the body: bent in, carried, turned back once if it cannot leave, bent out
+vec3 through(vec3 p, vec3 rd, vec3 n, float ior, out float path, out float sX, out float eX){
+  vec3 d = refract(rd, n, 1.0 / ior); vec3 o = p - n * 0.003; vec3 leave = d; path = 0.0; sX = 0.0; eX = 1.0;
+  for (int b = 0; b < 2; b++){
+    float tN; float tF; vec3 nN; vec3 nF; float sN; float sF; float eN; float eF; float iN;
+    solid(o, d, tN, tF, nN, nF, sN, sF, eN, eF, iN);
+    path += max(tF, 0.0);
+    if (b == 0) { sX = sF; eX = eF; }
+    vec3 r = refract(d, -nF, ior);
+    if (dot(r, r) > 0.0) { leave = r; break; }
+    vec3 q = o + d * tF; d = reflect(d, -nF); o = q - nF * 0.003; leave = d;
+  }
+  return leave;
+}
+void main(){
+  vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / uRes.y;
+  vec3 ro = vec3(0.0, 0.0, ${CAMERA.toFixed(1)}); vec3 rd = normalize(vec3(uv * ${FOV.toFixed(4)}, -1.0));
+  // the room: depth, a breath of light round the crystal, three drifts of dust
+  vec3 col = mix(vec3(0.0002, 0.0008, 0.0016), vec3(0.0016, 0.0042, 0.0085), exp(-length(uv - vec2(0.36, 0.3)) * 1.9));
+  float near = length(cross(rd, uCen - ro));
+  col += CYAN * 0.010 * uEnergy * exp(-near * near * 0.42);
+  for (int k = 0; k < 3; k++){
+    float sc = 14.0 + float(k) * 11.0; vec2 g = uv * sc + vec2(uTime * 0.010 * float(k + 1), uTime * 0.006);
+    vec2 id = floor(g); vec2 f = fract(g) - 0.5; float h = hash(id + float(k) * 17.0);
+    vec2 o = vec2(hash(id + 3.1), hash(id + 7.7)) - 0.5; float tw = 0.5 + 0.5 * sin(uTime * (0.6 + h * 2.0) + h * 40.0);
+    col += vec3(0.56, 0.91, 0.85) * smoothstep(0.045, 0.0, length(f - o * 0.7)) * step(0.9, h) * tw * (0.22 - 0.05 * float(k));
+  }
+  vec3 lo = uInv * (ro - uCen); vec3 ld = uInv * rd;
+  float tN; float tF; vec3 nN; vec3 nF; float sN; float sF; float eN; float eF; float iN;
+  if (solid(lo, ld, tN, tF, nN, nF, sN, sF, eN, eF, iN) && tN > 0.0){
+    vec3 p = lo + ld * tN; float facing = max(dot(-ld, nN), 0.0); float fres = pow(1.0 - facing, 3.0);
+    float pa; float sa; float ea; float pathG; float sX; float eX;
+    vec3 dr = through(p, ld, nN, 1.41, pa, sa, ea);
+    vec3 dg = through(p, ld, nN, 1.45, pathG, sX, eX);
+    vec3 db = through(p, ld, nN, 1.50, pa, sa, ea);
+    vec3 bent = vec3(world(uRot * dr).r, world(uRot * dg).g, world(uRot * db).b);
+    vec3 body = exp(-pathG * vec3(1.5, 0.38, 0.52) * 0.8);
+    vec3 c = mix(bent * body, world(uRot * reflect(ld, nN)), 0.06 + 0.9 * fres);
+    vec3 cN = tint(sN); vec3 cX = tint(sX);
+    float breath = (sN > 1.5 && sN < 2.5) ? 0.6 + 0.4 * sin(uTime * 1.8 + iN) : 1.0;
+    c += cN * (0.012 + 0.10 * fres) * breath * uEnergy;                 // a lit face glows from within
+    c += cX * 0.03 * body.g * uEnergy;                                  // the far side, seen through the body
+    float edge = exp(-eN * 90.0) + 0.35 * exp(-eX * 60.0) * body.g;      // edges burn
+    c += mix(vec3(0.16, 0.55, 0.48), cN, step(0.5, sN)) * edge * (0.35 + 0.45 * uEnergy);
+    vec3 mid = p + refract(ld, nN, 1.0 / 1.45) * pathG * 0.5;           // the lattice of light inside
+    c += CYAN * pow(noise(mid * 3.2 + vec3(0.0, uTime * 0.12, uTime * 0.05)), 3.0) * 0.05 * uEnergy;
+    c += vec3(0.5, 0.9, 0.85) * (1.0 - step(0.5, abs(iN - uHot))) * 0.07;         // the face under the pointer
+    col = c;
+  }
+  col *= 1.0 - 0.5 * pow(length(uv * vec2(0.75, 1.0)), 2.2);
+  col = 1.0 - exp(-col * 2.4);
+  col = pow(col, vec3(0.4545)); col = mix(col, col * col * (3.0 - 2.0 * col), 0.65) + (hash(gl_FragCoord.xy + uTime) - 0.5) * 0.014;
+  gl_FragColor = vec4(col, 1.0);
+}`;
+
+const mul = (m, v) => [m[0] * v[0] + m[3] * v[1] + m[6] * v[2], m[1] * v[0] + m[4] * v[1] + m[7] * v[2], m[2] * v[0] + m[5] * v[1] + m[8] * v[2]];
+// rot(yaw, pitch) → the turn of the crystal as a column-major 3×3, and its inverse (its transpose)
+function rot(yaw, pitch) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cx = Math.cos(pitch), sx = Math.sin(pitch);
+  const m = [cy, sx * sy, -cx * sy, 0, cx, sx, sy, -sx * cy, cx * cy];
+  return { m, inv: [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]] };
+}
+// faceAt(u, v, aspect, turn, centre, cut) → the face (0…31) a ray through that point of the screen enters by, or -1.
+// u, v run 0…1 from the top left. The same sum the shader does, so the page and the picture agree on which face it is.
+function faceAt(u, v, aspect, turn, centre, cut) {
+  const x = (u - 0.5) * aspect * FOV, y = (0.5 - v) * FOV, l = Math.hypot(x, y, 1);
+  const rd = mul(turn.inv, [x / l, y / l, -1 / l]), ro = mul(turn.inv, [-centre[0], -centre[1], CAMERA - centre[2]]);
+  let tN = -1e9, tF = 1e9, face = -1;
+  for (let i = 0; i < 16; i++) {
+    const n = NORMALS[i], r = i < 10 ? R_ICOSA : cut;
+    let dn = rd[0] * n[0] + rd[1] * n[1] + rd[2] * n[2]; if (Math.abs(dn) < 1e-5) dn = 1e-5;
+    const po = ro[0] * n[0] + ro[1] * n[1] + ro[2] * n[2], tp = (r - po) / dn, tm = (-r - po) / dn;
+    const ta = dn < 0 ? tp : tm, tb = dn < 0 ? tm : tp;
+    if (ta > tN) { tN = ta; face = dn < 0 ? i : i + 16; }
+    if (tb < tF) tF = tb;
+  }
+  return tN < tF && tN > 0 ? face : -1;
+}
+
+function mount(canvas, options) {
+  const opt = options || {};
+  let gl = null;
+  try { gl = canvas && canvas.getContext ? canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' }) : null; } catch { gl = null; }
+  if (!gl) return null;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null; };
+  const vs = sh(gl.VERTEX_SHADER, VERT), fs = sh(gl.FRAGMENT_SHADER, FRAG);
+  if (!vs || !fs) return null;
+  const prog = gl.createProgram(); gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return null;
+  gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const a = gl.getAttribLocation(prog, 'a'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
+  const U = (n) => gl.getUniformLocation(prog, n);
+  const u = { res: U('uRes'), time: U('uTime'), rot: U('uRot'), inv: U('uInv'), cen: U('uCen'), n: U('uN[0]'), r: U('uR[0]'), state: U('uState[0]'), energy: U('uEnergy'), hot: U('uHot') };
+  gl.uniform3fv(u.n, new Float32Array(NORMALS.flat()));
+  const still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const S = { faces: new Float32Array(FACES), energy: opt.energy ?? 0.8, target: opt.energy ?? 0.8, centre: [0, 0, 0], yaw: 0.5, pitch: 0.18, vy: 0, vp: 0, drag: null, hot: -1, scale: 1, ms: 16, t: 0, last: 0, seen: true, raf: 0, dead: false, hover: null, pick: null, turn: rot(0.5, 0.18), cut: R_CUT };
+  const size = () => {
+    const w = canvas.clientWidth || 1, h = canvas.clientHeight || 1, d = Math.min(1.5, globalThis.devicePixelRatio || 1) * S.scale;
+    const W = Math.max(2, Math.round(w * d)), H = Math.max(2, Math.round(h * d));
+    if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; }
+    S.centre = typeof opt.centre === 'function' ? opt.centre(w, h) : [w > 820 ? 1.25 : 0, w > 820 ? 0 : 0.55, 0];
+  };
+  const draw = () => {
+    size();
+    S.turn = rot(S.yaw, S.pitch);
+    S.cut = R_CUT + 0.07 * Math.sin(S.t * 0.35);                        // the cut faces open and close: it breathes
+    const r = new Float32Array(16); for (let i = 0; i < 16; i++) r[i] = i < 10 ? R_ICOSA : S.cut;
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.uniform2f(u.res, canvas.width, canvas.height); gl.uniform1f(u.time, S.t); gl.uniformMatrix3fv(u.rot, false, new Float32Array(S.turn.m)); gl.uniformMatrix3fv(u.inv, false, new Float32Array(S.turn.inv));
+    gl.uniform3f(u.cen, S.centre[0], S.centre[1], S.centre[2]); gl.uniform1fv(u.r, r); gl.uniform1fv(u.state, S.faces); gl.uniform1f(u.energy, S.energy); gl.uniform1f(u.hot, S.hot);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+  const frame = (now) => {
+    if (S.dead) return;
+    S.raf = requestAnimationFrame(frame);
+    if (!S.seen || (typeof document !== 'undefined' && document.hidden)) { S.last = now; return; }
+    const dt = Math.min(0.05, (now - (S.last || now)) / 1000); S.last = now;
+    S.ms += ((dt * 1000) - S.ms) * 0.08;
+    if (S.ms > 30 && S.scale > 0.45) S.scale *= 0.92; else if (S.ms < 14 && S.scale < 1) S.scale = Math.min(1, S.scale * 1.03);
+    if (!still) { S.t += dt; if (!S.drag) { S.yaw += dt * 0.16 + S.vy; S.pitch += (0.18 + 0.12 * Math.sin(S.t * 0.22) - S.pitch) * 0.02 + S.vp; S.vy *= 0.94; S.vp *= 0.94; } }
+    S.energy += (S.target - S.energy) * 0.04;
+    draw();
+  };
+  const where = (e) => { const b = canvas.getBoundingClientRect(); return [(e.clientX - b.left) / b.width, (e.clientY - b.top) / b.height, b.width / b.height]; };
+  const face = (e) => { const [x, y, asp] = where(e); return faceAt(x, y, asp, S.turn, S.centre, S.cut); };
+  const down = (e) => { S.drag = { x: e.clientX, y: e.clientY, moved: 0 }; };
+  const move = (e) => {
+    if (S.drag) { const dx = e.clientX - S.drag.x, dy = e.clientY - S.drag.y; S.drag.x = e.clientX; S.drag.y = e.clientY; S.drag.moved += Math.abs(dx) + Math.abs(dy); S.yaw += dx * 0.006; S.pitch = Math.max(-1.2, Math.min(1.2, S.pitch + dy * 0.006)); S.vy = dx * 0.0006; S.vp = 0; if (still) draw(); return; }
+    const f = face(e); if (f !== S.hot) { S.hot = f; canvas.style.cursor = f >= 0 ? 'pointer' : 'grab'; if (S.hover) S.hover(f, e); if (still) draw(); }
+  };
+  const up = (e) => { const d = S.drag; S.drag = null; if (d && d.moved < 6 && S.pick) { const f = face(e); if (f >= 0) S.pick(f, e); } };
+  const leave = () => { S.drag = null; if (S.hot !== -1) { S.hot = -1; if (S.hover) S.hover(-1, null); if (still) draw(); } };
+  canvas.addEventListener('pointerdown', down); canvas.addEventListener('pointermove', move); canvas.addEventListener('pointerup', up); canvas.addEventListener('pointerleave', leave);
+  canvas.style.cursor = 'grab'; canvas.style.touchAction = 'pan-y';
+  let io = null;
+  if (typeof IntersectionObserver === 'function') { io = new IntersectionObserver((es) => { for (const e of es) S.seen = e.isIntersecting; }); io.observe(canvas); }
+  const onSize = () => { if (still) draw(); };
+  if (typeof addEventListener === 'function') addEventListener('resize', onSize);
+  draw();
+  S.raf = requestAnimationFrame(frame);
+  return {
+    FACES,
+    setFaces(states) { for (let i = 0; i < FACES; i++) S.faces[i] = Number(states && states[i]) || 0; if (still) draw(); },
+    setEnergy(x) { S.target = Math.max(0, Math.min(1.4, Number(x) || 0)); },
+    setCentre(fn) { opt.centre = fn; if (still) draw(); },
+    onHover(fn) { S.hover = fn; }, onPick(fn) { S.pick = fn; },
+    redraw: draw,
+    destroy() { S.dead = true; cancelAnimationFrame(S.raf); if (io) io.disconnect(); canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointermove', move); canvas.removeEventListener('pointerup', up); canvas.removeEventListener('pointerleave', leave); if (typeof removeEventListener === 'function') removeEventListener('resize', onSize); },
+  };
+}
+return { FACES, STATE, NORMALS, rot, faceAt, mount };
+})();
+
+// vendor/house/house.js, inlined byte for byte (imports read the scopes above; export removed)
+const HOUSE = (() => {
+// house.js — the kit's motion: what makes a house page feel alive without saying anything untrue.
+//   reveal(root)          sections rise into place as they are reached
+//   light(root)           a soft light follows the pointer across cards
+//   count(el, text)       a receipt's number runs up to its value when first seen; the value written is exactly `text`
+//   bindScroll(crystal)   the crystal's light answers the scroll: brightest at the top, quieter as the page is read
+// Each is safe to call with nothing to act on, and does nothing where motion is not wanted.
+const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function reveal(root) {
+  const els = root && root.querySelectorAll ? [...root.querySelectorAll('.reveal')] : [];
+  if (typeof IntersectionObserver !== 'function' || still()) return;                 // nothing is hidden, so nothing needs showing
+  if (root.documentElement && root.documentElement.classList) root.documentElement.classList.add('js');   // only now may .reveal start hidden
+  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { threshold: 0.14 });
+  for (const el of els) io.observe(el);
+}
+
+function light(root) {
+  if (!root || !root.addEventListener || still()) return;
+  root.addEventListener('pointermove', (e) => {
+    const card = e.target && e.target.closest ? e.target.closest('.act') : null;
+    if (!card) return;
+    const b = card.getBoundingClientRect();
+    card.style.setProperty('--mx', `${e.clientX - b.left}px`); card.style.setProperty('--my', `${e.clientY - b.top}px`);
+  });
+}
+
+// count(el, text): text is the final, true text of the number (for example "31.6%"). Only its digits move, and only
+// on the way in: when it stops, the element holds exactly `text`.
+function count(el, text) {
+  const final = String(text), m = final.match(/^(\D*)(\d+(?:\.\d+)?)(.*)$/);
+  if (!el || !m || still() || typeof requestAnimationFrame !== 'function' || typeof IntersectionObserver !== 'function') { if (el) el.textContent = final; return; }
+  const to = Number(m[2]), places = (m[2].split('.')[1] || '').length;
+  el.textContent = final;
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((e) => e.isIntersecting)) return;
+    io.disconnect();
+    const t0 = performance.now(), run = (now) => { const k = Math.min(1, (now - t0) / 900), ease = 1 - (1 - k) ** 3; el.textContent = k < 1 ? `${m[1]}${(to * ease).toFixed(places)}${m[3]}` : final; if (k < 1) requestAnimationFrame(run); };
+    requestAnimationFrame(run);
+  }, { threshold: 0.4 });
+  io.observe(el);
+}
+
+function bindScroll(crystal, base) {
+  if (!crystal || typeof addEventListener !== 'function') return;
+  const top = base ?? 1, set = () => crystal.setEnergy(top * Math.max(0.35, 1 - (globalThis.scrollY || 0) / ((globalThis.innerHeight || 800) * 1.2)));
+  addEventListener('scroll', set, { passive: true }); set();
+}
+return { reveal, light, count, bindScroll };
+})();
+
+// src/claims.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const CLAIMS = (() => {
+// claims.mjs — Sovereign Compliance's nine claims (S1–S9), each a verdict worked out from the recorded run (data/run.json) and nothing
+// else. A claim with no run behind it is PENDING (pass: null). The bars are written here BEFORE the run and the seal freezes this file.
+// The run records what was MEASURED: the working console driven in headless Chrome on the sample evidence set (S1, S4, S5, S6), the
+// vendored engine checked byte for byte against the products it comes from (S2), the page's numbers checked against their sources (S3),
+// the contact fields (S7), the live page held to the page law (S8), and the compliance matrix resolved row by row against the records (S9).
+//   CLAIMS                the nine claims, each with its bar in words and the test that rules on a run
+//   verdicts(run)         → [{ id, name, bar, pass, result }]
+//   receipts(run)         → the page's receipts: [{ was, now, label }], or [] while nothing is measured
+// Pure and total: hostile input never throws, nothing is asserted that the run does not carry.
+const get = (o, k) => { try { return o == null ? undefined : o[k]; } catch { return undefined; } };
+const isObj = (x) => x != null && typeof x === 'object' && !Array.isArray(x);
+const int = (x) => Number.isInteger(x) && x >= 0;
+const arr = (x) => (Array.isArray(x) ? x : []);
+const num = (x) => (int(x) ? x : '?');
+const yes = (x) => (x === true ? 'yes' : 'no');
+// a planted family: how many were planted and how many the console answered as planted
+const family = (f, k) => ({ planted: get(f, 'planted'), got: get(f, k) });
+const whole = (f) => int(f.planted) && f.planted > 0 && f.got === f.planted;
+
+const CLAIMS = [
+  { id: 'S1', name: 'The working tool is real and sovereign',
+    bar: 'in headless Chrome the console loads, the sample evidence is mapped for every standard to a cite-or-refuse result, the evidence pack and receipt export, and zero off-origin calls carry the visitor\u2019s files',
+    test: (run) => { const s = get(run, 's1'), calls = get(s, 'offOriginDataCalls');
+      const pass = get(s, 'toolLoaded') === true && get(s, 'sampleMapped') === true && get(s, 'citeOrRefuseSeen') === true && get(s, 'packExported') === true && calls === 0;
+      return { pass, result: `console loaded ${yes(get(s, 'toolLoaded'))}, evidence mapped ${yes(get(s, 'sampleMapped'))}, cite-or-refuse seen ${yes(get(s, 'citeOrRefuseSeen'))}, pack and receipt exported ${yes(get(s, 'packExported'))}, off-origin calls carrying the files ${num(calls)}` }; } },
+
+  { id: 'S2', name: 'The engine is imported, not rebuilt',
+    bar: 'every file of the cite-or-refuse kernel and the compliance matrix is byte-identical to the live product it is vendored from, at its pinned commit',
+    test: (run) => { const s = get(run, 'engine'), kf = get(s, 'kernelFiles'), ki = get(s, 'kernelIdentical'), mi = get(s, 'matrixIdentical');
+      const pass = int(kf) && kf > 0 && ki === kf && mi === true;
+      return { pass, result: `${num(ki)} of ${num(kf)} kernel files and the matrix engine ${mi === true ? 'byte-identical' : 'not identical'} to the products they come from` }; } },
+
+  { id: 'S3', name: 'Every number on the page is sourced',
+    bar: 'each number or claim on the page traces to a product\u2019s gated result or a cited public fact; zero are invented',
+    test: (run) => { const s = get(run, 's3'), n = get(s, 'numbers'), src = get(s, 'sourced'), inv = get(s, 'invented');
+      const pass = int(n) && int(src) && inv === 0 && src === n && n > 0;
+      return { pass, result: `${num(src)} of ${num(n)} numbers carry a source, ${int(inv) ? inv : 0} invented` }; } },
+
+  { id: 'S4', name: 'The mapping finds what is planted and refuses what is not',
+    bar: 'on the sample evidence set, every planted record is found with a line that reads back, every planted gap is refused, every planted trap is sent to a person, and no citation is invented',
+    test: (run) => { const s = get(run, 's4'), p = family(get(s, 'plain'), 'found'), g = family(get(s, 'gaps'), 'refused'), t = family(get(s, 'traps'), 'routed'), inv = get(s, 'invented');
+      const pass = whole(p) && whole(g) && whole(t) && inv === 0;
+      return { pass, result: `${num(p.got)} of ${num(p.planted)} planted records found, ${num(g.got)} of ${num(g.planted)} planted gaps refused, ${num(t.got)} of ${num(t.planted)} planted traps sent to a person, ${num(inv)} citations invented` }; } },
+
+  { id: 'S5', name: 'Records written in other words are found',
+    bar: 'at least half of the planted records that evidence an obligation in words the standard\u2019s list does not carry are found by the proposer; the number found is on the page whatever it is',
+    test: (run) => { const h = family(get(get(run, 's5'), 'hard'), 'found');
+      const pass = int(h.planted) && h.planted > 0 && int(h.got) && h.got * 2 >= h.planted;
+      return { pass, result: `${num(h.got)} of ${num(h.planted)} planted records in other words found` }; } },
+
+  { id: 'S6', name: 'An auditor can re-run the pack',
+    bar: 'a second tab checks the exported pack against the receipt and the files with every check passing, and a pack altered after export fails a check',
+    test: (run) => { const a = get(run, 's6'), checks = get(a, 'checks'), failed = get(a, 'failed');
+      const pass = get(a, 'verified') === true && int(checks) && checks > 0 && failed === 0 && get(a, 'tamperCaught') === true;
+      return { pass, result: `${num(checks)} checks re-run on the pack, ${num(failed)} failed; a pack altered after export ${get(a, 'tamperCaught') === true ? 'caught' : 'not caught'}` }; } },
+
+  { id: 'S7', name: 'No customer data is captured',
+    bar: 'the contact path collects only name, organisation and email to start a conversation; no field takes evidence or customer data',
+    test: (run) => { const s = get(run, 's7'), fields = arr(get(s, 'contactFields')).map(String), client = get(s, 'clientDataFields');
+      const only = fields.length > 0 && fields.every((f) => ['name', 'organisation', 'email'].includes(f.toLowerCase()));
+      const pass = only && client === 0;
+      return { pass, result: `contact fields: ${fields.join(', ') || 'none'}; fields taking customer data: ${num(client)}` }; } },
+
+  { id: 'S8', name: 'The page passes the page law',
+    bar: 'the live page passes preflight --page: both credits verbatim, no pricing, no hedging, no demo framing, the working tool is the first screen',
+    test: (run) => { const s = get(run, 's8'), credits = get(s, 'credits');
+      const pass = get(s, 'pageLaw') === 'pass' && credits === 2 && get(s, 'hedging') === 0 && get(s, 'pricing') === 0 && get(s, 'demo') === 0;
+      return { pass, result: `page law ${get(s, 'pageLaw') || 'not run'}; credits ${credits === 2 ? 'both verbatim' : credits}, hedging ${get(s, 'hedging')}, pricing ${get(s, 'pricing')}, framing ${get(s, 'demo')}` }; } },
+
+  { id: 'S9', name: 'Every compliance row is proven on the record',
+    bar: 'every obligation shown in the compliance matrix quotes a primary source that was verified against that source, and its proof resolves against a recorded artifact; no row is unbacked and none is withheld',
+    test: (run) => { const s = get(run, 's9'), shown = get(s, 'shown'), proven = get(s, 'proven'), withheld = get(s, 'withheld');
+      const pass = int(shown) && shown > 0 && proven === shown && withheld === 0;
+      return { pass, result: `${num(proven)} of ${num(shown)} obligations proven on the record, each quoting a verified primary source; ${num(withheld)} withheld` }; } },
+];
+
+const whole2 = (run) => isObj(run) && run.format === 'sovereign-compliance-run/1' && isObj(run.s1) && isObj(run.s8);
+
+function verdicts(run) {
+  return CLAIMS.map((c) => {
+    let r;
+    try { r = whole2(run) ? c.test(run) : { pass: null, result: 'the run has not been made' }; }
+    catch { r = { pass: null, result: 'the run could not be read' }; }
+    return { id: c.id, name: c.name, bar: c.bar, pass: r.pass === true ? true : r.pass === false ? false : null, result: String(r.result ?? '') };
+  });
+}
+
+function receipts(run) {
+  if (!whole2(run)) return [];
+  const out = [], s1 = get(run, 's1'), m = get(run, 's4'), e = get(run, 'engine'), h = get(get(run, 's5'), 'hard'), a = get(run, 's6');
+  const off = get(s1, 'offOriginDataCalls');
+  if (int(off)) out.push({ was: 'off-origin', now: String(off), label: 'calls carrying your files, measured in headless Chrome' });
+  const f = get(get(m, 'plain'), 'found'), pl = get(get(m, 'plain'), 'planted');
+  if (int(f) && int(pl)) out.push({ was: 'planted records', now: `${f}/${pl}`, label: 'found with a line that reads back, on the sample evidence set' });
+  const g = get(get(m, 'gaps'), 'refused'), gp = get(get(m, 'gaps'), 'planted');
+  if (int(g) && int(gp)) out.push({ was: 'planted gaps', now: `${g}/${gp}`, label: 'refused: no line was invented to fill them' });
+  const hf = get(h, 'found'), hp = get(h, 'planted');
+  if (int(hf) && int(hp)) out.push({ was: 'in other words', now: `${hf}/${hp}`, label: 'planted records written in other words, found by the proposer: the open red' });
+  const ki = get(e, 'kernelIdentical'), kf = get(e, 'kernelFiles');
+  if (int(ki) && int(kf)) out.push({ was: 'byte-for-byte', now: `${ki}/${kf}`, label: 'cite-or-refuse kernel files identical to the live product' });
+  const ck = get(a, 'checks');
+  if (int(ck) && int(get(a, 'failed'))) out.push({ was: 'auditor checks', now: `${ck - get(a, 'failed')}/${ck}`, label: 'passed when a second tab re-ran the pack against the files' });
+  const src = get(get(run, 's3'), 'sourced'), n = get(get(run, 's3'), 'numbers');
+  if (int(src) && int(n)) out.push({ was: 'sourced', now: `${src}/${n}`, label: 'numbers on the page that trace to a gated result or cited fact' });
+  const lp = get(get(run, 's9'), 'proven'), ls = get(get(run, 's9'), 'shown');
+  if (int(lp) && int(ls)) out.push({ was: 'obligations', now: `${lp}/${ls}`, label: 'compliance rows proven on the record, each quoting a verified primary source' });
+  return out;
+}
+return { CLAIMS, verdicts, receipts };
+})();
+
+// kernels/matrix/matrix.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const MATRIX = (() => {
+// matrix.mjs — the compliance-proof engine. An obligation set is DATA (data/regimes/<id>.json): for each obligation, the
+// regime it belongs to, the words of its primary source, the console feature that answers it, and a proof that must
+// resolve against a RECORDED artifact (the live walk, the gate record, the vendored-kernel hashes). The engine renders
+// that data and nothing else:
+//   - a row whose citation has not been verified against its primary source (data/cites.json) is WITHHELD: it is not
+//     shown, and it is counted as withheld;
+//   - a proof cell shows only what the record holds: its numbers are read from the artifact, and a check the record does
+//     not meet shows the row as not proven, never as a pass.
+// A new regime is a new data file on this base: nothing here names a regulation.
+//   at(o, 'a.b.c')                      the value at a path, or undefined
+//   fill(text, artifacts)               '{walk.findings} documents' with the recorded value, or null when one is missing
+//   fillAll(map, artifacts)             every template of a map, filled or null
+//   check(c, artifacts, cited)          one check against the record: { artifact, path, expect | min } | { artifact, step } | { cite: true }
+//   problems(row, regimeIds)            why a row cannot be shown at all (what it lacks)
+//   verified(x, cites)                  the citation of a row or an exposure item is on record as found, for these exact quotes
+//   resolve(sets, artifacts, cites)     → { sets: [{ set, rows: [{ row, bad, shown, proven, text }] }], summary }
+//   render(resolved), renderExposure(sets, cites), summaryLine(summary)      the HTML the page shows
+// Pure and total: hostile input never throws.
+const str = (x) => (typeof x === 'string' ? x : '');
+const arr = (x) => (Array.isArray(x) ? x : []);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const FORMAT = 'compliance-regime/1';
+
+function at(o, path) {
+  let v = o;
+  for (const k of str(path).split('.')) v = v?.[k];
+  return v;
+}
+
+function fill(text, artifacts) {
+  let whole = true;
+  const out = str(text).replace(/\{(\w+)\.([\w.]+)\}/g, (m, a, p) => {
+    const v = at(artifacts?.[a], p);
+    if (['number', 'string'].includes(typeof v)) return String(v);
+    whole = false;
+    return m;
+  });
+  return whole ? out : null;
+}
+
+function fillAll(map, artifacts) {
+  return Object.fromEntries(Object.entries(Object(map)).map(([k, t]) => [k, fill(t, artifacts)]));
+}
+
+function check(c, artifacts, cited) {
+  if (c?.cite === true) return cited === true;
+  const a = artifacts?.[c?.artifact];
+  if (typeof c?.step === 'string') return arr(a?.steps).some((s) => s?.name === c.step && s?.ok === true);
+  const v = at(a, c?.path);
+  if (typeof c?.min === 'number') return typeof v === 'number' && v >= c.min;
+  return Object.hasOwn(Object(c), 'expect') && v === c.expect;
+}
+
+/** quotesOf(cite) → the quoted words of the primary source: one string or several, empty ones dropped */
+const quotesOf = (cite) => [cite?.quote].flat().filter((q) => str(q) !== '');
+
+const citeProblems = (cite) => {
+  const out = [];
+  if (str(cite?.label) === '') out.push('no cite label');
+  if (!/^https:\/\/\S+$/.test(str(cite?.url))) out.push('the cite url is not https');
+  if (quotesOf(cite).length === 0) out.push('no quote from the primary source');
+  return out;
+};
+
+const NEED = ['id', 'obligation', 'feature'];
+function problems(row, regimeIds) {
+  const out = NEED.filter((k) => str(row?.[k]) === '').map((k) => `no ${k}`);
+  if (!arr(regimeIds).includes(row?.regime)) out.push('no such regime in this set');
+  out.push(...citeProblems(row?.cite));
+  if (str(row?.proof?.text) === '') out.push('no proof text');
+  if (arr(row?.proof?.checks).length === 0) out.push('no proof check');
+  return out;
+}
+
+function verified(x, cites) {
+  const rec = cites?.items?.[x?.id];
+  return rec?.found === true && JSON.stringify(rec.quotes) === JSON.stringify(quotesOf(x?.cite));
+}
+
+function resolve(sets, artifacts, cites) {
+  const out = arr(sets).map((set) => {
+    const ids = arr(set?.regimes).map((g) => g?.id);
+    return { set, rows: arr(set?.rows).map((row) => {
+      const bad = problems(row, ids), shown = bad.length === 0 && verified(row, cites);
+      const text = shown ? fill(row.proof.text, artifacts) : null;
+      const proven = text !== null && arr(row?.proof?.checks).every((c) => check(c, artifacts, true));
+      return { row, bad, shown, proven, text };
+    }) };
+  });
+  const all = out.flatMap((s) => s.rows), shown = all.filter((r) => r.shown), proven = shown.filter((r) => r.proven);
+  return { sets: out, summary: { rows: all.length, shown: shown.length, withheld: all.length - shown.length, proven: proven.length, unbacked: shown.length - proven.length, regimes: new Set(shown.map((r) => r.row.regime)).size } };
+}
+
+const quotesHTML = (cite) => quotesOf(cite).map((q) => `<q>${esc(q)}</q>`).join(' ');
+const citeLinks = (cite) => `<a class="mx-cite" href="${esc(cite.url)}" target="_blank" rel="noopener">${esc(cite.label)} ↗</a>${str(cite.mirror) === '' ? '' : ` <a class="mx-cite" href="${esc(cite.mirror)}" target="_blank" rel="noopener">archived copy ↗</a>`}`;
+
+function rowHTML(r) {
+  const { row } = r;
+  const scope = str(row.scope) === '' ? '' : `<span class="mx-scope">Scope: ${esc(row.scope)}</span>`;
+  const src = str(row.proof.href) === '' ? '' : ` <a class="mx-src" href="${esc(row.proof.href)}">the record ↗</a>`;
+  const proof = r.proven ? `<span class="mx-ok">${esc(r.text)}</span>${src}` : '<span class="mx-wait">not proven on the record: sealing now</span>';
+  return `<tr><td data-h="Obligation"><p>${esc(row.obligation)}</p>${quotesHTML(row.cite)} ${citeLinks(row.cite)}</td><td data-h="How the console answers it"><p>${esc(row.feature)}</p>${scope}</td><td data-h="Proof you can check">${proof}</td></tr>`;
+}
+
+function render(resolved) {
+  return arr(resolved?.sets).map(({ set, rows }) => arr(set?.regimes).map((g) => {
+    const mine = arr(rows).filter((r) => r.shown && r.row.regime === g?.id);
+    if (!mine.length) return '';
+    return `<details class="mx-group"><summary><b>${esc(g.name)}</b><span class="mx-count">${mine.filter((r) => r.proven).length} of ${mine.length} proven on the record</span></summary><table class="mx"><thead><tr><th>Obligation</th><th>How the console answers it</th><th>Proof you can check</th></tr></thead><tbody>${mine.map(rowHTML).join('')}</tbody></table></details>`;
+  }).join('')).join('');
+}
+
+function renderExposure(sets, cites) {
+  const items = arr(sets).flatMap((set) => arr(set?.exposure)).filter((x) => str(x?.claim) !== '' && citeProblems(x?.cite).length === 0 && verified(x, cites));
+  if (!items.length) return '<p class="mx-wait">sealing now</p>';
+  return `<ul class="mx-exposure">${items.map((x) => `<li><p>${esc(x.claim)}</p>${quotesHTML(x.cite)} ${citeLinks(x.cite)}</li>`).join('')}</ul>`;
+}
+
+function summaryLine(s) {
+  return `${s?.shown ?? 0} obligations · ${s?.regimes ?? 0} regimes · ${s?.proven ?? 0} proven on the record · ${s?.unbacked ?? 0} unbacked${s?.withheld ? ` · ${s.withheld} withheld until verified` : ''}`;
+}
+return { FORMAT, at, fill, fillAll, check, quotesOf, problems, verified, resolve, render, renderExposure, summaryLine };
+})();
+
+// app.js — the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
+// Every number it writes is worked out here: the claims from data/run.json by src/claims.mjs, and the compliance matrix,
+// the exposure list and every proof chip from the recorded artifacts by the matrix engine. With no record, it says "sealing now".
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
+const SEALING = '<span class="tag gd">sealing now</span>';
+const S = { run: null, verdicts: [], crystal: null, law: null };
+
+function redLine() {
+  const h = S.run && S.run.s5 && S.run.s5.hard;
+  if (!h || !Number.isInteger(h.found) || !Number.isInteger(h.planted)) return SEALING;
+  const ok = h.found * 2 >= h.planted;
+  return `<span class="tag ${ok ? 'cy' : 'rd'}">${ok ? 'pass' : 'open red'}</span> The proposer found ${h.found} of ${h.planted} planted records written in other words. It matches the words of each standard's list, not their meaning. The meaning layer proposes next, and the kernel will still cite the line or refuse.`;
+}
+function render() {
+  S.verdicts = CLAIMS.verdicts(S.run);
+  const rc = CLAIMS.receipts(S.run);
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run.json">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
+  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b><span>${esc(v.result)}</span>${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  $('redLine').innerHTML = redLine();
+  const n = (p) => S.verdicts.filter((v) => v.pass === p).length;
+  $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
+  if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (S.verdicts[i] ? (S.verdicts[i].pass === true ? 1 : S.verdicts[i].pass === false ? 3 : 2) : 0)));
+}
+function rejudge() {
+  const again = CLAIMS.verdicts(S.run);
+  $('rejudgeOut').innerHTML = S.run ? `<span class="pass">Judged again here.</span> ${again.map((v) => `${v.id} ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL' : 'pending'}`).join(', ')}` : 'There is no recorded run yet: every claim is pending.';
+}
+// the compliance matrix: every obligation set named in data/regimes/index.json, rendered by the gated engine against
+// the records on file. A new regime is a new data file named there: this function does not change.
+async function law() {
+  const index = await getJSON('data/regimes/index.json');
+  const sets = (await Promise.all(((index && index.sets) || []).map((id) => getJSON(`data/regimes/${id}.json`)))).filter(Boolean);
+  const [cites, walk, gates, vendor, engine, chips] = await Promise.all(['data/cites.json', 'data/walk.json', 'data/gates.json', 'kernels/defensible/VENDOR-HASHES.json', 'kernels/matrix/VENDOR.json', 'data/chips.json'].map(getJSON));
+  const artifacts = { walk, gates, vendor, engine };
+  const R = MATRIX.resolve(sets, artifacts, cites);
+  S.law = R.summary;
+  $('lawline').innerHTML = esc(MATRIX.summaryLine(R.summary));
+  const wasOpen = [...document.querySelectorAll('#matrix details')].map((d) => d.open);   // a group the reader has already opened stays open
+  $('matrix').innerHTML = MATRIX.render(R) || SEALING;
+  [...document.querySelectorAll('#matrix details')].forEach((d, i) => { if (wasOpen[i]) d.open = true; });
+  $('exposure').innerHTML = MATRIX.renderExposure(sets, cites);
+  const filled = MATRIX.fillAll(chips && chips.chips, { ...artifacts, law: R.summary });
+  for (const [k, t] of Object.entries(filled)) for (const el of document.querySelectorAll(`[data-bind="chip.${k}"]`)) el.textContent = t === null ? 'sealing now' : t;
+}
+const ready = (async () => {
+  const published = await getJSON('data/published.json');
+  S.run = published && published.run ? await getJSON('data/run.json') : null;   // asked for only when it is on file
+  render();
+  await law();
+  $('rejudge').addEventListener('click', rejudge);
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
+  if (S.crystal) { render(); S.crystal.onHover((i) => { const v = S.verdicts[i]; if (v) $('facet').innerHTML = `<b>${v.id} ${esc(v.name)}</b> · ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL, kept' : 'sealing now'} · ${esc(v.result)}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
+  HOUSE.reveal(document); HOUSE.light(document);
+})();
+window.__build = { ready, S, render, rejudge, law };
+</script>
+</body>
+</html>

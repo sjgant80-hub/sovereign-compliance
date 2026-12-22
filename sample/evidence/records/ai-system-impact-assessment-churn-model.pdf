@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 809 >>
+stream
+BT /F1 10.5 Tf 14 TL 56 780 Td (Northwind Analytics Ltd) Tj T* (AI System Impact Assessment - Churn scoring model) Tj T* (Document ID: AIA-001 | Version 1.0 | Controlled document) Tj T* () Tj T* (1. Intended use) Tj T* (The model ranks clients' customers by likelihood of leaving, to help clients plan retention offers.) Tj T* () Tj T* (2. Affected individuals) Tj T* (The affected individuals are the clients' customers. Clients provide the privacy notice.) Tj T* () Tj T* (3. Foreseeable misuse) Tj T* (Using scores to refuse a service would be misuse. Contracts forbid it.) Tj T* () Tj T* (4. Impact on people) Tj T* (Impact is low for individuals provided scores only guide offers.) Tj T* () Tj T* (5. Sign-off) Tj T* (Reviewed by the AI governance board and signed off by the accountable owner.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000001072 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1198
+%%EOF

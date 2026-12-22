@@ -1,0 +1,2 @@
+Northwind Analytics Ltd keeps a running list of every sign-in and every change anyone makes to the customer database.
+The list is held for a year and nobody can edit it.

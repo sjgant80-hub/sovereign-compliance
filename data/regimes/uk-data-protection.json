@@ -1,0 +1,858 @@
+{
+ "format": "compliance-regime/1",
+ "id": "uk-data-protection",
+ "title": "UK data protection: the UK GDPR after the Data (Use and Access) Act 2025, the Data Protection Act 2018 and the ICO's guidance, mapped to the records you hold",
+ "note": "Every quote is read from legislation.gov.uk or ico.org.uk. UK Article 44 was omitted on 5 February 2026 and replaced by Article 44A; the transfers row quotes 44A and the amendment note itself. The ICO's AI guidance carries a banner saying it is under review after the Act, and is cited as published. The ICO became the Information Commission on 30 September 2026 and is still referred to as the ICO.",
+ "regimes": [
+  {
+   "id": "ukgdpr",
+   "name": "UK GDPR — as amended by the Data (Use and Access) Act 2025"
+  },
+  {
+   "id": "dpa2018",
+   "name": "Data Protection Act 2018"
+  },
+  {
+   "id": "ico",
+   "name": "ICO guidance — the UK data protection regulator"
+  }
+ ],
+ "rows": [
+  {
+   "id": "ukdp_a5_1_e",
+   "regime": "ukgdpr",
+   "ref": "Art 5(1)(e)",
+   "title": "Storage limitation",
+   "obligation": "Storage limitation: keep personal data identifiable for no longer than is necessary.",
+   "cite": {
+    "label": "UK GDPR Article 5(1)(e) — storage limitation",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+    "quote": "kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed"
+   },
+   "feature": "Finds your retention schedule and retention periods in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the retention records you hold; the periods are yours to set",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_1_e.status}, with {walk.rows.ukdp_a5_1_e.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a5_1_e.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a5_1_e.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "retention schedule",
+     "retention period",
+     "retention policy",
+     "data retention"
+    ],
+    "support": [],
+    "want": "a retention schedule with periods",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a5_1_f",
+   "regime": "ukgdpr",
+   "ref": "Art 5(1)(f)",
+   "title": "Integrity and confidentiality",
+   "obligation": "The security principle: personal data is processed securely, shut to anyone unauthorised.",
+   "cite": {
+    "label": "UK GDPR Article 5(1)(f) — integrity and confidentiality",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+    "quote": "processed in a manner that ensures appropriate security of the personal data, including protection against unauthorised or unlawful processing"
+   },
+   "feature": "Nothing leaves the device and no supplier holds a copy of what you load. Finds your own security measures in the files you load, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_1_f.status}, with {walk.rows.ukdp_a5_1_f.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a5_1_f.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a5_1_f.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "offOrigin.length",
+      "expect": 0
+     },
+     {
+      "artifact": "walk",
+      "path": "bodyCalls.length",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "appropriate security",
+     "security measures",
+     "encryption at rest",
+     "access controls"
+    ],
+    "support": [],
+    "want": "a statement of the security measures protecting personal data",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a5_2",
+   "regime": "ukgdpr",
+   "ref": "Art 5(2)",
+   "title": "Accountability",
+   "obligation": "Accountability: be able to demonstrate that you comply, not only comply.",
+   "cite": {
+    "label": "UK GDPR Article 5(2) — accountability",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+    "quote": "The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1"
+   },
+   "feature": "The receipt is the accountability record: every mapping, every refusal and every sign-off in a hash chain that anyone holding your files can run again.",
+   "scope": "the tool's part of your accountability record",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a5_2.status}, with {walk.rows.ukdp_a5_2.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a5_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a5_2.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "receiptExport.entries",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "re-run the receipt in the tab: the chain is whole and every citation reads back"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "accountability",
+     "demonstrate compliance"
+    ],
+    "support": [],
+    "want": "a record that shows how compliance is demonstrated",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a24_1",
+   "regime": "ukgdpr",
+   "ref": "Art 24(1)",
+   "title": "Responsibility of the controller",
+   "obligation": "Responsibility of the controller: measures to ensure, and to be able to demonstrate, that processing complies, including data protection policies.",
+   "cite": {
+    "label": "UK GDPR Article 24 — responsibility of the controller",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/24",
+    "quote": [
+     "to ensure and to be able to demonstrate that processing is performed in accordance with this Regulation",
+     "appropriate data protection policies"
+    ]
+   },
+   "feature": "Finds your data protection policy and the measures it names in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a24_1.status}, with {walk.rows.ukdp_a24_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a24_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a24_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data protection policy",
+     "data protection policies"
+    ],
+    "support": [],
+    "want": "a data protection policy",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a25_1",
+   "regime": "ukgdpr",
+   "ref": "Art 25(1)",
+   "title": "Data protection by design",
+   "obligation": "Data protection by design: build minimisation into the means of processing, from the start.",
+   "cite": {
+    "label": "UK GDPR Article 25(1) — data protection by design and by default",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+    "quote": "implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner"
+   },
+   "feature": "Minimisation is the architecture here, not a setting: the engine runs where your files already are. Nothing leaves the device and no supplier holds a copy of what you load.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a25_1.status}, with {walk.rows.ukdp_a25_1.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a25_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a25_1.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "offOrigin.length",
+      "expect": 0
+     },
+     {
+      "artifact": "walk",
+      "path": "bodyCalls.length",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data protection by design",
+     "privacy by design",
+     "data minimisation"
+    ],
+    "support": [],
+    "want": "a record of data protection by design and minimisation",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a28_1",
+   "regime": "ukgdpr",
+   "ref": "Art 28(1)",
+   "title": "Processors",
+   "obligation": "Hand personal data only to processors that give sufficient guarantees.",
+   "cite": {
+    "label": "UK GDPR Article 28(1) — processor",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+    "quote": "the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures"
+   },
+   "feature": "No one processes your files for you here: the kernel runs on your device, so the review engages no processor. Finds your own processor agreements, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a28_1.status}, with {walk.rows.ukdp_a28_1.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a28_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a28_1.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "offOrigin.length",
+      "expect": 0
+     },
+     {
+      "artifact": "walk",
+      "path": "bodyCalls.length",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data processing agreement",
+     "processor agreement",
+     "processing agreement"
+    ],
+    "support": [],
+    "want": "data processing agreements with your processors",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a30_1",
+   "regime": "ukgdpr",
+   "ref": "Art 30(1)",
+   "title": "Records of processing activities",
+   "obligation": "Keep a record of processing activities under your responsibility.",
+   "cite": {
+    "label": "UK GDPR Article 30(1) — records of processing activities",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/30",
+    "quote": "shall maintain a record of processing activities under its responsibility"
+   },
+   "feature": "Finds your record of processing activities in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a30_1.status}, with {walk.rows.ukdp_a30_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a30_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a30_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "record of processing activities",
+     "records of processing",
+     "ROPA"
+    ],
+    "support": [],
+    "want": "a record of processing activities",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a32_1",
+   "regime": "ukgdpr",
+   "ref": "Art 32(1)",
+   "title": "Security of processing",
+   "obligation": "Security of processing: technical measures that match the risk.",
+   "cite": {
+    "label": "UK GDPR Article 32(1) — security of processing",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+    "quote": "the controller and the processor shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk"
+   },
+   "feature": "Two measures, built in: processing that never leaves the device, and a hash-chained receipt in which a changed entry breaks every hash after it. Finds your own security measures, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a32_1.status}, with {walk.rows.ukdp_a32_1.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a32_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a32_1.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "receiptExport.entries",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "re-run the receipt in the tab: the chain is whole and every citation reads back"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "pseudonymisation",
+     "encryption in transit",
+     "encryption at rest",
+     "regularly testing",
+     "security of processing"
+    ],
+    "support": [],
+    "want": "the technical measures that secure processing",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a33_1",
+   "regime": "ukgdpr",
+   "ref": "Art 33(1)",
+   "title": "Notification of a personal data breach",
+   "obligation": "Notify the regulator of a personal data breach without undue delay and, where feasible, within 72 hours.",
+   "cite": {
+    "label": "UK GDPR Article 33(1) — notification of a personal data breach",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+    "quote": "without undue delay and, where feasible, not later than 72 hours after having become aware of it"
+   },
+   "feature": "Finds your breach notification procedure and the 72-hour clock in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a33_1.status}, with {walk.rows.ukdp_a33_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a33_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a33_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "72 hours",
+     "breach notification",
+     "personal data breach"
+    ],
+    "support": [],
+    "want": "a breach notification procedure",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a35_1",
+   "regime": "ukgdpr",
+   "ref": "Art 35(1)",
+   "title": "Data protection impact assessment",
+   "obligation": "Assess high-risk processing before it starts: the data protection impact assessment.",
+   "cite": {
+    "label": "UK GDPR Article 35(1) — data protection impact assessment",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+    "quote": "the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data"
+   },
+   "feature": "Finds your data protection impact assessments in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the assessment is yours to make; the console finds that it was made",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a35_1.status}, with {walk.rows.ukdp_a35_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a35_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a35_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data protection impact assessment",
+     "DPIA"
+    ],
+    "support": [],
+    "want": "a data protection impact assessment",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_a44a",
+   "regime": "ukgdpr",
+   "ref": "Art 44A",
+   "title": "Transfers to third countries",
+   "obligation": "Since 5 February 2026 the UK's transfer rule is Article 44A: personal data may go to a third country only if a transfer condition is met.",
+   "cite": {
+    "label": "UK GDPR Article 44A — general principles for transfers",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/44A",
+    "quote": [
+     "A controller or processor may transfer personal data to a third country or an international organisation only if",
+     "Art. 44A inserted (5.2.2026) by Data (Use and Access) Act 2025"
+    ]
+   },
+   "feature": "No transfer happens in this console. Nothing leaves the device and no supplier holds a copy of what you load. Finds your own transfer mechanisms, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_a44a.status}: the only line there does not stand as evidence, so a person decides; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_a44a.status",
+      "expect": "to-a-person"
+     },
+     {
+      "artifact": "walk",
+      "path": "offOrigin.length",
+      "expect": 0
+     },
+     {
+      "artifact": "walk",
+      "path": "bodyCalls.length",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "international transfer",
+     "international transfers",
+     "restricted transfer",
+     "IDTA",
+     "transfer risk assessment"
+    ],
+    "support": [],
+    "want": "a record of international transfers and their mechanism",
+    "sample": {
+     "truth": "to-a-person",
+     "family": "trap"
+    }
+   }
+  },
+  {
+   "id": "ukdp_sch1_apd",
+   "regime": "dpa2018",
+   "ref": "DPA 2018 Sch 1",
+   "title": "Appropriate policy document",
+   "obligation": "Where special category data is processed in reliance on a Schedule 1 condition, an appropriate policy document must be in place, retained and reviewed.",
+   "cite": {
+    "label": "Data Protection Act 2018, Schedule 1 — appropriate policy document",
+    "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/1",
+    "quote": [
+     "has an appropriate policy document in place",
+     "retain the appropriate policy document"
+    ]
+   },
+   "feature": "Finds your appropriate policy document in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "applies where special category or criminal offence data is processed on a Schedule 1 condition",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_sch1_apd.status}, with {walk.rows.ukdp_sch1_apd.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_sch1_apd.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_sch1_apd.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "appropriate policy document",
+     "APD"
+    ],
+    "support": [],
+    "want": "an appropriate policy document",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "ukdp_ico_local",
+   "regime": "ico",
+   "ref": "ICO AI guidance",
+   "title": "Hosting the model on the device",
+   "obligation": "The ICO names a way to cut the personal data an AI system exposes: run it on the device that already holds the data, not on a cloud server.",
+   "cite": {
+    "label": "ICO, Guidance on AI and data protection: security and data minimisation",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+    "quote": [
+     "host the ML model on the device from which the query is generated and which already collects and stores the individual's personal data",
+     "rather than being hosted on a cloud server",
+     "Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change."
+    ]
+   },
+   "feature": "That is this console's design: it runs in your browser, on the machine that already holds the files. Finds where your own AI systems are hosted, or refuses.",
+   "scope": "the ICO's AI guidance as published; the ICO has it under review after the Data (Use and Access) Act",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_local.status}, with {walk.rows.ukdp_ico_local.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_local.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_local.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "offOrigin.length",
+      "expect": 0
+     },
+     {
+      "artifact": "walk",
+      "path": "bodyCalls.length",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "self-hosted",
+     "on-device",
+     "hosted on our own infrastructure"
+    ],
+    "support": [],
+    "want": "a record of where your AI systems are hosted",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_ico_dpia",
+   "regime": "ico",
+   "ref": "ICO AI guidance",
+   "title": "A DPIA for almost any use of AI",
+   "obligation": "The ICO expects a data protection impact assessment for almost any use of AI on personal data.",
+   "cite": {
+    "label": "ICO, Guidance on AI and data protection: accountability and governance",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+    "quote": "In the vast majority of cases, the use of AI will involve a type of processing likely to result in a high risk to individuals' rights and freedoms, and will therefore trigger the legal requirement for you to undertake a DPIA."
+   },
+   "feature": "Finds your DPIA for each AI system that touches personal data in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the ICO's AI guidance as published, under ICO review; the assessment itself is yours to make",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_dpia.status}, with {walk.rows.ukdp_ico_dpia.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_dpia.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_dpia.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data protection impact assessment",
+     "DPIA"
+    ],
+    "support": [],
+    "want": "a DPIA covering the AI system",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_ico_supply",
+   "regime": "ico",
+   "ref": "ICO AI guidance",
+   "title": "Third-party code and suppliers",
+   "obligation": "The ICO warns that AI systems lean heavily on third-party code and suppliers, and asks for security across that whole chain.",
+   "cite": {
+    "label": "ICO, Guidance on AI and data protection: security and data minimisation",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+    "quote": "your use of AI systems is also likely to rely heavily on third party code relationships with suppliers"
+   },
+   "feature": "The code is not a black box you rent: it is MIT-licensed, the review kernel is pinned byte for byte to the gated product, and every kernel is mutation-gated before it ships. Finds your own supplier assessments, or refuses.",
+   "scope": "the ICO's AI guidance as published, under ICO review",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_supply.status}, with {walk.rows.ukdp_ico_supply.cites} cited lines read back from the files; mutation gate {gates.killed}/{gates.total}, {vendor.count} kernel files byte-identical to the live product",
+    "href": "data/gates.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_supply.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_supply.cites",
+      "min": 1
+     },
+     {
+      "artifact": "gates",
+      "path": "clean",
+      "expect": true
+     },
+     {
+      "artifact": "vendor",
+      "path": "count",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "supplier assessment",
+     "supplier security assessment",
+     "software supply chain"
+    ],
+    "support": [],
+    "want": "supplier security assessments",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_ico_docs",
+   "regime": "ico",
+   "ref": "ICO documentation guide",
+   "title": "Documenting your processing",
+   "obligation": "The ICO's accountability checklist: document all the applicable information under Article 30(1).",
+   "cite": {
+    "label": "ICO, Accountability and governance: documentation",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/",
+    "quote": "we document all the applicable information under Article 30(1) of the UK GDPR"
+   },
+   "feature": "Finds your documented processing activities in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_docs.status}, with {walk.rows.ukdp_ico_docs.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_docs.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_docs.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "record of processing activities",
+     "records of processing",
+     "ROPA"
+    ],
+    "support": [],
+    "want": "documented processing activities",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "ukdp_ico_breach",
+   "regime": "ico",
+   "ref": "ICO breach guide",
+   "title": "Recording every personal data breach",
+   "obligation": "The ICO: keep a record of any personal data breaches, whether or not you must notify.",
+   "cite": {
+    "label": "ICO, Personal data breaches: a guide",
+    "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+    "quote": "You must also keep a record of any personal data breaches, regardless of whether you are required to notify."
+   },
+   "feature": "Finds your breach register in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.ukdp_ico_breach.status}, with {walk.rows.ukdp_ico_breach.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_breach.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.ukdp_ico_breach.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "breach register",
+     "breach log",
+     "incident register"
+    ],
+    "support": [],
+    "want": "a register of personal data breaches",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  }
+ ],
+ "exposure": [
+  {
+   "id": "x_ukgdpr_fine",
+   "claim": "The UK GDPR's ceiling for breaching its basic processing principles: £17,500,000 or, for an undertaking, 4% of worldwide annual turnover, whichever is higher.",
+   "cite": {
+    "label": "UK GDPR Article 83(5)",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+    "quote": [
+     "£17,500,000",
+     "or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher",
+     "the basic principles for processing"
+    ]
+   }
+  },
+  {
+   "id": "x_ukgdpr_fine_records",
+   "claim": "The ceiling for failing the controller's own obligations, among them security, records of processing, impact assessments and breach notification (Articles 25 to 39): £8,700,000 or, for an undertaking, 2% of worldwide annual turnover, whichever is higher.",
+   "cite": {
+    "label": "UK GDPR Article 83(4)",
+    "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+    "quote": [
+     "£8,700,000",
+     "or in the case of an undertaking, up to 2 % of the total worldwide annual turnover of the preceding financial year, whichever is higher",
+     "the obligations of the controller and the processor pursuant to Articles 8, 11, 25 to 39 and 42 and 43"
+    ]
+   }
+  }
+ ]
+}

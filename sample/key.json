@@ -1,0 +1,31 @@
+{
+ "note": "The planted truth for what is not already in the regime data (each row there carries its own: evidenced, refused, or to-a-person). hard: records that evidence an obligation in words the regime does not carry. decoys: records that carry the words but name no organisation. unread: a scan.",
+ "hard": [
+  {
+   "file": "notes/who-did-what.txt",
+   "set": "iso-27001",
+   "row": "i27001_a8_15"
+  },
+  {
+   "file": "notes/leavers-checklist.txt",
+   "set": "soc2",
+   "row": "soc2_cc6_3"
+  },
+  {
+   "file": "notes/office-walkround.txt",
+   "set": "iso-45001",
+   "row": "i45001_c6_1_2"
+  },
+  {
+   "file": "notes/monday-model-check.txt",
+   "set": "iso-42001",
+   "row": "i42001_c9_1"
+  }
+ ],
+ "decoys": [
+  "downloads/generic-compliance-templates.txt"
+ ],
+ "unread": [
+  "records/signed-supplier-agreement-scan.pdf"
+ ]
+}

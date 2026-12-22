@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 1059 >>
+stream
+BT /F1 10.5 Tf 14 TL 56 780 Td (Northwind Analytics Ltd) Tj T* (Model card - Churn score v3) Tj T* (Document ID: MC-003 | Version 3.0 | Controlled document) Tj T* () Tj T* (Intended use: rank clients' customers by churn likelihood.) Tj T* (Deployment: self-hosted on Northwind infrastructure. No customer data leaves the Northwind environment.) Tj T* (Release criteria: AUC at least 0.80 and no group gap above five points on the fairness check before every release.) Tj T* (Performance metrics: AUC, precision at the top decile, reliability by group.) Tj T* (Drift monitoring: weekly comparison of the live score distribution with the training data.) Tj T* (Data quality checks: missing values, range checks and duplicate checks on every load.) Tj T* (Data validation: schema validation on every input file; reconciliation of row counts after each run.) Tj T* (Traceability: every score carries the model version identifier and the data lineage back to the source extract.) Tj T* (Limitations: not suitable for decisions about credit or employment.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000001323 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1449
+%%EOF

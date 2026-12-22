@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.woff2 binary
+vendor/light/** -text
+
+# the vendored kernels, the sample evidence and the sample pack are served byte-for-byte: no end-of-line conversion
+kernels/** -text
+sample/** -text

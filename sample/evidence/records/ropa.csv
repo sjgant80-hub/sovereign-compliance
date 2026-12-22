@@ -1,0 +1,6 @@
+Northwind Analytics Ltd - Record of processing activities (ROPA) under Article 30
+Processing,Purpose,Data subjects,Categories of data,Recipients,Retention period,Security measures
+Customer analytics,Provide analytics to customers,Customer staff,Business contact details,None,Contract term plus six years,Encryption and access controls
+Churn scoring,Predict customer churn for clients,Client customers,Account and usage data,Client only,Thirteen months,Encryption and access controls
+Payroll,Pay staff,Employees,Pay and bank details,Payroll provider,Six years,Encryption and access controls
+Recruitment,Hire staff,Candidates,CVs and interview notes,None,Six months,Access controls

@@ -1,0 +1,5 @@
+Northwind Analytics Ltd - Response to a customer's security questionnaire
+14. Monitoring: We do not operate a SIEM and we do not run security monitoring outside office hours.
+15. Transfers: Northwind does not make international transfers of personal data.
+16. Testing: We do not currently run a penetration test. Vulnerability scans run monthly.
+17. Customers: We did not run a customer satisfaction survey in 2026.

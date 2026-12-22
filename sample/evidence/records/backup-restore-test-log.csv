@@ -1,0 +1,5 @@
+Northwind Analytics Ltd - Backup and restore test log
+Date,System,Backup taken,Restore test result,Tested by
+2026-03-14,Production database,Yes,Passed in 42 minutes,IT Manager
+2026-06-13,Production database,Yes,Passed in 39 minutes,IT Manager
+2026-09-12,Production database,Yes,Passed in 41 minutes,IT Manager

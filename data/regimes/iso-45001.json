@@ -1,0 +1,545 @@
+{
+ "format": "compliance-regime/1",
+ "id": "iso-45001",
+ "title": "ISO 45001:2018: an occupational health and safety management system, mapped to the records you hold",
+ "note": "Each row quotes the clause number and title from the contents of the standard's free preview (the Irish adoption, I.S. EN ISO 45001:2023, whose text is ISO 45001:2018). The standard is sold by ISO, and its wording is not reproduced.",
+ "regimes": [
+  {
+   "id": "iso45001",
+   "name": "ISO 45001:2018 — occupational health and safety management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)"
+  }
+ ],
+ "rows": [
+  {
+   "id": "i45001_c5_2",
+   "regime": "iso45001",
+   "ref": "clause 5.2",
+   "title": "OH&S policy",
+   "obligation": "5 Leadership and worker participation → OH&S policy (clause 5.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 5.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "5 Leadership and worker participation",
+     "5.2 OH&S policy"
+    ]
+   },
+   "feature": "Finds your health and safety policy and its approval in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; the clause is judged by your auditor",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c5_2.status}, with {walk.rows.i45001_c5_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c5_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c5_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "health and safety policy",
+     "OH&S policy"
+    ],
+    "support": [],
+    "want": "an approved health and safety policy",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i45001_c5_4",
+   "regime": "iso45001",
+   "ref": "clause 5.4",
+   "title": "Consultation and participation of workers",
+   "obligation": "5 Leadership and worker participation → Consultation and participation of workers (clause 5.4).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 5.4, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "5 Leadership and worker participation",
+     "5.4 Consultation and participation of workers"
+    ]
+   },
+   "feature": "Finds records of consulting workers: committee minutes and representatives in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c5_4.status}, with {walk.rows.i45001_c5_4.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c5_4.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c5_4.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "health and safety committee",
+     "worker representatives",
+     "worker consultation"
+    ],
+    "support": [],
+    "want": "records of worker consultation",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i45001_c6_1_2",
+   "regime": "iso45001",
+   "ref": "clause 6.1.2",
+   "title": "Hazard identification and assessment of risks and opportunities",
+   "obligation": "6 Planning → Hazard identification and assessment of risks and opportunities (clause 6.1.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 6.1.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "6 Planning",
+     "6.1.2 Hazard identification and assessment of risks and opportunities"
+    ]
+   },
+   "feature": "Finds your hazard register and the risk assessments behind it in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c6_1_2.status}, with {walk.rows.i45001_c6_1_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c6_1_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c6_1_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "hazard identification",
+     "hazard register",
+     "workplace risk assessment",
+     "display screen equipment"
+    ],
+    "support": [],
+    "want": "a hazard register or workplace risk assessments",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i45001_c6_1_3",
+   "regime": "iso45001",
+   "ref": "clause 6.1.3",
+   "title": "Determination of legal requirements and other requirements",
+   "obligation": "6 Planning → Determination of legal requirements and other requirements (clause 6.1.3).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 6.1.3, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "6 Planning",
+     "6.1.3 Determination of legal requirements and other requirements"
+    ]
+   },
+   "feature": "Finds your register of the legal requirements that bear on health and safety in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c6_1_3.status}, with {walk.rows.i45001_c6_1_3.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c6_1_3.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c6_1_3.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "legal register",
+     "legal requirements register",
+     "compliance obligations register"
+    ],
+    "support": [],
+    "want": "a register of legal and other requirements",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i45001_c7_2",
+   "regime": "iso45001",
+   "ref": "clause 7.2",
+   "title": "Competence",
+   "obligation": "7 Support → Competence (clause 7.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 7.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "7 Support",
+     "7.2 Competence"
+    ]
+   },
+   "feature": "Finds health and safety training and competence records in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c7_2.status}, with {walk.rows.i45001_c7_2.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c7_2.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c7_2.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "health and safety training",
+     "first aid training",
+     "OH&S competence"
+    ],
+    "support": [],
+    "want": "health and safety training records",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i45001_c7_5_3",
+   "regime": "iso45001",
+   "ref": "clause 7.5.3",
+   "title": "Control of documented information",
+   "obligation": "7 Support → Control of documented information (clause 7.5.3).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 7.5.3, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "7 Support",
+     "7.5.3 Control of documented information"
+    ]
+   },
+   "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c7_5_3.status}, with {walk.rows.i45001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c7_5_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c7_5_3.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "receiptExport.entries",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "re-run the receipt in the tab: the chain is whole and every citation reads back"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "document control",
+     "document register",
+     "version history",
+     "controlled document"
+    ],
+    "support": [],
+    "want": "a document control procedure or register",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i45001_c8_1_2",
+   "regime": "iso45001",
+   "ref": "clause 8.1.2",
+   "title": "Eliminating hazards and reducing OH&S risks",
+   "obligation": "8 Operation → Eliminating hazards and reducing OH&S risks (clause 8.1.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 8.1.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "8 Operation",
+     "8.1.2 Eliminating hazards and reducing OH&S risks"
+    ]
+   },
+   "feature": "Finds how hazards are removed or reduced: the order of controls you apply in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c8_1_2.status}, with {walk.rows.i45001_c8_1_2.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c8_1_2.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c8_1_2.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "hierarchy of controls",
+     "eliminate the hazard",
+     "eliminating hazards"
+    ],
+    "support": [],
+    "want": "a record of how hazards are eliminated or reduced",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i45001_c8_2",
+   "regime": "iso45001",
+   "ref": "clause 8.2",
+   "title": "Emergency preparedness and response",
+   "obligation": "8 Operation → Emergency preparedness and response (clause 8.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 8.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "8 Operation",
+     "8.2 Emergency preparedness and response"
+    ]
+   },
+   "feature": "Finds your emergency procedure: evacuation, first aid and who is responsible in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c8_2.status}, with {walk.rows.i45001_c8_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c8_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c8_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "emergency procedure",
+     "fire evacuation",
+     "fire marshal",
+     "first aid"
+    ],
+    "support": [],
+    "want": "an emergency preparedness procedure",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i45001_c9_1_2",
+   "regime": "iso45001",
+   "ref": "clause 9.1.2",
+   "title": "Evaluation of compliance",
+   "obligation": "9 Performance evaluation → Evaluation of compliance (clause 9.1.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 9.1.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "9 Performance evaluation",
+     "9.1.2 Evaluation of compliance"
+    ]
+   },
+   "feature": "Finds your evaluation of compliance with legal and other requirements in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c9_1_2.status}, with {walk.rows.i45001_c9_1_2.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c9_1_2.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c9_1_2.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "compliance evaluation",
+     "evaluation of compliance",
+     "legal compliance review"
+    ],
+    "support": [],
+    "want": "a record of compliance evaluation",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i45001_c9_2",
+   "regime": "iso45001",
+   "ref": "clause 9.2",
+   "title": "Internal audit",
+   "obligation": "9 Performance evaluation → Internal audit (clause 9.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 9.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "9 Performance evaluation",
+     "9.2 Internal audit"
+    ]
+   },
+   "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c9_2.status}, with {walk.rows.i45001_c9_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c9_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c9_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "internal audit",
+     "audit programme",
+     "audit report"
+    ],
+    "support": [],
+    "want": "an internal audit programme and report",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i45001_c10_2",
+   "regime": "iso45001",
+   "ref": "clause 10.2",
+   "title": "Incident, nonconformity and corrective action",
+   "obligation": "10 Improvement → Incident, nonconformity and corrective action (clause 10.2).",
+   "cite": {
+    "label": "ISO 45001:2018, clause 10.2, contents",
+    "url": "https://www.iso.org/standard/63787.html",
+    "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "mirror": "https://www.intertekinform.com/preview/1286998501315.pdf",
+    "quote": [
+     "10 Improvement",
+     "10.2 Incident, nonconformity and corrective action"
+    ]
+   },
+   "feature": "Finds your accident book and incident investigations, with the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i45001_c10_2.status}, with {walk.rows.i45001_c10_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c10_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i45001_c10_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "accident book",
+     "near miss",
+     "incident investigation",
+     "corrective action"
+    ],
+    "support": [],
+    "want": "an incident record with corrective action",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  }
+ ],
+ "exposure": []
+}

@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 538 >>
+stream
+BT /F1 10.5 Tf 14 TL 56 780 Td (Northwind Analytics Ltd) Tj T* (Logging and Audit Trail Procedure) Tj T* (Document ID: PRO-005 | Version 1.2 | Controlled document) Tj T* () Tj T* (1. Northwind systems write an event log for sign-ins, administrator actions and changes to customer data.) Tj T* (2. The audit log is stored on a separate system that administrators cannot change.) Tj T* (3. Log retention is twelve months online and seven years archived.) Tj T* (4. Logs are reviewed every week by the Information Security Manager.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000801 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+927
+%%EOF

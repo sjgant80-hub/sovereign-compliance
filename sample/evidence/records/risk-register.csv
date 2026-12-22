@@ -1,0 +1,7 @@
+Northwind Analytics Ltd - Risk register (information security and AI)
+Risk ID,Risk,Likelihood,Impact,Owner,Treatment,Status
+R-01,Customer data exposed through a supplier failure,Medium,High,Information Security Manager,Supplier assessment and encryption,Open
+R-02,Churn model drifts and gives unfair scores,Medium,High,Head of Data Science,Drift checks and human review,Open
+R-03,Laptop lost or stolen,Medium,Medium,IT Manager,Disk encryption and remote wipe,Closed
+R-04,Ransomware on the office network,Low,High,IT Manager,Backups and restore tests,Open
+R-05,Key person leaves,Medium,Medium,Chief Executive,Handover documentation,Open

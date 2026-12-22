@@ -1,0 +1,4 @@
+Northwind Analytics Ltd - Incident register (including personal data breaches)
+Incident ID,Date,Description,Severity,Personal data breach,Root cause,Corrective action,Status
+INC-014,2026-05-11,Phishing email opened by one employee,Low,No,Missing mail filter rule,Rule added and staff reminded,Closed
+INC-019,2026-08-03,Report emailed to the wrong client contact,Medium,Yes,Manual send step,Send step automated and the ICO told within 72 hours,Closed

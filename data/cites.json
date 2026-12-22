@@ -1,0 +1,1772 @@
+{
+ "format": "cites/1",
+ "at": "2026-12-22",
+ "note": "Each citation on the page, checked against its primary source: found is true only when every quoted phrase is in the text of a source as read on that date. sha256 is of the bytes read (a page that changes on every request has a different one each time).",
+ "items": {
+  "i42001_c4_3": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "4 Context of the organization",
+    "4.3 Determining the scope of the AI management system"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c5_2": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "5 Leadership",
+    "5.2 AI policy"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c5_3": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "5 Leadership",
+    "5.3 Roles, responsibilities and authorities"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c6_1_2": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.1.2 AI risk assessment"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c6_1_4": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.1.4 AI system impact assessment"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c6_2": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.2 AI objectives and planning to achieve them"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c7_5_3": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.5.3 Control of documented information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c8_1": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.1 Operational planning and control"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c9_1": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.1 Monitoring, measurement, analysis and evaluation"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c9_2": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.2 Internal audit"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c9_3": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.3 Management review"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i42001_c10_2": {
+   "url": "https://www.iso.org/standard/42001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "10 Improvement",
+    "10.2 Nonconformity and corrective action"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 878811,
+     "sha256": "5643a7f5fc196d0c9ab8cd31aa00ad211144c99301bb62b325d96e05a8fc3792",
+     "pages": 9
+    }
+   ]
+  },
+  "i27001_c6_1_2": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.1.2 Information security risk assessment"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    }
+   ]
+  },
+  "i27001_c6_1_3": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.1.3 Information security risk treatment"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    }
+   ]
+  },
+  "i27001_c7_5_3": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.5.3 Control of documented information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    }
+   ]
+  },
+  "i27001_c9_2": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.2 Internal audit"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    }
+   ]
+  },
+  "i27001_c9_3": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.3 Management review"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    }
+   ]
+  },
+  "i27001_c10_2": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+   "via": "fetch",
+   "quotes": [
+    "10 Improvement",
+    "10.2 Nonconformity and corrective action"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    }
+   ]
+  },
+  "i27001_a5_1": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "5.1 Policies for information security"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a5_15": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "5.15 Access control"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a5_19": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "5.19 Information security in supplier relationships"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a5_23": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "5.23 Information security for use of cloud services"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a5_24": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "5.24 Information security incident management planning and preparation"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a5_34": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "5.34 Privacy and protection of PII"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a6_3": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "6.3 Information security awareness, education and training"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a8_8": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "8.8 Management of technical vulnerabilities"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a8_12": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "8.12 Data leakage prevention"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a8_13": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "8.13 Information backup"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a8_15": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "8.15 Logging"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i27001_a8_16": {
+   "url": "https://www.iso.org/standard/27001",
+   "read": [
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+    "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf"
+   ],
+   "via": "fetch",
+   "quotes": [
+    "Annex A (normative) Information security controls reference",
+    "8.16 Monitoring activities"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 814674,
+     "sha256": "b317f23ece285d76501482199668321f1229b17990d534c02cc820d2c5faa08b",
+     "pages": 7
+    },
+    {
+     "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+     "kind": "pdf",
+     "bytes": 844501,
+     "sha256": "4ad86e1212382700fb2f09cff284f94a99af1e9a2ee2e07fbb6412b57ec8db64",
+     "pages": 11
+    }
+   ]
+  },
+  "i9001_c6_2": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.2 Quality objectives and planning to achieve them"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c7_1_5": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.1.5 Monitoring and measuring resources"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c7_2": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.2 Competence"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c7_5_3": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.5.3 Control of documented information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c8_1": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.1 Operational planning and control"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c8_4": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.4 Control of externally provided processes, products and services"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c8_5_2": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.5.2 Identification and traceability"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c8_7": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.7 Control of nonconforming outputs"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c9_1_2": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.1.2 Customer satisfaction"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c9_2": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.2 Internal audit"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c9_3": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.3 Management review"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "i9001_c10_2": {
+   "url": "https://www.iso.org/standard/62085.html",
+   "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+   "via": "fetch",
+   "quotes": [
+    "10 Improvement",
+    "10.2 Nonconformity and corrective action"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+     "kind": "pdf",
+     "bytes": 1325557,
+     "sha256": "2b1703f5713d14ac3d91572c2d018dbadac9cff4c8a03a57c85cacf2eae92b38",
+     "pages": 18
+    }
+   ]
+  },
+  "x_iso9001_superseded": {
+   "url": "https://shop.standards.ie/en-ie/standards/i-s-en-iso-9001-2015-865365_saig_nsai_nsai_2058210/",
+   "read": "https://shop.standards.ie/en-ie/standards/i-s-en-iso-9001-2015-865365_saig_nsai_nsai_2058210/",
+   "via": "fetch",
+   "quotes": [
+    "Superseded date 21-09-2026",
+    "Superseded by I.S. EN ISO 9001:2026"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://shop.standards.ie/en-ie/standards/i-s-en-iso-9001-2015-865365_saig_nsai_nsai_2058210/",
+     "kind": "html",
+     "bytes": 112537,
+     "sha256": "40aa009f48aa194beaf819c6e2e3c7aa8ab23891c34271afd6d7ebce6db4783d"
+    }
+   ]
+  },
+  "i45001_c5_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "5 Leadership and worker participation",
+    "5.2 OH&S policy"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c5_4": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "5 Leadership and worker participation",
+    "5.4 Consultation and participation of workers"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c6_1_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.1.2 Hazard identification and assessment of risks and opportunities"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c6_1_3": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "6 Planning",
+    "6.1.3 Determination of legal requirements and other requirements"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c7_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.2 Competence"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c7_5_3": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "7 Support",
+    "7.5.3 Control of documented information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c8_1_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.1.2 Eliminating hazards and reducing OH&S risks"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c8_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "8 Operation",
+    "8.2 Emergency preparedness and response"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c9_1_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.1.2 Evaluation of compliance"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c9_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "9 Performance evaluation",
+    "9.2 Internal audit"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "i45001_c10_2": {
+   "url": "https://www.iso.org/standard/63787.html",
+   "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+   "via": "fetch",
+   "quotes": [
+    "10 Improvement",
+    "10.2 Incident, nonconformity and corrective action"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.intertekinform.com/preview/1286998501315.pdf",
+     "kind": "pdf",
+     "bytes": 840947,
+     "sha256": "5b1adf0513a123e4be08d2901314bae9f0b0c96ea74704b472bbd2ec7c225b28",
+     "pages": 18
+    }
+   ]
+  },
+  "ukdp_a5_1_e": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+   "via": "fetch",
+   "quotes": [
+    "kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+     "kind": "html",
+     "bytes": 44851,
+     "sha256": "7d5c4f793405e1b31067d671ffee497a6b80b9e2561ed9d633a8e286fdc4fd83"
+    }
+   ]
+  },
+  "ukdp_a5_1_f": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+   "via": "fetch",
+   "quotes": [
+    "processed in a manner that ensures appropriate security of the personal data, including protection against unauthorised or unlawful processing"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+     "kind": "html",
+     "bytes": 44851,
+     "sha256": "7d5c4f793405e1b31067d671ffee497a6b80b9e2561ed9d633a8e286fdc4fd83"
+    }
+   ]
+  },
+  "ukdp_a5_2": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+   "via": "fetch",
+   "quotes": [
+    "The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+     "kind": "html",
+     "bytes": 44851,
+     "sha256": "7d5c4f793405e1b31067d671ffee497a6b80b9e2561ed9d633a8e286fdc4fd83"
+    }
+   ]
+  },
+  "ukdp_a24_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/24",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/24",
+   "via": "fetch",
+   "quotes": [
+    "to ensure and to be able to demonstrate that processing is performed in accordance with this Regulation",
+    "appropriate data protection policies"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/24",
+     "kind": "html",
+     "bytes": 36411,
+     "sha256": "6af5863ec3c4982652d609ce62caf5a09201b97ca39c54ffa3057c3e8f0707da"
+    }
+   ]
+  },
+  "ukdp_a25_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+   "via": "fetch",
+   "quotes": [
+    "implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+     "kind": "html",
+     "bytes": 45212,
+     "sha256": "98ae105d27bba180318d681758ca17e6ce2dd73896ab064805535922c96ca4c2"
+    }
+   ]
+  },
+  "ukdp_a28_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+   "via": "fetch",
+   "quotes": [
+    "the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+     "kind": "html",
+     "bytes": 62669,
+     "sha256": "45f5c7232fae977f76210c2622a7793da5d55fd66dc49a23796f4140def68a77"
+    }
+   ]
+  },
+  "ukdp_a30_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/30",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/30",
+   "via": "fetch",
+   "quotes": [
+    "shall maintain a record of processing activities under its responsibility"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/30",
+     "kind": "html",
+     "bytes": 46688,
+     "sha256": "9dd6aaae2fdfe4bdb4609a01ab88402496730c7dbe2c2ccd77908fadeb1d5b26"
+    }
+   ]
+  },
+  "ukdp_a32_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+   "via": "fetch",
+   "quotes": [
+    "the controller and the processor shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+     "kind": "html",
+     "bytes": 39896,
+     "sha256": "2d4b5b62a1e604cbac601818d92519fdf6e24d11996af40269b5d1e10bb77597"
+    }
+   ]
+  },
+  "ukdp_a33_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+   "via": "fetch",
+   "quotes": [
+    "without undue delay and, where feasible, not later than 72 hours after having become aware of it"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+     "kind": "html",
+     "bytes": 50581,
+     "sha256": "a3b4c57bc830146773452b0de967453738644b2303e3db1a2cba3642cf8dcd79"
+    }
+   ]
+  },
+  "ukdp_a35_1": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+   "via": "fetch",
+   "quotes": [
+    "the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+     "kind": "html",
+     "bytes": 54102,
+     "sha256": "d2acc688e3c041d462d82769a704ec6913eaa1b41442ee6d911eaedde1b1fe5d"
+    }
+   ]
+  },
+  "ukdp_a44a": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/44A",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/44A",
+   "via": "fetch",
+   "quotes": [
+    "A controller or processor may transfer personal data to a third country or an international organisation only if",
+    "Art. 44A inserted (5.2.2026) by Data (Use and Access) Act 2025"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/44A",
+     "kind": "html",
+     "bytes": 36751,
+     "sha256": "72a44d708192984c65777395ecd5f6da55ee3bc4112665628558d5d5184f0525"
+    }
+   ]
+  },
+  "ukdp_sch1_apd": {
+   "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/1",
+   "read": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/1",
+   "via": "fetch",
+   "quotes": [
+    "has an appropriate policy document in place",
+    "retain the appropriate policy document"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/1",
+     "kind": "html",
+     "bytes": 212689,
+     "sha256": "8914be73dbb2da1afff531aaf8476ac105dfca179c6467b3aa5d383dda685044"
+    }
+   ]
+  },
+  "ukdp_ico_local": {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+   "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+   "via": "fetch",
+   "quotes": [
+    "host the ML model on the device from which the query is generated and which already collects and stores the individual's personal data",
+    "rather than being hosted on a cloud server",
+    "Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change."
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+     "kind": "html",
+     "bytes": 97511,
+     "sha256": "72e2fead0b45ebc279057e297b744296739e4088ba5780a2c1dfa33bea10237d"
+    }
+   ]
+  },
+  "ukdp_ico_dpia": {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+   "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+   "via": "fetch",
+   "quotes": [
+    "In the vast majority of cases, the use of AI will involve a type of processing likely to result in a high risk to individuals' rights and freedoms, and will therefore trigger the legal requirement for you to undertake a DPIA."
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+     "kind": "html",
+     "bytes": 98764,
+     "sha256": "eb5dbb8c394ef219288095082ff89d5dc1a2a90c2d53b8a54b19608704b1bad0"
+    }
+   ]
+  },
+  "ukdp_ico_supply": {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+   "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+   "via": "fetch",
+   "quotes": [
+    "your use of AI systems is also likely to rely heavily on third party code relationships with suppliers"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+     "kind": "html",
+     "bytes": 97511,
+     "sha256": "72e2fead0b45ebc279057e297b744296739e4088ba5780a2c1dfa33bea10237d"
+    }
+   ]
+  },
+  "ukdp_ico_docs": {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/",
+   "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/",
+   "via": "fetch",
+   "quotes": [
+    "we document all the applicable information under Article 30(1) of the UK GDPR"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/",
+     "kind": "html",
+     "bytes": 53871,
+     "sha256": "df14d61c0fccbd1bea3a4fc95519ec090c212792b5920796b224d8f63460da09"
+    }
+   ]
+  },
+  "ukdp_ico_breach": {
+   "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+   "read": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+   "via": "fetch",
+   "quotes": [
+    "You must also keep a record of any personal data breaches, regardless of whether you are required to notify."
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+     "kind": "html",
+     "bytes": 58463,
+     "sha256": "eae084747a381fc44e97618efd0314bd14e7000e5aebac1c7e8b59f5022e426f"
+    }
+   ]
+  },
+  "x_ukgdpr_fine": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+   "via": "fetch",
+   "quotes": [
+    "£17,500,000",
+    "or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher",
+    "the basic principles for processing"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+     "kind": "html",
+     "bytes": 81084,
+     "sha256": "6763f1fd5d0e8cf30a5613567b845f6a6740671b698e3b45e4865acd7e0bab8f"
+    }
+   ]
+  },
+  "x_ukgdpr_fine_records": {
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+   "read": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+   "via": "fetch",
+   "quotes": [
+    "£8,700,000",
+    "or in the case of an undertaking, up to 2 % of the total worldwide annual turnover of the preceding financial year, whichever is higher",
+    "the obligations of the controller and the processor pursuant to Articles 8, 11, 25 to 39 and 42 and 43"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+     "kind": "html",
+     "bytes": 81084,
+     "sha256": "6763f1fd5d0e8cf30a5613567b845f6a6740671b698e3b45e4865acd7e0bab8f"
+    }
+   ]
+  },
+  "soc2_cc2_1": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "obtains or generates and uses relevant, quality information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc3_2": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "identifies risks to the achievement of its objectives"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc4_1": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "performs ongoing and/or separate evaluations"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc5_3": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "deploys control activities through policies that establish what is expected"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc6_1": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "logical access security software, infrastructure, and architectures over protected information assets"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc6_2": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "Prior to issuing system credentials and granting system access"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc6_3": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "authorizes, modifies, or removes access to data, software, functions, and other protected information assets"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc6_7": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "restricts the transmission, movement, and removal of information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc7_2": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "monitors system components and the operation of those components for anomalies"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc7_3": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "evaluates security events to determine whether they could or have resulted in a failure"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc7_4": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "responds to identified security incidents by executing a defined incident-response program"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc8_1": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "tests, approves, and implements changes to infrastructure, data, software, and procedures"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_cc9_2": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "assesses and manages risks associated with vendors and business partners"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_c1_1": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "identifies and maintains confidential information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_c1_2": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "disposes of confidential information"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  },
+  "soc2_pi1_3": {
+   "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+   "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+   "via": "fetch",
+   "quotes": [
+    "policies and procedures over system processing"
+   ],
+   "found": true,
+   "sources": [
+    {
+     "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+     "kind": "pdf",
+     "bytes": 1064571,
+     "sha256": "7819ae9c0cbf4c9f36eb0fd783196a88cddfe86ee04a8ed6c9f48c23c7c9b3d0",
+     "pages": 101
+    }
+   ]
+  }
+ }
+}

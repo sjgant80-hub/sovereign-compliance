@@ -1,0 +1,603 @@
+{
+ "format": "compliance-regime/1",
+ "id": "iso-42001",
+ "title": "ISO/IEC 42001:2023: an AI management system, mapped to the records you hold",
+ "note": "Each row quotes the clause number and title from the contents of the standard's free preview (the standard itself is sold by ISO, and its wording is not reproduced). The console finds the lines of your records that carry the words an auditor looks for under the clause, or refuses.",
+ "regimes": [
+  {
+   "id": "iso42001",
+   "name": "ISO/IEC 42001:2023 — AI management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)"
+  }
+ ],
+ "rows": [
+  {
+   "id": "i42001_c4_3",
+   "regime": "iso42001",
+   "ref": "clause 4.3",
+   "title": "Determining the scope of the AI management system",
+   "obligation": "4 Context of the organization → Determining the scope of the AI management system (clause 4.3).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 4.3, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "4 Context of the organization",
+     "4.3 Determining the scope of the AI management system"
+    ]
+   },
+   "feature": "Finds the written scope of your AI management system: which AI systems and processes it covers in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; the clause is judged by your auditor",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c4_3.status}, with {walk.rows.i42001_c4_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c4_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c4_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "scope of the AI management system",
+     "AI management system scope",
+     "AIMS scope",
+     "AI systems in scope"
+    ],
+    "support": [],
+    "want": "a written scope for the AI management system",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c5_2",
+   "regime": "iso42001",
+   "ref": "clause 5.2",
+   "title": "AI policy",
+   "obligation": "5 Leadership → AI policy (clause 5.2).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 5.2, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "5 Leadership",
+     "5.2 AI policy"
+    ]
+   },
+   "feature": "Finds your AI policy, approved by top management, and who it binds in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c5_2.status}, with {walk.rows.i42001_c5_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c5_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c5_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "AI policy",
+     "AI governance policy",
+     "responsible AI policy"
+    ],
+    "support": [],
+    "want": "an AI policy with its approval",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c5_3",
+   "regime": "iso42001",
+   "ref": "clause 5.3",
+   "title": "Roles, responsibilities and authorities",
+   "obligation": "5 Leadership → Roles, responsibilities and authorities (clause 5.3).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 5.3, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "5 Leadership",
+     "5.3 Roles, responsibilities and authorities"
+    ]
+   },
+   "feature": "Finds named roles, responsibilities and the authority to sign off AI systems. Human oversight is the sign-off: the receipt names who decided in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c5_3.status}, with {walk.rows.i42001_c5_3.cites} cited lines read back from the files; {walk.signoff.signoffs} reviewer sign-off chained onto it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c5_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c5_3.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "signoff.signoffs",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "a reviewer signs off a mapping and it is chained onto the receipt"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "roles and responsibilities",
+     "AI governance board",
+     "accountable owner"
+    ],
+    "support": [],
+    "want": "named roles for AI governance and who signs off",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c6_1_2",
+   "regime": "iso42001",
+   "ref": "clause 6.1.2",
+   "title": "AI risk assessment",
+   "obligation": "6 Planning → AI risk assessment (clause 6.1.2).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 6.1.2, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "6 Planning",
+     "6.1.2 AI risk assessment"
+    ]
+   },
+   "feature": "Finds a recorded AI risk assessment: the risks, their likelihood and impact, and who owns them in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_1_2.status}, with {walk.rows.i42001_c6_1_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c6_1_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c6_1_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "AI risk assessment",
+     "model risk assessment",
+     "AI risk register"
+    ],
+    "support": [],
+    "want": "a recorded AI risk assessment",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c6_1_4",
+   "regime": "iso42001",
+   "ref": "clause 6.1.4",
+   "title": "AI system impact assessment",
+   "obligation": "6 Planning → AI system impact assessment (clause 6.1.4).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 6.1.4, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "6 Planning",
+     "6.1.4 AI system impact assessment"
+    ]
+   },
+   "feature": "Finds an impact assessment of each AI system on the people and groups it affects in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_1_4.status}, with {walk.rows.i42001_c6_1_4.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c6_1_4.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c6_1_4.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "AI system impact assessment",
+     "impact assessment",
+     "affected individuals",
+     "affected groups"
+    ],
+    "support": [],
+    "want": "an AI system impact assessment",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c6_2",
+   "regime": "iso42001",
+   "ref": "clause 6.2",
+   "title": "AI objectives and planning to achieve them",
+   "obligation": "6 Planning → AI objectives and planning to achieve them (clause 6.2).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 6.2, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "6 Planning",
+     "6.2 AI objectives and planning to achieve them"
+    ]
+   },
+   "feature": "Finds written AI objectives and the plan to reach them in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c6_2.status}, with {walk.rows.i42001_c6_2.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c6_2.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c6_2.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "AI objectives",
+     "objectives for AI",
+     "AI objective"
+    ],
+    "support": [],
+    "want": "written AI objectives with a plan",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i42001_c7_5_3",
+   "regime": "iso42001",
+   "ref": "clause 7.5.3",
+   "title": "Control of documented information",
+   "obligation": "7 Support → Control of documented information (clause 7.5.3).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 7.5.3, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "7 Support",
+     "7.5.3 Control of documented information"
+    ]
+   },
+   "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
+   "scope": "the lines your own records hold; the clause is judged by your auditor",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c7_5_3.status}, with {walk.rows.i42001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c7_5_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c7_5_3.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "receiptExport.entries",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "re-run the receipt in the tab: the chain is whole and every citation reads back"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "document control",
+     "document register",
+     "version history",
+     "controlled document"
+    ],
+    "support": [],
+    "want": "a document control procedure or register",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c8_1",
+   "regime": "iso42001",
+   "ref": "clause 8.1",
+   "title": "Operational planning and control",
+   "obligation": "8 Operation → Operational planning and control (clause 8.1).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 8.1, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "8 Operation",
+     "8.1 Operational planning and control"
+    ]
+   },
+   "feature": "Finds the controls you apply when an AI system is built and released: release criteria, checks, approvals in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c8_1.status}, with {walk.rows.i42001_c8_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c8_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c8_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "release criteria",
+     "deployment checklist",
+     "operational control",
+     "model release"
+    ],
+    "support": [],
+    "want": "release criteria or deployment controls",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c9_1",
+   "regime": "iso42001",
+   "ref": "clause 9.1",
+   "title": "Monitoring, measurement, analysis and evaluation",
+   "obligation": "9 Performance evaluation → Monitoring, measurement, analysis and evaluation (clause 9.1).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 9.1, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "9 Performance evaluation",
+     "9.1 Monitoring, measurement, analysis and evaluation"
+    ]
+   },
+   "feature": "Finds how you monitor an AI system once it runs: performance measures and drift checks in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_1.status}, with {walk.rows.i42001_c9_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c9_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c9_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "drift monitoring",
+     "performance monitoring",
+     "model monitoring",
+     "performance metrics"
+    ],
+    "support": [],
+    "want": "monitoring of live AI system performance",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c9_2",
+   "regime": "iso42001",
+   "ref": "clause 9.2",
+   "title": "Internal audit",
+   "obligation": "9 Performance evaluation → Internal audit (clause 9.2).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 9.2, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "9 Performance evaluation",
+     "9.2 Internal audit"
+    ]
+   },
+   "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_2.status}, with {walk.rows.i42001_c9_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c9_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c9_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "internal audit",
+     "audit programme",
+     "audit report"
+    ],
+    "support": [],
+    "want": "an internal audit programme and report",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c9_3",
+   "regime": "iso42001",
+   "ref": "clause 9.3",
+   "title": "Management review",
+   "obligation": "9 Performance evaluation → Management review (clause 9.3).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 9.3, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "9 Performance evaluation",
+     "9.3 Management review"
+    ]
+   },
+   "feature": "Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c9_3.status}, with {walk.rows.i42001_c9_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c9_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c9_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "management review",
+     "review minutes"
+    ],
+    "support": [],
+    "want": "management review minutes",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i42001_c10_2",
+   "regime": "iso42001",
+   "ref": "clause 10.2",
+   "title": "Nonconformity and corrective action",
+   "obligation": "10 Improvement → Nonconformity and corrective action (clause 10.2).",
+   "cite": {
+    "label": "ISO/IEC 42001:2023, clause 10.2, contents",
+    "url": "https://www.iso.org/standard/42001",
+    "read": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "mirror": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+    "quote": [
+     "10 Improvement",
+     "10.2 Nonconformity and corrective action"
+    ]
+   },
+   "feature": "Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i42001_c10_2.status}, with {walk.rows.i42001_c10_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c10_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i42001_c10_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "nonconformity",
+     "corrective action",
+     "root cause"
+    ],
+    "support": [],
+    "want": "a record of nonconformities and corrective actions",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  }
+ ],
+ "exposure": []
+}

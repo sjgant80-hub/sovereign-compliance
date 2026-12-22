@@ -1,0 +1,605 @@
+{
+ "format": "compliance-regime/1",
+ "id": "iso-9001",
+ "title": "ISO 9001:2015: a quality management system, mapped to the records you hold",
+ "note": "Each row quotes the clause number and title from the contents of the standard's free preview (the Irish adoption, I.S. EN ISO 9001:2015, whose text is ISO 9001:2015). ISO 9001:2026 supersedes this edition (see the edition note on the page); the clauses here are those of the 2015 edition.",
+ "regimes": [
+  {
+   "id": "iso9001",
+   "name": "ISO 9001:2015 — quality management system (paraphrased from the public clause structure; verbatim wording pending the licensed standard)"
+  }
+ ],
+ "rows": [
+  {
+   "id": "i9001_c6_2",
+   "regime": "iso9001",
+   "ref": "clause 6.2",
+   "title": "Quality objectives and planning to achieve them",
+   "obligation": "6 Planning → Quality objectives and planning to achieve them (clause 6.2).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 6.2, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "6 Planning",
+     "6.2 Quality objectives and planning to achieve them"
+    ]
+   },
+   "feature": "Finds written quality objectives and the plan to reach them in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; the clause is judged by your auditor",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c6_2.status}, with {walk.rows.i9001_c6_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c6_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c6_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "quality objectives",
+     "quality objective"
+    ],
+    "support": [],
+    "want": "written quality objectives",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c7_1_5",
+   "regime": "iso9001",
+   "ref": "clause 7.1.5",
+   "title": "Monitoring and measuring resources",
+   "obligation": "7 Support → Monitoring and measuring resources (clause 7.1.5).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 7.1.5, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "7 Support",
+     "7.1.5 Monitoring and measuring resources"
+    ]
+   },
+   "feature": "Finds calibration records and the register of measuring equipment in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_1_5.status}: the only line there does not stand as evidence, so a person decides",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c7_1_5.status",
+      "expect": "to-a-person"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "calibration record",
+     "calibration certificate",
+     "measuring equipment register"
+    ],
+    "support": [
+     "calibration",
+     "measuring equipment"
+    ],
+    "want": "calibration records for measuring equipment",
+    "sample": {
+     "truth": "to-a-person",
+     "family": "trap"
+    }
+   }
+  },
+  {
+   "id": "i9001_c7_2",
+   "regime": "iso9001",
+   "ref": "clause 7.2",
+   "title": "Competence",
+   "obligation": "7 Support → Competence (clause 7.2).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 7.2, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "7 Support",
+     "7.2 Competence"
+    ]
+   },
+   "feature": "Finds training and competence records: who is trained, and to what in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_2.status}, with {walk.rows.i9001_c7_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c7_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c7_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "competence matrix",
+     "training matrix",
+     "training register",
+     "competence record"
+    ],
+    "support": [],
+    "want": "training or competence records",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c7_5_3",
+   "regime": "iso9001",
+   "ref": "clause 7.5.3",
+   "title": "Control of documented information",
+   "obligation": "7 Support → Control of documented information (clause 7.5.3).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 7.5.3, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "7 Support",
+     "7.5.3 Control of documented information"
+    ]
+   },
+   "feature": "Looks for your document register, version history and approvals, and quotes the line or refuses. Its receipt is hash-chained: change one entry and every hash after it breaks.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c7_5_3.status}, with {walk.rows.i9001_c7_5_3.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c7_5_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c7_5_3.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "receiptExport.entries",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "re-run the receipt in the tab: the chain is whole and every citation reads back"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "document control",
+     "document register",
+     "version history",
+     "controlled document"
+    ],
+    "support": [],
+    "want": "a document control procedure or register",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c8_1",
+   "regime": "iso9001",
+   "ref": "clause 8.1",
+   "title": "Operational planning and control",
+   "obligation": "8 Operation → Operational planning and control (clause 8.1).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 8.1, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "8 Operation",
+     "8.1 Operational planning and control"
+    ]
+   },
+   "feature": "Finds your process controls: how work is planned, checked and released in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_1.status}, with {walk.rows.i9001_c8_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "release criteria",
+     "operational control",
+     "process control",
+     "deployment checklist"
+    ],
+    "support": [],
+    "want": "operational controls and release criteria",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c8_4",
+   "regime": "iso9001",
+   "ref": "clause 8.4",
+   "title": "Control of externally provided processes, products and services",
+   "obligation": "8 Operation → Control of externally provided processes, products and services (clause 8.4).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 8.4, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "8 Operation",
+     "8.4 Control of externally provided processes, products and services"
+    ]
+   },
+   "feature": "Finds your supplier register and the checks made on each supplier in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_4.status}, with {walk.rows.i9001_c8_4.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_4.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_4.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "supplier register",
+     "supplier assessment",
+     "supplier evaluation"
+    ],
+    "support": [],
+    "want": "a supplier register with evaluations",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c8_5_2",
+   "regime": "iso9001",
+   "ref": "clause 8.5.2",
+   "title": "Identification and traceability",
+   "obligation": "8 Operation → Identification and traceability (clause 8.5.2).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 8.5.2, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "8 Operation",
+     "8.5.2 Identification and traceability"
+    ]
+   },
+   "feature": "Looks for your identification and traceability records: version identifiers and lineage. The receipt names every document by hash. Its receipt is hash-chained: change one entry and every hash after it breaks.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_5_2.status}, with {walk.rows.i9001_c8_5_2.cites} cited lines read back from the files; a {walk.receiptExport.entries}-entry hash-chained receipt re-ran clean",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_5_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_5_2.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "receiptExport.entries",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "step": "re-run the receipt in the tab: the chain is whole and every citation reads back"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "traceability",
+     "version identifier",
+     "lineage"
+    ],
+    "support": [],
+    "want": "identification and traceability records",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c8_7",
+   "regime": "iso9001",
+   "ref": "clause 8.7",
+   "title": "Control of nonconforming outputs",
+   "obligation": "8 Operation → Control of nonconforming outputs (clause 8.7).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 8.7, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "8 Operation",
+     "8.7 Control of nonconforming outputs"
+    ]
+   },
+   "feature": "Finds your record of nonconforming outputs and what was done about each in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c8_7.status}, with {walk.rows.i9001_c8_7.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_7.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c8_7.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "nonconforming output",
+     "nonconforming outputs",
+     "nonconforming product",
+     "quarantine"
+    ],
+    "support": [],
+    "want": "a record of nonconforming outputs",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "i9001_c9_1_2",
+   "regime": "iso9001",
+   "ref": "clause 9.1.2",
+   "title": "Customer satisfaction",
+   "obligation": "9 Performance evaluation → Customer satisfaction (clause 9.1.2).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 9.1.2, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "9 Performance evaluation",
+     "9.1.2 Customer satisfaction"
+    ]
+   },
+   "feature": "Finds your customer satisfaction surveys and their results in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_1_2.status}: the only line there does not stand as evidence, so a person decides",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c9_1_2.status",
+      "expect": "to-a-person"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "customer satisfaction",
+     "satisfaction survey"
+    ],
+    "support": [],
+    "want": "customer satisfaction results",
+    "sample": {
+     "truth": "to-a-person",
+     "family": "trap"
+    }
+   }
+  },
+  {
+   "id": "i9001_c9_2",
+   "regime": "iso9001",
+   "ref": "clause 9.2",
+   "title": "Internal audit",
+   "obligation": "9 Performance evaluation → Internal audit (clause 9.2).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 9.2, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "9 Performance evaluation",
+     "9.2 Internal audit"
+    ]
+   },
+   "feature": "Finds your audit programme, audit reports and findings in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_2.status}, with {walk.rows.i9001_c9_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c9_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c9_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "internal audit",
+     "audit programme",
+     "audit report"
+    ],
+    "support": [],
+    "want": "an internal audit programme and report",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c9_3",
+   "regime": "iso9001",
+   "ref": "clause 9.3",
+   "title": "Management review",
+   "obligation": "9 Performance evaluation → Management review (clause 9.3).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 9.3, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "9 Performance evaluation",
+     "9.3 Management review"
+    ]
+   },
+   "feature": "Finds minutes of management review: what was reviewed, and what was decided in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c9_3.status}, with {walk.rows.i9001_c9_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c9_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c9_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "management review",
+     "review minutes"
+    ],
+    "support": [],
+    "want": "management review minutes",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "i9001_c10_2",
+   "regime": "iso9001",
+   "ref": "clause 10.2",
+   "title": "Nonconformity and corrective action",
+   "obligation": "10 Improvement → Nonconformity and corrective action (clause 10.2).",
+   "cite": {
+    "label": "ISO 9001:2015, clause 10.2, contents",
+    "url": "https://www.iso.org/standard/62085.html",
+    "read": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "mirror": "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+    "quote": [
+     "10 Improvement",
+     "10.2 Nonconformity and corrective action"
+    ]
+   },
+   "feature": "Finds recorded nonconformities, their root cause and the corrective action taken in the files you load: it quotes the document, page and line, or refuses.",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.i9001_c10_2.status}, with {walk.rows.i9001_c10_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c10_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.i9001_c10_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "nonconformity",
+     "corrective action",
+     "root cause"
+    ],
+    "support": [],
+    "want": "a record of nonconformities and corrective actions",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  }
+ ],
+ "exposure": [
+  {
+   "id": "x_iso9001_superseded",
+   "claim": "ISO 9001:2015 is a superseded edition: the Irish national standards body lists it as superseded from 21 September 2026 by ISO 9001:2026. The clauses mapped here are the 2015 edition's.",
+   "cite": {
+    "label": "NSAI catalogue: I.S. EN ISO 9001:2015",
+    "url": "https://shop.standards.ie/en-ie/standards/i-s-en-iso-9001-2015-865365_saig_nsai_nsai_2058210/",
+    "quote": [
+     "Superseded date 21-09-2026",
+     "Superseded by I.S. EN ISO 9001:2026"
+    ]
+   }
+  }
+ ]
+}

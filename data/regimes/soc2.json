@@ -1,0 +1,739 @@
+{
+ "format": "compliance-regime/1",
+ "id": "soc2",
+ "title": "SOC 2: the AICPA Trust Services Criteria, mapped to the records you hold",
+ "note": "Each row states the criterion in its own words and quotes only a short fragment of the AICPA's TSP Section 100 (2017 Trust Services Criteria), read from the copy the AICPA filed with the U.S. SEC on 6 May 2022; the AICPA's own page for the criteria is the cite. A SOC 2 report is issued by a CPA firm after its audit; this tool produces the evidence an auditor re-checks, and no report.",
+ "regimes": [
+  {
+   "id": "soc2",
+   "name": "SOC 2 — AICPA Trust Services Criteria: security, confidentiality, processing integrity (no report claimed)"
+  }
+ ],
+ "rows": [
+  {
+   "id": "soc2_cc2_1",
+   "regime": "soc2",
+   "ref": "Criterion CC2.1",
+   "title": "Quality information",
+   "obligation": "Information used for internal control is relevant and of quality.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC2.1",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "obtains or generates and uses relevant, quality information"
+   },
+   "feature": "Finds your records of information and data quality checks in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc2_1.status}, with {walk.rows.soc2_cc2_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc2_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc2_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data quality",
+     "information quality",
+     "quality checks"
+    ],
+    "support": [],
+    "want": "a record of data or information quality checks",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc3_2",
+   "regime": "soc2",
+   "ref": "Criterion CC3.2",
+   "title": "Risk identification and analysis",
+   "obligation": "Risks to the entity's objectives are identified and analysed.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC3.2",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "identifies risks to the achievement of its objectives"
+   },
+   "feature": "Finds your risk register and risk assessment in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc3_2.status}, with {walk.rows.soc2_cc3_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc3_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc3_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "risk register",
+     "risk assessment"
+    ],
+    "support": [],
+    "want": "a risk register or assessment",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc4_1",
+   "regime": "soc2",
+   "ref": "Criterion CC4.1",
+   "title": "Ongoing and separate evaluations",
+   "obligation": "The entity evaluates its controls, on an ongoing basis and separately.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC4.1",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "performs ongoing and/or separate evaluations"
+   },
+   "feature": "Finds your internal audits and control testing in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc4_1.status}, with {walk.rows.soc2_cc4_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc4_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc4_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "internal audit",
+     "control testing",
+     "ongoing monitoring"
+    ],
+    "support": [],
+    "want": "internal audit or control testing records",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc5_3",
+   "regime": "soc2",
+   "ref": "Criterion CC5.3",
+   "title": "Policies and procedures",
+   "obligation": "Control activities are deployed through policies and procedures.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC5.3",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "deploys control activities through policies that establish what is expected"
+   },
+   "feature": "Finds your policies and the procedures that put them into action in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc5_3.status}, with {walk.rows.soc2_cc5_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc5_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc5_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "information security policy",
+     "policies and procedures"
+    ],
+    "support": [],
+    "want": "policies with procedures",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc6_1",
+   "regime": "soc2",
+   "ref": "Criterion CC6.1",
+   "title": "Logical access security",
+   "obligation": "Logical access security software, infrastructure and architectures protect information assets from security events.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.1",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "logical access security software, infrastructure, and architectures over protected information assets"
+   },
+   "feature": "Finds your access control rules and authentication measures in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_1.status}, with {walk.rows.soc2_cc6_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "access control",
+     "multi-factor authentication",
+     "least privilege"
+    ],
+    "support": [],
+    "want": "access control and authentication measures",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc6_2",
+   "regime": "soc2",
+   "ref": "Criterion CC6.2",
+   "title": "Registration and authorisation of users",
+   "obligation": "Users are registered and authorised before credentials are issued.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.2",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "Prior to issuing system credentials and granting system access"
+   },
+   "feature": "Finds your joiner process: how access is requested and approved in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_2.status}, with {walk.rows.soc2_cc6_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "access request",
+     "user registration",
+     "joiners, movers and leavers"
+    ],
+    "support": [],
+    "want": "a user registration and approval process",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc6_3",
+   "regime": "soc2",
+   "ref": "Criterion CC6.3",
+   "title": "Access changes and removal",
+   "obligation": "Access is authorised, modified and removed by role, with least privilege and segregation of duties.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.3",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "authorizes, modifies, or removes access to data, software, functions, and other protected information assets"
+   },
+   "feature": "Finds your access reviews and removals in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_3.status}, with {walk.rows.soc2_cc6_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "access review",
+     "access removal",
+     "segregation of duties"
+    ],
+    "support": [],
+    "want": "access reviews and removals",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc6_7",
+   "regime": "soc2",
+   "ref": "Criterion CC6.7",
+   "title": "Restricting and protecting information in transit",
+   "obligation": "The transmission, movement and removal of information is restricted and protected.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC6.7",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "restricts the transmission, movement, and removal of information"
+   },
+   "feature": "Nothing you load is transmitted anywhere: no file and no request body leaves the device. Finds your own transmission controls, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc6_7.status}, with {walk.rows.soc2_cc6_7.cites} cited lines read back from the files; {walk.offOrigin.length} off-origin calls, {walk.bodyCalls.length} request bodies",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_7.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc6_7.cites",
+      "min": 1
+     },
+     {
+      "artifact": "walk",
+      "path": "offOrigin.length",
+      "expect": 0
+     },
+     {
+      "artifact": "walk",
+      "path": "bodyCalls.length",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "encryption in transit",
+     "TLS",
+     "data transfer controls"
+    ],
+    "support": [],
+    "want": "controls on transmission and removal of information",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc7_2",
+   "regime": "soc2",
+   "ref": "Criterion CC7.2",
+   "title": "Monitoring for anomalies",
+   "obligation": "System components are monitored for anomalies that indicate malicious acts or errors.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC7.2",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "monitors system components and the operation of those components for anomalies"
+   },
+   "feature": "Finds your security monitoring and alerting in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_2.status}: the only line there does not stand as evidence, so a person decides",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc7_2.status",
+      "expect": "to-a-person"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "security monitoring",
+     "SIEM",
+     "anomaly detection",
+     "alerting"
+    ],
+    "support": [],
+    "want": "security monitoring and alerting",
+    "sample": {
+     "truth": "to-a-person",
+     "family": "trap"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc7_3",
+   "regime": "soc2",
+   "ref": "Criterion CC7.3",
+   "title": "Evaluating security events",
+   "obligation": "Security events are evaluated to decide whether they are incidents.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC7.3",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "evaluates security events to determine whether they could or have resulted in a failure"
+   },
+   "feature": "Finds your incident register and triage in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_3.status}, with {walk.rows.soc2_cc7_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc7_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc7_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "security event",
+     "incident triage",
+     "incident register"
+    ],
+    "support": [],
+    "want": "a record of security events and their evaluation",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc7_4",
+   "regime": "soc2",
+   "ref": "Criterion CC7.4",
+   "title": "Responding to security incidents",
+   "obligation": "A defined incident-response programme understands, contains, remediates and communicates incidents.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC7.4",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "responds to identified security incidents by executing a defined incident-response program"
+   },
+   "feature": "Finds your incident response plan and its lessons learned in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc7_4.status}, with {walk.rows.soc2_cc7_4.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc7_4.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc7_4.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "incident response",
+     "incident response plan",
+     "lessons learned"
+    ],
+    "support": [],
+    "want": "an incident response plan",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc8_1",
+   "regime": "soc2",
+   "ref": "Criterion CC8.1",
+   "title": "Change management",
+   "obligation": "Changes to infrastructure, data, software and procedures are authorised, tested and approved.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC8.1",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "tests, approves, and implements changes to infrastructure, data, software, and procedures"
+   },
+   "feature": "Finds your change management procedure and change records in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc8_1.status}, with {walk.rows.soc2_cc8_1.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc8_1.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc8_1.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "change management",
+     "change request",
+     "change approval"
+    ],
+    "support": [],
+    "want": "a change management procedure",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_cc9_2",
+   "regime": "soc2",
+   "ref": "Criterion CC9.2",
+   "title": "Vendor and business partner risk",
+   "obligation": "Risks from vendors and business partners are assessed and managed.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), CC9.2",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "assesses and manages risks associated with vendors and business partners"
+   },
+   "feature": "Finds your supplier register and vendor assessments in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_cc9_2.status}, with {walk.rows.soc2_cc9_2.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc9_2.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_cc9_2.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "supplier register",
+     "vendor assessment",
+     "supplier assessment"
+    ],
+    "support": [],
+    "want": "a vendor register with risk assessments",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  },
+  {
+   "id": "soc2_c1_1",
+   "regime": "soc2",
+   "ref": "Criterion C1.1",
+   "title": "Identifying confidential information",
+   "obligation": "Confidential information is identified and maintained.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), C1.1",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "identifies and maintains confidential information"
+   },
+   "feature": "Finds your data classification scheme in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_c1_1.status}, with {walk.rows.soc2_c1_1.cites} cited lines: no file there carries it",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_c1_1.status",
+      "expect": "refused"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_c1_1.cites",
+      "expect": 0
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data classification",
+     "classification scheme",
+     "confidential information"
+    ],
+    "support": [],
+    "want": "a data classification scheme",
+    "sample": {
+     "truth": "refused",
+     "family": "gap"
+    }
+   }
+  },
+  {
+   "id": "soc2_c1_2",
+   "regime": "soc2",
+   "ref": "Criterion C1.2",
+   "title": "Disposing of confidential information",
+   "obligation": "Confidential information is disposed of.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), C1.2",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "disposes of confidential information"
+   },
+   "feature": "Finds your disposal procedure and destruction certificates in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_c1_2.status}: the only line there does not stand as evidence, so a person decides",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_c1_2.status",
+      "expect": "to-a-person"
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "secure disposal",
+     "certificate of destruction",
+     "media sanitisation"
+    ],
+    "support": [
+     "disposal",
+     "old laptops",
+     "shredding"
+    ],
+    "want": "a disposal procedure or destruction certificates",
+    "sample": {
+     "truth": "to-a-person",
+     "family": "trap"
+    }
+   }
+  },
+  {
+   "id": "soc2_pi1_3",
+   "regime": "soc2",
+   "ref": "Criterion PI1.3",
+   "title": "Processing integrity",
+   "obligation": "Policies and procedures over system processing produce products, services and reporting that meet objectives.",
+   "cite": {
+    "label": "AICPA, 2017 Trust Services Criteria (TSP Section 100), PI1.3",
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "read": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "mirror": "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+    "quote": "policies and procedures over system processing"
+   },
+   "feature": "Finds your validation and reconciliation controls over processing in the files you load: it quotes the document, page and line, or refuses.",
+   "scope": "the lines your own records hold; a SOC 2 report is the auditor's, not this tool's",
+   "proof": {
+    "text": "on the live walk's sample set it came out {walk.rows.soc2_pi1_3.status}, with {walk.rows.soc2_pi1_3.cites} cited lines read back from the files",
+    "href": "data/walk.json",
+    "checks": [
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_pi1_3.status",
+      "expect": "evidenced"
+     },
+     {
+      "artifact": "walk",
+      "path": "rows.soc2_pi1_3.cites",
+      "min": 1
+     }
+    ]
+   },
+   "evidence": {
+    "anchors": [
+     "data validation",
+     "input validation",
+     "reconciliation",
+     "processing integrity"
+    ],
+    "support": [],
+    "want": "validation or reconciliation controls over processing",
+    "sample": {
+     "truth": "evidenced",
+     "family": "plain"
+    }
+   }
+  }
+ ],
+ "exposure": []
+}

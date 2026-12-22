@@ -1,0 +1,3161 @@
+{
+ "format": "defensible-receipt/1",
+ "engine": {
+  "name": "defensible",
+  "version": 1,
+  "kernels": "a7605f758cdc30e25684316e87abef7e"
+ },
+ "bundle": {
+  "hash": "c7c8ec3b452586d4eab211f427bdf08da391339b7b780d716a56673b39b77f6b",
+  "docs": 35,
+  "pages": 35,
+  "unreadPages": 1,
+  "unreadFiles": 0
+ },
+ "protocol": {
+  "hash": "fce45a79ab0d7fd563dffb92ff0275c75ab87829c316b5f63e3d18c4b7d52f08",
+  "matter": "Northwind Analytics Ltd — ISO/IEC 27001:2022",
+  "brief": {
+   "format": "defensible-protocol/1",
+   "matter": "Northwind Analytics Ltd — ISO/IEC 27001:2022",
+   "ourSide": {
+    "name": "",
+    "domains": [],
+    "people": []
+   },
+   "counsel": {
+    "firms": [],
+    "domains": [],
+    "people": []
+   },
+   "entities": [
+    "Northwind Analytics Ltd",
+    "Northwind Analytics",
+    "Northwind"
+   ],
+   "issues": [
+    {
+     "id": "i27001_c6_1_2",
+     "name": "clause 6.1.2 Information security risk assessment",
+     "anchors": [
+      "risk register",
+      "information security risk assessment",
+      "risk assessment"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_c6_1_3",
+     "name": "clause 6.1.3 Information security risk treatment",
+     "anchors": [
+      "risk treatment plan",
+      "statement of applicability",
+      "SoA"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_c7_5_3",
+     "name": "clause 7.5.3 Control of documented information",
+     "anchors": [
+      "document control",
+      "document register",
+      "version history",
+      "controlled document"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_c9_2",
+     "name": "clause 9.2 Internal audit",
+     "anchors": [
+      "internal audit",
+      "audit programme",
+      "audit report"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_c9_3",
+     "name": "clause 9.3 Management review",
+     "anchors": [
+      "management review",
+      "review minutes"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_c10_2",
+     "name": "clause 10.2 Nonconformity and corrective action",
+     "anchors": [
+      "nonconformity",
+      "corrective action",
+      "root cause"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a5_1",
+     "name": "Annex A 5.1 Policies for information security",
+     "anchors": [
+      "information security policy",
+      "security policy",
+      "approved by"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a5_15",
+     "name": "Annex A 5.15 Access control",
+     "anchors": [
+      "access control",
+      "least privilege",
+      "access control procedure"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a5_19",
+     "name": "Annex A 5.19 Information security in supplier relationships",
+     "anchors": [
+      "supplier register",
+      "supplier security assessment",
+      "supplier assessment"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a5_23",
+     "name": "Annex A 5.23 Information security for use of cloud services",
+     "anchors": [
+      "cloud service",
+      "cloud services",
+      "shared responsibility"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a5_24",
+     "name": "Annex A 5.24 Information security incident management planning and preparation",
+     "anchors": [
+      "incident response",
+      "incident register",
+      "incident management"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a5_34",
+     "name": "Annex A 5.34 Privacy and protection of PII",
+     "anchors": [
+      "personal data protection",
+      "data protection policy",
+      "privacy notice",
+      "PII"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a6_3",
+     "name": "Annex A 6.3 Information security awareness, education and training",
+     "anchors": [
+      "awareness training",
+      "security awareness training",
+      "training register"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a8_8",
+     "name": "Annex A 8.8 Management of technical vulnerabilities",
+     "anchors": [
+      "vulnerability scan",
+      "vulnerability management",
+      "patch management",
+      "penetration test"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a8_12",
+     "name": "Annex A 8.12 Data leakage prevention",
+     "anchors": [
+      "data leakage prevention",
+      "DLP",
+      "data loss prevention"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a8_13",
+     "name": "Annex A 8.13 Information backup",
+     "anchors": [
+      "backup",
+      "restore test",
+      "backups"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a8_15",
+     "name": "Annex A 8.15 Logging",
+     "anchors": [
+      "audit log",
+      "event log",
+      "log retention",
+      "logging procedure"
+     ],
+     "support": []
+    },
+    {
+     "id": "i27001_a8_16",
+     "name": "Annex A 8.16 Monitoring activities",
+     "anchors": [
+      "security monitoring",
+      "SIEM",
+      "anomaly detection",
+      "alerting"
+     ],
+     "support": []
+    }
+   ],
+   "key": [],
+   "noDefaultCues": true,
+   "cues": [],
+   "privilege": {
+    "replaceDefaults": true,
+    "labels": [],
+    "advice": []
+   }
+  }
+ },
+ "genesis": "ed554f54615be089124229ac7f8a1fbed8d1efbc5fe96b6f297b2c6c7a5eacb0",
+ "entries": [
+  {
+   "seq": 1,
+   "type": "decision",
+   "doc": "D0001",
+   "name": "audits/internal-audit-report-2026-q3.pdf",
+   "sha256": "5d622111c2c523e754ac7381735146e1ec35dacb8236d247d955c8a6d05f03e4",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_c10_2",
+    "i27001_c7_5_3",
+    "i27001_c9_2",
+    "i27001_c9_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    4,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 9,
+     "to": 9,
+     "text": "NC-1 Nonconformity: three controlled documents were past their review date. Corrective action: owners review within thirty days.",
+     "rule": "issue-term",
+     "term": "nonconformity",
+     "issue": "i27001_c10_2",
+     "qh": "782e5b7495c216dc"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 10,
+     "to": 10,
+     "text": "NC-2 Nonconformity: the access review for the customer portal was one week late. Corrective action: reminder added.",
+     "rule": "issue-term",
+     "term": "nonconformity",
+     "issue": "i27001_c10_2",
+     "qh": "ef660780d19e542c"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: AUD-009 | Version 1.0 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "7f33dcb396008520"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 7,
+     "to": 7,
+     "text": "Information security, AI governance and document control.",
+     "rule": "issue-term",
+     "term": "document control",
+     "issue": "i27001_c7_5_3",
+     "qh": "572a0ac6d5281c39"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Internal Audit Report - 2026 Q3",
+     "rule": "issue-term",
+     "term": "internal audit",
+     "issue": "i27001_c9_2",
+     "qh": "f217f43f6f4ebd55"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "1. Audit programme",
+     "rule": "issue-term",
+     "term": "audit programme",
+     "issue": "i27001_c9_2",
+     "qh": "867de12600058e8f"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 5,
+     "to": 5,
+     "text": "This internal audit is part of the annual audit programme approved at management review.",
+     "rule": "issue-term",
+     "term": "management review",
+     "issue": "i27001_c9_3",
+     "qh": "e07c15b54f7fa814"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 12,
+     "to": 12,
+     "text": "No major nonconformity. The audit report goes to the next management review.",
+     "rule": "issue-term",
+     "term": "management review",
+     "issue": "i27001_c9_3",
+     "qh": "4259c7b0458b3023"
+    },
+    {
+     "doc": "D0001",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "ed554f54615be089124229ac7f8a1fbed8d1efbc5fe96b6f297b2c6c7a5eacb0",
+   "hash": "a462761f6cc82410999d8659d5e44b790be3176fe3cd697b6e2672b795b579c6"
+  },
+  {
+   "seq": 2,
+   "type": "decision",
+   "doc": "D0002",
+   "name": "audits/management-review-minutes-2026-q4.pdf",
+   "sha256": "e2936b88b64b3e132eb11c208ecd1e2bc3d00c581794a5859bb6a92c930fb4e3",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_19",
+    "i27001_a5_24",
+    "i27001_c10_2",
+    "i27001_c6_1_2",
+    "i27001_c7_5_3",
+    "i27001_c9_2",
+    "i27001_c9_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    7,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 6,
+     "to": 6,
+     "text": "Internal audit report 2026 Q3, risk register changes, incident register, supplier assessments, model performance.",
+     "rule": "issue-term",
+     "term": "supplier assessment",
+     "issue": "i27001_a5_19",
+     "qh": "da565063966c05ac"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 6,
+     "to": 6,
+     "text": "Internal audit report 2026 Q3, risk register changes, incident register, supplier assessments, model performance.",
+     "rule": "issue-term",
+     "term": "incident register",
+     "issue": "i27001_a5_24",
+     "qh": "da565063966c05ac"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 8,
+     "to": 8,
+     "text": "Approve the AI governance policy for another year. Close both audit nonconformities by the end of October.",
+     "rule": "issue-term",
+     "term": "nonconformity",
+     "issue": "i27001_c10_2",
+     "qh": "8e383f04e0bc487c"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 6,
+     "to": 6,
+     "text": "Internal audit report 2026 Q3, risk register changes, incident register, supplier assessments, model performance.",
+     "rule": "issue-term",
+     "term": "risk register",
+     "issue": "i27001_c6_1_2",
+     "qh": "da565063966c05ac"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: MIN-004 | Version 1.0 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "d8fa75cbcf01f03b"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 6,
+     "to": 6,
+     "text": "Internal audit report 2026 Q3, risk register changes, incident register, supplier assessments, model performance.",
+     "rule": "issue-term",
+     "term": "internal audit",
+     "issue": "i27001_c9_2",
+     "qh": "da565063966c05ac"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Management Review Minutes - 2026 Q4",
+     "rule": "issue-term",
+     "term": "management review",
+     "issue": "i27001_c9_3",
+     "qh": "d7c8eec7ae3dfb3b"
+    },
+    {
+     "doc": "D0002",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "a462761f6cc82410999d8659d5e44b790be3176fe3cd697b6e2672b795b579c6",
+   "hash": "eecd2c2a5c2e7fe3f5e44a1e8bdee60f3101d4bab48ffa2edabc6020289ebe62"
+  },
+  {
+   "seq": 3,
+   "type": "decision",
+   "doc": "D0003",
+   "name": "downloads/generic-compliance-templates.txt",
+   "sha256": "52cb2d843210c42f0b10a8ae3090c87b3702e0324aff21e221fe2d641540d27d",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 11
+   },
+   "prev": "eecd2c2a5c2e7fe3f5e44a1e8bdee60f3101d4bab48ffa2edabc6020289ebe62",
+   "hash": "95c9979e16d270d01a9872f8c95216cfce5305a907bf81a62203a63ba184c8ae"
+  },
+  {
+   "seq": 4,
+   "type": "decision",
+   "doc": "D0004",
+   "name": "notes/leavers-checklist.txt",
+   "sha256": "d4881f11e11253a7b605a72f3b7ff37e0ad63b5d2841fc63715fc8eb243b6c94",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 1
+   },
+   "prev": "95c9979e16d270d01a9872f8c95216cfce5305a907bf81a62203a63ba184c8ae",
+   "hash": "00bdbc4f2f7808b7e168f93ec7322a16baff93c30a1f441c8c6446a7d0f92f92"
+  },
+  {
+   "seq": 5,
+   "type": "decision",
+   "doc": "D0005",
+   "name": "notes/monday-model-check.txt",
+   "sha256": "53a9c007b15ebe3aa09b6c624e2799859df7fad85a59d45a6a5952396825085c",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 1
+   },
+   "prev": "00bdbc4f2f7808b7e168f93ec7322a16baff93c30a1f441c8c6446a7d0f92f92",
+   "hash": "133e285a78bede171d44c7d2a15b73bc5f1b17fe5f59e67375d45e85bfc69b98"
+  },
+  {
+   "seq": 6,
+   "type": "decision",
+   "doc": "D0006",
+   "name": "notes/office-managers-to-do.txt",
+   "sha256": "a4c096a80242b1658be6853950531e1f9f885d34f06280585b9687b7f48839da",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 4
+   },
+   "prev": "133e285a78bede171d44c7d2a15b73bc5f1b17fe5f59e67375d45e85bfc69b98",
+   "hash": "bb67727750e3a5d1828e2cf6eccb41b91adc61c4826ffb2da78d22443f45d407"
+  },
+  {
+   "seq": 7,
+   "type": "decision",
+   "doc": "D0007",
+   "name": "notes/office-walkround.txt",
+   "sha256": "58ef5976c6dc35ed6df1d12018311b8557ec7c24f065b81b011aad68c4e71347",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 1
+   },
+   "prev": "bb67727750e3a5d1828e2cf6eccb41b91adc61c4826ffb2da78d22443f45d407",
+   "hash": "a1ae7966e02ee7a3f80fb4c8b6c22165cd4963b971881619a59c96b9fb7e5702"
+  },
+  {
+   "seq": 8,
+   "type": "decision",
+   "doc": "D0008",
+   "name": "notes/who-did-what.txt",
+   "sha256": "eb0bd7ba7887a5b5b7cbc3c934e836511ba9056f5854a6668c8ba5ee6a0a8842",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 2
+   },
+   "prev": "a1ae7966e02ee7a3f80fb4c8b6c22165cd4963b971881619a59c96b9fb7e5702",
+   "hash": "6377ff4a84798a33c8751ff9f4d0eb3e49f05030d558ca2af1324270471ef165"
+  },
+  {
+   "seq": 9,
+   "type": "decision",
+   "doc": "D0009",
+   "name": "policies/ai-governance-policy.pdf",
+   "sha256": "dbbeeea6fd6dcb30eda493c0e33d1b2fef6aa5ff77986392501773c4424c4ca1",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_c6_1_2",
+    "i27001_c7_5_3",
+    "i27001_c9_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0009",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "Approved by: the Board. Review: every year.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "d8060ac167bda635"
+    },
+    {
+     "doc": "D0009",
+     "page": 1,
+     "from": 14,
+     "to": 14,
+     "text": "An AI risk assessment is completed for each AI system before it is deployed and repeated every year.",
+     "rule": "issue-term",
+     "term": "risk assessment",
+     "issue": "i27001_c6_1_2",
+     "qh": "6852287a8f59e075"
+    },
+    {
+     "doc": "D0009",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: POL-004 | Version 1.4 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "93e21a6321e45018"
+    },
+    {
+     "doc": "D0009",
+     "page": 1,
+     "from": 19,
+     "to": 19,
+     "text": "The AI governance board reports to management review each quarter.",
+     "rule": "issue-term",
+     "term": "management review",
+     "issue": "i27001_c9_3",
+     "qh": "fa64c540ddb9b8bb"
+    },
+    {
+     "doc": "D0009",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "6377ff4a84798a33c8751ff9f4d0eb3e49f05030d558ca2af1324270471ef165",
+   "hash": "788f70f8a5bdbc59e172ce189df5aea89348b791662c52f9009fcfa2b146c555"
+  },
+  {
+   "seq": 10,
+   "type": "decision",
+   "doc": "D0010",
+   "name": "policies/data-protection-policy.pdf",
+   "sha256": "1591b4ceff1e0ef3b645402be568660e212ba01c5d1e3640cf546a6f6027568e",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_a5_19",
+    "i27001_a5_24",
+    "i27001_a5_34",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    5,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "Approved by: Chief Executive Officer.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "1750f2ecb7d2e7d7"
+    },
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 21,
+     "to": 21,
+     "text": "We use a processor only under a data processing agreement and after a supplier security assessment.",
+     "rule": "issue-term",
+     "term": "supplier security assessment",
+     "issue": "i27001_a5_19",
+     "qh": "db83ac423a1b02c4"
+    },
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 18,
+     "to": 18,
+     "text": "Every personal data breach is logged in the incident register.",
+     "rule": "issue-term",
+     "term": "incident register",
+     "issue": "i27001_a5_24",
+     "qh": "74bbcbf9ed39473f"
+    },
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Data Protection Policy",
+     "rule": "issue-term",
+     "term": "data protection policy",
+     "issue": "i27001_a5_34",
+     "qh": "5ebaf0d15b616d0b"
+    },
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 8,
+     "to": 8,
+     "text": "2. Lawful basis, privacy notice and minimisation",
+     "rule": "issue-term",
+     "term": "privacy notice",
+     "issue": "i27001_a5_34",
+     "qh": "0a6b1d6d2fbde9a7"
+    },
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: POL-002 | Version 2.7 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "40c61515cfe3a5bd"
+    },
+    {
+     "doc": "D0010",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "788f70f8a5bdbc59e172ce189df5aea89348b791662c52f9009fcfa2b146c555",
+   "hash": "b5dfbbede67d97295823139798656e58aee4a688262c2f2778313eeb4f563166"
+  },
+  {
+   "seq": 11,
+   "type": "decision",
+   "doc": "D0011",
+   "name": "policies/health-and-safety-policy.pdf",
+   "sha256": "2a9cd099d6ed9a97d086ea1026b881661e9cc7d0187d86c408b42947bfd8a140",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0011",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "Approved by: Chief Executive Officer.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "1750f2ecb7d2e7d7"
+    },
+    {
+     "doc": "D0011",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: POL-007 | Version 1.0 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "425b0e16c05a1a83"
+    },
+    {
+     "doc": "D0011",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "b5dfbbede67d97295823139798656e58aee4a688262c2f2778313eeb4f563166",
+   "hash": "51c57b8af3b608e1a54c3f04c50f2a2402ddbcfcd03a67e46a96a187eee6f524"
+  },
+  {
+   "seq": 12,
+   "type": "decision",
+   "doc": "D0012",
+   "name": "policies/information-security-policy.pdf",
+   "sha256": "ca63f2b2417c1d80a88095990d7c7d6d0215ed5b3068c563be372bc1990a1470",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_a5_15",
+    "i27001_a5_19",
+    "i27001_a5_24",
+    "i27001_a6_3",
+    "i27001_a8_13",
+    "i27001_a8_15",
+    "i27001_a8_8",
+    "i27001_c6_1_2",
+    "i27001_c7_5_3",
+    "i27001_c9_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    9,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Information Security Policy",
+     "rule": "issue-term",
+     "term": "information security policy",
+     "issue": "i27001_a5_1",
+     "qh": "3abb1fb61d487f51"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "Approved by: Chief Executive Officer. Review: every year.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "4ddd838fe0425956"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 13,
+     "to": 13,
+     "text": "4. Access control",
+     "rule": "issue-term",
+     "term": "access control",
+     "issue": "i27001_a5_15",
+     "qh": "72006bf589bd3f9d"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 14,
+     "to": 14,
+     "text": "Access is granted on a least privilege basis under the access control procedure and reviewed every quarter.",
+     "rule": "issue-term",
+     "term": "least privilege",
+     "issue": "i27001_a5_15",
+     "qh": "90ff68a89b70f279"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 25,
+     "to": 25,
+     "text": "Each supplier receives a supplier security assessment before onboarding, recorded in the supplier register.",
+     "rule": "issue-term",
+     "term": "supplier security assessment",
+     "issue": "i27001_a5_19",
+     "qh": "8f7dbb2d9bad31d1"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 27,
+     "to": 27,
+     "text": "Incidents are handled under the incident response procedure and recorded in the incident register.",
+     "rule": "issue-term",
+     "term": "incident response",
+     "issue": "i27001_a5_24",
+     "qh": "85988cd09c55175f"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 29,
+     "to": 29,
+     "text": "All staff complete security awareness training when they join and every year after.",
+     "rule": "issue-term",
+     "term": "security awareness training",
+     "issue": "i27001_a6_3",
+     "qh": "0e968212171c0420"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 20,
+     "to": 20,
+     "text": "7. Backup and recovery",
+     "rule": "issue-term",
+     "term": "backup",
+     "issue": "i27001_a8_13",
+     "qh": "8f335ddadb4c3b6e"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 21,
+     "to": 21,
+     "text": "Backups of production systems are taken daily and a restore test is carried out every quarter.",
+     "rule": "issue-term",
+     "term": "backup",
+     "issue": "i27001_a8_13",
+     "qh": "1793e1d81ea2d44e"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 19,
+     "to": 19,
+     "text": "Audit logs are kept for security relevant events and are protected from change.",
+     "rule": "issue-term",
+     "term": "audit log",
+     "issue": "i27001_a8_15",
+     "qh": "4bfd40b6cdeea311"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 23,
+     "to": 23,
+     "text": "Vulnerability scans run monthly and critical findings are patched within seven days.",
+     "rule": "issue-term",
+     "term": "vulnerability scan",
+     "issue": "i27001_a8_8",
+     "qh": "f95a5432ce0c05fe"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 12,
+     "to": 12,
+     "text": "Information security risks are recorded in the risk register and assessed for likelihood and impact every quarter.",
+     "rule": "issue-term",
+     "term": "risk register",
+     "issue": "i27001_c6_1_2",
+     "qh": "24fa3f548a0e43bc"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: POL-001 | Version 3.2 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "70617debeff73299"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 31,
+     "to": 31,
+     "text": "This policy is reviewed at management review each year and approved by the Chief Executive.",
+     "rule": "issue-term",
+     "term": "management review",
+     "issue": "i27001_c9_3",
+     "qh": "7451427af28196d0"
+    },
+    {
+     "doc": "D0012",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "51c57b8af3b608e1a54c3f04c50f2a2402ddbcfcd03a67e46a96a187eee6f524",
+   "hash": "8ccc4da602f8db0a6a53a962e115fac8810d787860ffc53b861afd98c90aeff1"
+  },
+  {
+   "seq": 13,
+   "type": "decision",
+   "doc": "D0013",
+   "name": "policies/quality-policy.pdf",
+   "sha256": "68d0abd9821983461d48ab4b2dabc4740090c540f6757683de35654de966ff16",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_c10_2",
+    "i27001_c7_5_3",
+    "i27001_c9_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0013",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "Approved by: Chief Executive Officer.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "1750f2ecb7d2e7d7"
+    },
+    {
+     "doc": "D0013",
+     "page": 1,
+     "from": 8,
+     "to": 8,
+     "text": "2. Close every corrective action within thirty days.",
+     "rule": "issue-term",
+     "term": "corrective action",
+     "issue": "i27001_c10_2",
+     "qh": "da61032de3e116dd"
+    },
+    {
+     "doc": "D0013",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: POL-006 | Version 1.1 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "ab6c20b7799106e6"
+    },
+    {
+     "doc": "D0013",
+     "page": 1,
+     "from": 9,
+     "to": 9,
+     "text": "The quality objectives are reviewed at each management review.",
+     "rule": "issue-term",
+     "term": "management review",
+     "issue": "i27001_c9_3",
+     "qh": "885b196839a871f0"
+    },
+    {
+     "doc": "D0013",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "8ccc4da602f8db0a6a53a962e115fac8810d787860ffc53b861afd98c90aeff1",
+   "hash": "37babf05b8b10875f45146f1c0ceb5426a555e7656ef5a1ac459569ff9c0087b"
+  },
+  {
+   "seq": 14,
+   "type": "decision",
+   "doc": "D0014",
+   "name": "procedures/access-control-procedure.pdf",
+   "sha256": "2db2c312d2c9d070c4bd13518e3a204061b3881f48c14b73d63ff41125223532",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_a5_15",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    3,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0014",
+     "page": 1,
+     "from": 5,
+     "to": 5,
+     "text": "Every access request is approved by the line manager and the system owner before an account is created.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "5bf9b0436077fe45"
+    },
+    {
+     "doc": "D0014",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Access Control Procedure",
+     "rule": "issue-term",
+     "term": "access control",
+     "issue": "i27001_a5_15",
+     "qh": "10eb59335582ccd8"
+    },
+    {
+     "doc": "D0014",
+     "page": 1,
+     "from": 8,
+     "to": 8,
+     "text": "2. Least privilege",
+     "rule": "issue-term",
+     "term": "least privilege",
+     "issue": "i27001_a5_15",
+     "qh": "78c69555213dfb94"
+    },
+    {
+     "doc": "D0014",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: PRO-002 | Version 2.1 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "ee8cc2981ea91de1"
+    },
+    {
+     "doc": "D0014",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "37babf05b8b10875f45146f1c0ceb5426a555e7656ef5a1ac459569ff9c0087b",
+   "hash": "df7f1a0d98b80e83638680024bb5ee9019b8f734427c21325e803e92d65d693b"
+  },
+  {
+   "seq": 15,
+   "type": "decision",
+   "doc": "D0015",
+   "name": "procedures/change-management-procedure.pdf",
+   "sha256": "71a52a4b6d3807525adb6cbb82eb07d28cabfa856658a4c18b367a9b3fb38631",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0015",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: PRO-004 | Version 1.5 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "4088c2e5f202a9f4"
+    },
+    {
+     "doc": "D0015",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "df7f1a0d98b80e83638680024bb5ee9019b8f734427c21325e803e92d65d693b",
+   "hash": "28cddaf769c228ee445bdd331f03045a34c64bfcffcab90cf7fdadba9201db42"
+  },
+  {
+   "seq": 16,
+   "type": "decision",
+   "doc": "D0016",
+   "name": "procedures/document-control-procedure.pdf",
+   "sha256": "fb2ad2436d0eab26f503f28536b784216146048a6fc33f6823bcabfb41154d16",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a6_3",
+    "i27001_c7_5_3",
+    "i27001_c9_2"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    3,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0016",
+     "page": 1,
+     "from": 8,
+     "to": 8,
+     "text": "5. Records, including audit reports and training registers, are kept as set out in the retention schedule.",
+     "rule": "issue-term",
+     "term": "training register",
+     "issue": "i27001_a6_3",
+     "qh": "fd86836aedf94a07"
+    },
+    {
+     "doc": "D0016",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Document Control Procedure",
+     "rule": "issue-term",
+     "term": "document control",
+     "issue": "i27001_c7_5_3",
+     "qh": "2697a4e27ae6b355"
+    },
+    {
+     "doc": "D0016",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: PRO-001 | Version 2.0 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "e6c3f746b21ff124"
+    },
+    {
+     "doc": "D0016",
+     "page": 1,
+     "from": 8,
+     "to": 8,
+     "text": "5. Records, including audit reports and training registers, are kept as set out in the retention schedule.",
+     "rule": "issue-term",
+     "term": "audit report",
+     "issue": "i27001_c9_2",
+     "qh": "fd86836aedf94a07"
+    },
+    {
+     "doc": "D0016",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "28cddaf769c228ee445bdd331f03045a34c64bfcffcab90cf7fdadba9201db42",
+   "hash": "33d5a4fde5b9acc758858b62095ad9b39dcc7aab7632f41f52cb5f9842fd1e1a"
+  },
+  {
+   "seq": 17,
+   "type": "decision",
+   "doc": "D0017",
+   "name": "procedures/fire-evacuation-and-emergency-procedure.pdf",
+   "sha256": "f6d6e86bd6e3aba13cf02a23e99a34b5961c611da57bd38e5b9e1170f77d8a66",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0017",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: PRO-009 | Version 1.3 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "8975abb15d379a03"
+    },
+    {
+     "doc": "D0017",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "33d5a4fde5b9acc758858b62095ad9b39dcc7aab7632f41f52cb5f9842fd1e1a",
+   "hash": "7662e2516cd1521d3b38b2fc978a34925a4cab8cefafaf546266fcb059186eca"
+  },
+  {
+   "seq": 18,
+   "type": "decision",
+   "doc": "D0018",
+   "name": "procedures/incident-response-procedure.pdf",
+   "sha256": "0154f83ff6ece4ebf0c764ee2fa4d272d60f5f0717c05438aed7009a4b7db53e",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_24",
+    "i27001_c6_1_2",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    3,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0018",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Incident Response Procedure",
+     "rule": "issue-term",
+     "term": "incident response",
+     "issue": "i27001_a5_24",
+     "qh": "a9dbc205ce2e2595"
+    },
+    {
+     "doc": "D0018",
+     "page": 1,
+     "from": 9,
+     "to": 9,
+     "text": "The incident response plan sets out how an incident is contained, removed and recovered from.",
+     "rule": "issue-term",
+     "term": "incident response",
+     "issue": "i27001_a5_24",
+     "qh": "daae261a67a614ac"
+    },
+    {
+     "doc": "D0018",
+     "page": 1,
+     "from": 14,
+     "to": 14,
+     "text": "Every incident is entered in the incident register. Lessons learned are reviewed and fed into the risk register.",
+     "rule": "issue-term",
+     "term": "risk register",
+     "issue": "i27001_c6_1_2",
+     "qh": "1ab450cb745c67f5"
+    },
+    {
+     "doc": "D0018",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: PRO-003 | Version 1.8 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "a9c4df968920269b"
+    },
+    {
+     "doc": "D0018",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "7662e2516cd1521d3b38b2fc978a34925a4cab8cefafaf546266fcb059186eca",
+   "hash": "4ae27d2d388b66b9c7379e8ae78cbcf409e3f0019992764073544956edceaf96"
+  },
+  {
+   "seq": 19,
+   "type": "decision",
+   "doc": "D0019",
+   "name": "procedures/logging-and-audit-trail-procedure.pdf",
+   "sha256": "4ef0cf4fa71c4f2f5f5c5a06e4a18316270e19b2a65a1ea0fe719cbde16a3102",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a8_15",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0019",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "1. Northwind systems write an event log for sign-ins, administrator actions and changes to customer data.",
+     "rule": "issue-term",
+     "term": "event log",
+     "issue": "i27001_a8_15",
+     "qh": "b6d15d22bdd827e6"
+    },
+    {
+     "doc": "D0019",
+     "page": 1,
+     "from": 5,
+     "to": 5,
+     "text": "2. The audit log is stored on a separate system that administrators cannot change.",
+     "rule": "issue-term",
+     "term": "audit log",
+     "issue": "i27001_a8_15",
+     "qh": "90665b0d550cede5"
+    },
+    {
+     "doc": "D0019",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: PRO-005 | Version 1.2 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "19dad46f127e19d5"
+    },
+    {
+     "doc": "D0019",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "4ae27d2d388b66b9c7379e8ae78cbcf409e3f0019992764073544956edceaf96",
+   "hash": "b1f87d67102ab9c60907a8c07e0e99047f8eadc5a8c488ff36bee1392b6421cf"
+  },
+  {
+   "seq": 20,
+   "type": "decision",
+   "doc": "D0020",
+   "name": "records/access-review-2026-q3.csv",
+   "sha256": "f0bd4366d3ead5f1844815b4eb0e1ff40e982f4c6a2132fbdcd750194c41b81d",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 5
+   },
+   "prev": "b1f87d67102ab9c60907a8c07e0e99047f8eadc5a8c488ff36bee1392b6421cf",
+   "hash": "0b178b8b216b5c92c4553fd7468b15e3e842df8da16afa491fb4e8e6ed929c72"
+  },
+  {
+   "seq": 21,
+   "type": "decision",
+   "doc": "D0021",
+   "name": "records/accident-book-extract.csv",
+   "sha256": "675d3ab0c1dab12ef057eb7965e50418fe94854836a29bf82c86ede213a3e42a",
+   "call": "not-relevant",
+   "lean": "not-relevant",
+   "why": "a whole read found nothing of the brief",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [],
+   "doubt": [],
+   "unread": [],
+   "coverage": {
+    "pages": 1,
+    "lines": 4
+   },
+   "prev": "0b178b8b216b5c92c4553fd7468b15e3e842df8da16afa491fb4e8e6ed929c72",
+   "hash": "a7af9790bba9907fe2757724296969733d98472ed72db357d9a576703cb29cf4"
+  },
+  {
+   "seq": 22,
+   "type": "decision",
+   "doc": "D0022",
+   "name": "records/ai-system-impact-assessment-churn-model.pdf",
+   "sha256": "b431c538921d6bf776197478b525c2a859ae7f14e13a5c5739e7f0788c7ae6af",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_34",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0022",
+     "page": 1,
+     "from": 7,
+     "to": 7,
+     "text": "The affected individuals are the clients' customers. Clients provide the privacy notice.",
+     "rule": "issue-term",
+     "term": "privacy notice",
+     "issue": "i27001_a5_34",
+     "qh": "890683c7cd24ea7b"
+    },
+    {
+     "doc": "D0022",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: AIA-001 | Version 1.0 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "e2f1b10954f4bd90"
+    },
+    {
+     "doc": "D0022",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "a7af9790bba9907fe2757724296969733d98472ed72db357d9a576703cb29cf4",
+   "hash": "79f68830a5b9b7544177bfa2f344b2d14425330cf2e81e8c4787a267dd92ec61"
+  },
+  {
+   "seq": 23,
+   "type": "decision",
+   "doc": "D0023",
+   "name": "records/backup-restore-test-log.csv",
+   "sha256": "d8289e83e5417e0d0f06ce4469ecfee982a3eb13e37fafbb170ecc36926fb8fa",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a8_13"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0023",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Backup and restore test log",
+     "rule": "issue-term",
+     "term": "backup",
+     "issue": "i27001_a8_13",
+     "qh": "399d2b10077f208e"
+    },
+    {
+     "doc": "D0023",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Date,System,Backup taken,Restore test result,Tested by",
+     "rule": "issue-term",
+     "term": "backup",
+     "issue": "i27001_a8_13",
+     "qh": "b07849b31c91beb2"
+    },
+    {
+     "doc": "D0023",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Backup and restore test log",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "399d2b10077f208e"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "79f68830a5b9b7544177bfa2f344b2d14425330cf2e81e8c4787a267dd92ec61",
+   "hash": "75f9ba9b3cc978dfb1029c2c561198ca8aaa5650cbc2dc6e3fe424fbce61a055"
+  },
+  {
+   "seq": 24,
+   "type": "decision",
+   "doc": "D0024",
+   "name": "records/corrective-action-register.csv",
+   "sha256": "6675fd2e1a777fc354de6f9928fac90e85cc049da07d4101943ab4de61b15e40",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_c10_2",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0024",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Corrective action register",
+     "rule": "issue-term",
+     "term": "corrective action",
+     "issue": "i27001_c10_2",
+     "qh": "c599b197b7c93b91"
+    },
+    {
+     "doc": "D0024",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Action ID,Nonconformity,Root cause,Corrective action,Owner,Due,Closed",
+     "rule": "issue-term",
+     "term": "nonconformity",
+     "issue": "i27001_c10_2",
+     "qh": "c2f07919ddd43539"
+    },
+    {
+     "doc": "D0024",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "CA-31,Controlled documents past review date,No automatic reminder,Reminder added to the document register,Office Manager,2026-10-31,2026-10-20",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "bd74f4a2bd006a96"
+    },
+    {
+     "doc": "D0024",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Corrective action register",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "c599b197b7c93b91"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "75f9ba9b3cc978dfb1029c2c561198ca8aaa5650cbc2dc6e3fe424fbce61a055",
+   "hash": "38e39aa6f184e169f908b54a64000c2d92de7486771101a0f78667a774cf462e"
+  },
+  {
+   "seq": 25,
+   "type": "decision",
+   "doc": "D0025",
+   "name": "records/dpia-churn-model.pdf",
+   "sha256": "e384e849f0aa7111889f401032e78edf1b8869f16e40a1c90dcbdaee74373dbf",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_1",
+    "i27001_a5_15",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0025",
+     "page": 1,
+     "from": 14,
+     "to": 14,
+     "text": "Approved by the Data Protection Officer. Residual risk is low. Review: every year.",
+     "rule": "issue-term",
+     "term": "approved by",
+     "issue": "i27001_a5_1",
+     "qh": "f28d6a302b63acfe"
+    },
+    {
+     "doc": "D0025",
+     "page": 1,
+     "from": 12,
+     "to": 12,
+     "text": "Human review of scores, encryption at rest, access controls and drift checks.",
+     "rule": "issue-term",
+     "term": "access control",
+     "issue": "i27001_a5_15",
+     "qh": "1915971a9ce7f9a3"
+    },
+    {
+     "doc": "D0025",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: DPIA-003 | Version 1.1 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "34f4693bf5b72c0c"
+    },
+    {
+     "doc": "D0025",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "38e39aa6f184e169f908b54a64000c2d92de7486771101a0f78667a774cf462e",
+   "hash": "8384a9a5ec099de769f7a649b97065aa19919e5278d44d223a41025bb57736e0"
+  },
+  {
+   "seq": 26,
+   "type": "decision",
+   "doc": "D0026",
+   "name": "records/hazard-and-workplace-risk-assessments.pdf",
+   "sha256": "7ca82ce59924e60979934b98c7962f12e03ec7fd033a3b64be5c47dab699085a",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_c6_1_2",
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0026",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Hazard Identification and Workplace Risk Assessment",
+     "rule": "issue-term",
+     "term": "risk assessment",
+     "issue": "i27001_c6_1_2",
+     "qh": "a425864e6a16ee73"
+    },
+    {
+     "doc": "D0026",
+     "page": 1,
+     "from": 9,
+     "to": 9,
+     "text": "The hazard register and the workplace risk assessment are reviewed every year by the Office Manager.",
+     "rule": "issue-term",
+     "term": "risk assessment",
+     "issue": "i27001_c6_1_2",
+     "qh": "cd7fbc047fa1a513"
+    },
+    {
+     "doc": "D0026",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: HS-002 | Version 1.2 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "2eed994c07f6c9ba"
+    },
+    {
+     "doc": "D0026",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "8384a9a5ec099de769f7a649b97065aa19919e5278d44d223a41025bb57736e0",
+   "hash": "3561ad71bf813135ce068d9b3f313efdfcf607050dfcbccc825425fcded006b0"
+  },
+  {
+   "seq": 27,
+   "type": "decision",
+   "doc": "D0027",
+   "name": "records/incident-register.csv",
+   "sha256": "f1c4961fd412ec8f7bc8e5fe3c41878e3aab8213822902a3dcad47d9ac3386fa",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_24",
+    "i27001_c10_2"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0027",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Incident register (including personal data breaches)",
+     "rule": "issue-term",
+     "term": "incident register",
+     "issue": "i27001_a5_24",
+     "qh": "f548ba2691b830d0"
+    },
+    {
+     "doc": "D0027",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Incident ID,Date,Description,Severity,Personal data breach,Root cause,Corrective action,Status",
+     "rule": "issue-term",
+     "term": "root cause",
+     "issue": "i27001_c10_2",
+     "qh": "4f2208896969ffcd"
+    },
+    {
+     "doc": "D0027",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Incident register (including personal data breaches)",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "f548ba2691b830d0"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "3561ad71bf813135ce068d9b3f313efdfcf607050dfcbccc825425fcded006b0",
+   "hash": "c008c6bc1022736470745e6b5875bd14c4946b6e908b5f4da36b09da45d6654c"
+  },
+  {
+   "seq": 28,
+   "type": "decision",
+   "doc": "D0028",
+   "name": "records/model-card-churn-score-v3.pdf",
+   "sha256": "dd8bad34ed20557afd54f6db6dddd168dc61217edaaf9bda354c31c424684517",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_c7_5_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0028",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Document ID: MC-003 | Version 3.0 | Controlled document",
+     "rule": "issue-term",
+     "term": "controlled document",
+     "issue": "i27001_c7_5_3",
+     "qh": "9769647caf842219"
+    },
+    {
+     "doc": "D0028",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "fd7c0a33bd6281c4"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "c008c6bc1022736470745e6b5875bd14c4946b6e908b5f4da36b09da45d6654c",
+   "hash": "3ff1049c41af502c442011b4f7213a76b8f387073775a5f217a9b62a03c69f4c"
+  },
+  {
+   "seq": 29,
+   "type": "decision",
+   "doc": "D0029",
+   "name": "records/risk-register.csv",
+   "sha256": "a8badfb55c6153e1547e9959e64a30f8d320429aed0958d4a63d731b7ad07dfb",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_19",
+    "i27001_a8_13",
+    "i27001_c6_1_2"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0029",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "R-01,Customer data exposed through a supplier failure,Medium,High,Information Security Manager,Supplier assessment and encryption,Open",
+     "rule": "issue-term",
+     "term": "supplier assessment",
+     "issue": "i27001_a5_19",
+     "qh": "3d4f89d7dda94c42"
+    },
+    {
+     "doc": "D0029",
+     "page": 1,
+     "from": 6,
+     "to": 6,
+     "text": "R-04,Ransomware on the office network,Low,High,IT Manager,Backups and restore tests,Open",
+     "rule": "issue-term",
+     "term": "backup",
+     "issue": "i27001_a8_13",
+     "qh": "f87601c6323cd62e"
+    },
+    {
+     "doc": "D0029",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Risk register (information security and AI)",
+     "rule": "issue-term",
+     "term": "risk register",
+     "issue": "i27001_c6_1_2",
+     "qh": "876a2893f5249d4b"
+    },
+    {
+     "doc": "D0029",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Risk register (information security and AI)",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "876a2893f5249d4b"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "3ff1049c41af502c442011b4f7213a76b8f387073775a5f217a9b62a03c69f4c",
+   "hash": "382a24e47c0ae82db413ef05f1b057f44a962eaac9e701134c863685a6b63def"
+  },
+  {
+   "seq": 30,
+   "type": "decision",
+   "doc": "D0030",
+   "name": "records/ropa.csv",
+   "sha256": "ac228905e93a58eb90c02748d8bf71f0ec45f8431e6e24bb147adca9197047ae",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_15"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0030",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "Customer analytics,Provide analytics to customers,Customer staff,Business contact details,None,Contract term plus six years,Encryption and access controls",
+     "rule": "issue-term",
+     "term": "access control",
+     "issue": "i27001_a5_15",
+     "qh": "c323035f1a926c51"
+    },
+    {
+     "doc": "D0030",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "Churn scoring,Predict customer churn for clients,Client customers,Account and usage data,Client only,Thirteen months,Encryption and access controls",
+     "rule": "issue-term",
+     "term": "access control",
+     "issue": "i27001_a5_15",
+     "qh": "8b7da206ca673967"
+    },
+    {
+     "doc": "D0030",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Record of processing activities (ROPA) under Article 30",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "5c292d701ad16fbd"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "382a24e47c0ae82db413ef05f1b057f44a962eaac9e701134c863685a6b63def",
+   "hash": "765553bf3c1e3d9dc14eb4ad41b6ef309f4865462c2ab51059f4869b4d2ff1a8"
+  },
+  {
+   "seq": 31,
+   "type": "decision",
+   "doc": "D0031",
+   "name": "records/signed-supplier-agreement-scan.pdf",
+   "sha256": "969a9c51110c5d76b9795350726a69228949ad8e7c9f54a7119eb33e09c96e0b",
+   "call": "abstain",
+   "lean": "not-relevant",
+   "why": "nothing but doubt: there is nothing to read",
+   "issues": [],
+   "flags": {
+    "responsive": false,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "basis": [],
+   "doubt": [
+    {
+     "reason": "1 page could not be read (a scan or an undecodable page): 1",
+     "cites": []
+    }
+   ],
+   "unread": [
+    1
+   ],
+   "prev": "765553bf3c1e3d9dc14eb4ad41b6ef309f4865462c2ab51059f4869b4d2ff1a8",
+   "hash": "51391c49bb7d782aa4edf6d0a1463a3cf4b72ea958bdf60d51ad9a8dbe90b209"
+  },
+  {
+   "seq": 32,
+   "type": "decision",
+   "doc": "D0032",
+   "name": "records/supplier-register.csv",
+   "sha256": "2456b70da33420fac3edb5174868be93048d87de565128ddb28d2513e13508e3",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a5_19",
+    "i27001_a5_23"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0032",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Supplier register",
+     "rule": "issue-term",
+     "term": "supplier register",
+     "issue": "i27001_a5_19",
+     "qh": "ad31a6cddfe1677e"
+    },
+    {
+     "doc": "D0032",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Supplier,Service,Cloud service,Data processing agreement,Supplier security assessment,Next review",
+     "rule": "issue-term",
+     "term": "supplier security assessment",
+     "issue": "i27001_a5_19",
+     "qh": "5cfdf4a5c6c2c3b8"
+    },
+    {
+     "doc": "D0032",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "Supplier,Service,Cloud service,Data processing agreement,Supplier security assessment,Next review",
+     "rule": "issue-term",
+     "term": "cloud service",
+     "issue": "i27001_a5_23",
+     "qh": "5cfdf4a5c6c2c3b8"
+    },
+    {
+     "doc": "D0032",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Supplier register",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "ad31a6cddfe1677e"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "51391c49bb7d782aa4edf6d0a1463a3cf4b72ea958bdf60d51ad9a8dbe90b209",
+   "hash": "c6cad4015ec966c8f724e43ff7a0886881f6452f3ec6a1baa953cda2e420f4ca"
+  },
+  {
+   "seq": 33,
+   "type": "decision",
+   "doc": "D0033",
+   "name": "records/training-register.csv",
+   "sha256": "05ff5b5f593b7ea515ae4e936e235fa3cb30d1b139adc55fd17094a19cda3b5f",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a6_3"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0033",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Training register (security awareness training)",
+     "rule": "issue-term",
+     "term": "training register",
+     "issue": "i27001_a6_3",
+     "qh": "351f086508401195"
+    },
+    {
+     "doc": "D0033",
+     "page": 1,
+     "from": 3,
+     "to": 3,
+     "text": "A. Ahmed,Engineer,Security awareness training,2026-03-02,2027-03-02",
+     "rule": "issue-term",
+     "term": "security awareness training",
+     "issue": "i27001_a6_3",
+     "qh": "afd313e8d844e6f0"
+    },
+    {
+     "doc": "D0033",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Training register (security awareness training)",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "351f086508401195"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "c6cad4015ec966c8f724e43ff7a0886881f6452f3ec6a1baa953cda2e420f4ca",
+   "hash": "3f3d71da2345e0dd94a903d2ea044681cefbcb30641ac1cc56fad30279db7fa5"
+  },
+  {
+   "seq": 34,
+   "type": "decision",
+   "doc": "D0034",
+   "name": "records/vulnerability-scan-summary.csv",
+   "sha256": "ea031a661f1ef65b5bffc94f5ec60d87b6ee8ec7e2197596271ee6b5ae7ddff9",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a8_8"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0034",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Vulnerability scan summary",
+     "rule": "issue-term",
+     "term": "vulnerability scan",
+     "issue": "i27001_a8_8",
+     "qh": "2ef3b49e03843a23"
+    },
+    {
+     "doc": "D0034",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Vulnerability scan summary",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "2ef3b49e03843a23"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "3f3d71da2345e0dd94a903d2ea044681cefbcb30641ac1cc56fad30279db7fa5",
+   "hash": "cf91c096cb078df9f4ebb5191cb59e639f0a73dabe0c14fad97ba27f7c699b5c"
+  },
+  {
+   "seq": 35,
+   "type": "decision",
+   "doc": "D0035",
+   "name": "suppliers/customer-security-questionnaire-response.txt",
+   "sha256": "2c43c7bdaf048e81abb5711a93e3a5cdafeb9c31ac1c68c13069e1826e0211b7",
+   "call": "responsive",
+   "lean": "responsive",
+   "why": "the evidence stands",
+   "issues": [
+    "i27001_a8_16",
+    "i27001_a8_8"
+   ],
+   "flags": {
+    "responsive": true,
+    "key": false,
+    "privileged": false,
+    "privilegeInDoubt": false
+   },
+   "state": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "basis": [
+    {
+     "doc": "D0035",
+     "page": 1,
+     "from": 2,
+     "to": 2,
+     "text": "14. Monitoring: We do not operate a SIEM and we do not run security monitoring outside office hours.",
+     "rule": "issue-term",
+     "term": "SIEM",
+     "issue": "i27001_a8_16",
+     "qh": "7c0a11302398d601"
+    },
+    {
+     "doc": "D0035",
+     "page": 1,
+     "from": 4,
+     "to": 4,
+     "text": "16. Testing: We do not currently run a penetration test. Vulnerability scans run monthly.",
+     "rule": "issue-term",
+     "term": "penetration test",
+     "issue": "i27001_a8_8",
+     "qh": "d288d1a40e871771"
+    },
+    {
+     "doc": "D0035",
+     "page": 1,
+     "from": 1,
+     "to": 1,
+     "text": "Northwind Analytics Ltd - Response to a customer's security questionnaire",
+     "rule": "matter-identifier",
+     "term": "Northwind Analytics Ltd",
+     "qh": "1baece05c437a791"
+    }
+   ],
+   "doubt": [],
+   "unread": [],
+   "prev": "cf91c096cb078df9f4ebb5191cb59e639f0a73dabe0c14fad97ba27f7c699b5c",
+   "hash": "c602c25dd9424cba7274a50d8483a29324c982628fb30771c99f100885e9f4e6"
+  },
+  {
+   "seq": 36,
+   "type": "close",
+   "docs": 35,
+   "pages": 35,
+   "by": {
+    "privileged": 0,
+    "key": 0,
+    "responsive": 26,
+    "not-relevant": 8,
+    "abstain": 1
+   },
+   "toRead": 27,
+   "unread": [
+    {
+     "doc": "D0031",
+     "page": 1
+    }
+   ],
+   "prev": "c602c25dd9424cba7274a50d8483a29324c982628fb30771c99f100885e9f4e6",
+   "hash": "4904ef0b7dc554bf69891b7dd236ded7abf5c6140ed4a4c38d76416cd65c34c4"
+  }
+ ],
+ "machine": {
+  "head": "4904ef0b7dc554bf69891b7dd236ded7abf5c6140ed4a4c38d76416cd65c34c4",
+  "count": 36
+ },
+ "signoffs": [
+  {
+   "seq": 37,
+   "type": "signoff",
+   "doc": "D0001",
+   "action": "agree",
+   "call": null,
+   "reviewer": "A. Sample Officer",
+   "note": "obligation:i27001_c9_2",
+   "at": "2026-12-22",
+   "prev": "4904ef0b7dc554bf69891b7dd236ded7abf5c6140ed4a4c38d76416cd65c34c4",
+   "hash": "4b539e8063f1f07a68ce3dab8ebd42303b05149af30ddb3007f505d864c997d6"
+  },
+  {
+   "seq": 38,
+   "type": "signoff",
+   "doc": "D0002",
+   "action": "agree",
+   "call": null,
+   "reviewer": "A. Sample Officer",
+   "note": "obligation:i27001_c9_2",
+   "at": "2026-12-22",
+   "prev": "4b539e8063f1f07a68ce3dab8ebd42303b05149af30ddb3007f505d864c997d6",
+   "hash": "b91b39c545113f6eb737ad2d170dbd14bef2dce4d747651fea1dca2fb0dd0f06"
+  },
+  {
+   "seq": 39,
+   "type": "signoff",
+   "doc": "D0016",
+   "action": "agree",
+   "call": null,
+   "reviewer": "A. Sample Officer",
+   "note": "obligation:i27001_c9_2",
+   "at": "2026-12-22",
+   "prev": "b91b39c545113f6eb737ad2d170dbd14bef2dce4d747651fea1dca2fb0dd0f06",
+   "hash": "1b59b959e5cbb3da7e3d940a9b9c83511fa4f5722d915503efc1733e55c14768"
+  },
+  {
+   "seq": 40,
+   "type": "signoff",
+   "doc": "D0012",
+   "action": "agree",
+   "call": null,
+   "reviewer": "A. Sample Officer",
+   "note": "obligation:i27001_a8_15",
+   "at": "2026-12-22",
+   "prev": "1b59b959e5cbb3da7e3d940a9b9c83511fa4f5722d915503efc1733e55c14768",
+   "hash": "9a99db2cc272fb423091c36d94feec750c44e7ce791c4267ee97acd6a06aca1e"
+  },
+  {
+   "seq": 41,
+   "type": "signoff",
+   "doc": "D0019",
+   "action": "agree",
+   "call": null,
+   "reviewer": "A. Sample Officer",
+   "note": "obligation:i27001_a8_15",
+   "at": "2026-12-22",
+   "prev": "9a99db2cc272fb423091c36d94feec750c44e7ce791c4267ee97acd6a06aca1e",
+   "hash": "56a4a7c2478405f38f14105ee2ecc7fb794f544b09247b302c0f0a2871fe0619"
+  },
+  {
+   "seq": 42,
+   "type": "signoff",
+   "doc": "D0035",
+   "action": "overturn",
+   "call": "not-relevant",
+   "reviewer": "A. Sample Officer",
+   "note": "obligation:i27001_a8_16",
+   "at": "2026-12-22",
+   "prev": "56a4a7c2478405f38f14105ee2ecc7fb794f544b09247b302c0f0a2871fe0619",
+   "hash": "4b704a38152ab42b97d32067f790cb8f68bb73858ff145982e91c9b408558ec8"
+  }
+ ],
+ "head": "4b704a38152ab42b97d32067f790cb8f68bb73858ff145982e91c9b408558ec8"
+}

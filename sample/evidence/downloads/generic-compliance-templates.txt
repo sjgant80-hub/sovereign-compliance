@@ -1,0 +1,11 @@
+Generic compliance templates (a free download)
+Statement of applicability: list each control and say whether it applies.
+Risk treatment plan: list each risk and its treatment.
+Data leakage prevention (DLP): describe the controls.
+Appropriate policy document: describe how special category data is processed.
+Data classification scheme: public, internal and confidential information.
+Hierarchy of controls: eliminate the hazard first.
+Health and safety committee: list the worker representatives.
+AI objectives: list the objectives for AI.
+Nonconforming outputs: quarantine anything that fails inspection.
+Evaluation of compliance: record the compliance evaluation against legal requirements.

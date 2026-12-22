@@ -1,0 +1,8 @@
+{
+ "note": "The compliance matrix engine, vendored byte-for-byte from the committed sovereign-law product. kernels/matrix/VERIFY-VENDOR.mjs checks it against that commit and writes this file.",
+ "source": "sjgant80-hub/sovereign-law",
+ "file": "src/matrix.mjs",
+ "commit": "c950e2c69b8c006fa27011090451fbd9f9216069",
+ "sha256": "7d8a080a056bed93cf9797d958e1edb31666b0f3a4127ab06b0d5fad4451be0d",
+ "count": 1
+}

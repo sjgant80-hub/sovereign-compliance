@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 2268 >>
+stream
+BT /F1 10.5 Tf 14 TL 56 780 Td (Northwind Analytics Ltd) Tj T* (Information Security Policy) Tj T* (Document ID: POL-001 | Version 3.2 | Controlled document) Tj T* (Approved by: Chief Executive Officer. Review: every year.) Tj T* () Tj T* (1. Purpose and scope) Tj T* (This information security policy applies to Northwind Analytics Ltd and to every system that processes customer data.) Tj T* (It covers the analytics platform, the office network and the suppliers that support them.) Tj T* () Tj T* (2. Roles and responsibilities) Tj T* (The Chief Executive is accountable for information security. The Information Security Manager runs the programme.) Tj T* (Every employee is responsible for following this policy and for reporting incidents.) Tj T* () Tj T* (3. Risk management) Tj T* (Information security risks are recorded in the risk register and assessed for likelihood and impact every quarter.) Tj T* () Tj T* (4. Access control) Tj T* (Access is granted on a least privilege basis under the access control procedure and reviewed every quarter.) Tj T* (Multi-factor authentication is required for all remote access and for all privileged accounts.) Tj T* () Tj T* (5. Cryptography and security measures) Tj T* (Security measures include encryption at rest for all databases and encryption in transit using TLS 1.2 or later.) Tj T* () Tj T* (6. Logging) Tj T* (Audit logs are kept for security relevant events and are protected from change.) Tj T* () Tj T* (7. Backup and recovery) Tj T* (Backups of production systems are taken daily and a restore test is carried out every quarter.) Tj T* () Tj T* (8. Vulnerabilities) Tj T* (Vulnerability scans run monthly and critical findings are patched within seven days.) Tj T* () Tj T* (9. Suppliers) Tj T* (Each supplier receives a supplier security assessment before onboarding, recorded in the supplier register.) Tj T* () Tj T* (10. Incidents) Tj T* (Incidents are handled under the incident response procedure and recorded in the incident register.) Tj T* () Tj T* (11. Awareness) Tj T* (All staff complete security awareness training when they join and every year after.) Tj T* () Tj T* (12. Review) Tj T* (This policy is reviewed at management review each year and approved by the Chief Executive.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000002532 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2658
+%%EOF

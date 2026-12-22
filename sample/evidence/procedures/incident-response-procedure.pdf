@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 944 >>
+stream
+BT /F1 10.5 Tf 14 TL 56 780 Td (Northwind Analytics Ltd) Tj T* (Incident Response Procedure) Tj T* (Document ID: PRO-003 | Version 1.8 | Controlled document) Tj T* () Tj T* (1. Detect and report) Tj T* (Anyone who sees a security event reports it to the service desk straight away.) Tj T* () Tj T* (2. Triage) Tj T* (Incident triage decides within one hour whether a security event is an incident and how severe it is.) Tj T* () Tj T* (3. Contain and recover) Tj T* (The incident response plan sets out how an incident is contained, removed and recovered from.) Tj T* () Tj T* (4. Personal data breaches) Tj T* (If personal data is involved, the Data Protection Officer decides on breach notification.) Tj T* (The ICO is told within 72 hours of becoming aware, where required.) Tj T* () Tj T* (5. Record and learn) Tj T* (Every incident is entered in the incident register. Lessons learned are reviewed and fed into the risk register.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000001207 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1333
+%%EOF

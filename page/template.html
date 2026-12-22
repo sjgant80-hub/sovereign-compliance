@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sovereign Compliance</title>
+<meta name="description" content="A compliance tool that refuses to mark a control met without proof. Load your own policies, logs and registers; every obligation in ISO/IEC 42001, ISO/IEC 27001, ISO 9001, ISO 45001, UK GDPR and SOC 2 is mapped to the line that evidences it, or refused. You sign; the auditor re-runs it. Nothing leaves your device.">
+<meta name="theme-color" content="#02070c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/*HOUSE_CSS*/
+</style>
+<style>
+/* the working console — built on the house tokens */
+.sc-wrap{max-width:var(--fit);margin:0 auto}
+.sc-lead{color:var(--muted);max-width:62ch}
+.sc-tabs{display:flex;gap:.5rem;margin:1.2rem 0 1rem;flex-wrap:wrap}
+.sc-tab{font:600 .95rem/1 var(--sans);color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.7rem 1.1rem;cursor:pointer}
+.sc-tab[aria-selected="true"]{color:var(--ink);border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan)}
+.sc-panel{border:1px solid var(--line);border-radius:1rem;background:linear-gradient(180deg,var(--panel),var(--bg2));padding:1.2rem}
+.sc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:760px){.sc-grid{grid-template-columns:1fr}}
+.sc-box{border:1px solid var(--line);border-radius:.8rem;background:var(--bg2);padding:1rem}
+.sc-box h3{margin:0 0 .5rem;font:600 1rem/1.2 var(--sans)}
+.sc-drop{border:1.5px dashed var(--line2);border-radius:.8rem;padding:1.2rem;text-align:center;color:var(--muted);transition:border-color .15s,background .15s}
+.sc-drop.over{border-color:var(--cyan);background:rgba(73,232,200,.06)}
+.sc-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.8rem 0}
+.sc-in{width:100%;font:0.95rem/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.6rem;margin:.3rem 0 .5rem}
+.sc-words{width:100%;min-height:5rem;resize:vertical;font:0.82rem/1.45 var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.6rem;padding:.7rem}
+.sc-file-btn{position:relative;overflow:hidden}
+.sc-file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}
+.sc-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}
+.sc-chip{font:500 .72rem/1 var(--mono);color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:.4rem;padding:.3rem .45rem}
+.sc-chip.read{border-color:rgba(73,232,200,.5)}.sc-chip.partial{border-color:var(--gold)}.sc-chip.unread{border-color:var(--red)}
+.sc-summary{margin:1rem 0;color:var(--ink)}
+.sc-find{border:1px solid var(--line);border-left:3px solid var(--line2);border-radius:.6rem;background:var(--bg2);padding:.9rem 1rem;margin:.7rem 0}
+.sc-find.rd{border-left-color:var(--red)}.sc-find.gd{border-left-color:var(--gold)}.sc-find.cy{border-left-color:var(--cyan)}
+.sc-find-head{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:.4rem}
+.sc-ob{margin:.2rem 0 .5rem;color:var(--muted);font-size:.9rem}
+.sc-cite{margin:.5rem 0;padding-left:.8rem;border-left:2px solid var(--line)}
+.sc-at{font:500 .74rem/1 var(--mono);color:var(--cyan-dim)}
+.sc-cite blockquote{margin:.3rem 0;font:0.9rem/1.5 var(--sans);color:var(--ink)}
+.sc-doubt{margin:.5rem 0;padding:.6rem .8rem;border:1px solid var(--gold);border-radius:.5rem;background:rgba(255,207,106,.05);font-size:.9rem}
+.sc-refused{margin:.5rem 0;padding:.6rem .8rem;border:1px solid var(--red);border-radius:.5rem;background:rgba(255,107,107,.05);font-size:.9rem}
+.sc-src{font:500 .74rem/1.4 var(--mono);color:var(--cyan-dim)}
+.sc-sign-wrap{margin-top:.7rem;padding-top:.6rem;border-top:1px dashed var(--line);display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.sc-sign{font:0.85rem/1 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.4rem;padding:.35rem .5rem}
+.sc-filter{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0}
+.sc-filter button{font:600 .8rem/1 var(--sans);color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;cursor:pointer}
+.sc-filter button[aria-pressed="true"]{color:var(--ink);border-color:var(--cyan)}
+.sc-reviewer-lab{font:600 .85rem/1.4 var(--sans);color:var(--muted);display:flex;gap:.5rem;align-items:center}
+#sc-reviewer{font:0.95rem/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.5rem .7rem;min-width:14rem}
+.sc-checks{list-style:none;padding:0;margin:.6rem 0}
+.sc-checks li{padding:.35rem 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.sc-checks li.ok::before{content:"✓ ";color:var(--cyan)}.sc-checks li.no::before{content:"✗ ";color:var(--red)}
+.sc-layers{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.3rem 0}
+@media(max-width:760px){.sc-layers{grid-template-columns:1fr}}
+.sc-layer{border:1px solid var(--line);border-radius:.8rem;background:linear-gradient(180deg,var(--panel),var(--bg2));padding:1.1rem}
+.sc-layer b{display:block;margin:.55rem 0 .3rem;font:600 1.1rem/1.2 var(--sans);color:var(--ink)}
+.sc-layer p{color:var(--muted);font-size:.92rem;margin:0}
+.sc-layer.fire{border-color:var(--gold);box-shadow:inset 0 0 0 1px rgba(255,207,106,.35)}
+.chip{display:inline-block;font:500 .74rem/1.2 var(--mono);color:var(--cyan);border:1px solid rgba(73,232,200,.45);border-radius:999px;padding:.22rem .6rem;margin:.15rem .2rem .15rem 0;text-decoration:none;white-space:nowrap;background:rgba(73,232,200,.06)}
+.chip:hover{border-color:var(--cyan)}
+.chip.law{color:var(--gold);border-color:rgba(255,207,106,.5);background:rgba(255,207,106,.06)}
+.lawline{font:600 1.02rem/1.5 var(--mono);color:var(--cyan);margin:.2rem 0 .8rem}
+.mx-group{border:1px solid var(--line);border-radius:.8rem;background:var(--bg2);margin:.7rem 0;overflow:hidden}
+.mx-group summary{cursor:pointer;padding:1rem 1.1rem;display:flex;gap:1rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap;font:600 1.05rem/1.3 var(--sans);color:var(--ink)}
+.mx-group[open] summary{border-bottom:1px solid var(--line)}
+.mx-count{font:500 .78rem/1 var(--mono);color:var(--cyan)}
+table.mx{width:100%;border-collapse:collapse;font-size:.9rem}
+table.mx th{text-align:left;font:600 .7rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:.7rem 1.1rem}
+table.mx td{vertical-align:top;padding:.9rem 1.1rem;border-top:1px solid var(--line);width:33.3%}
+table.mx td p{margin:0 0 .45rem;color:var(--ink)}
+table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;margin:.3rem 0}
+.mx-cite,.mx-src{font:500 .74rem/1.4 var(--mono);color:var(--cyan-dim)}
+.mx-scope{display:block;font:500 .74rem/1.4 var(--mono);color:var(--gold);margin-top:.3rem}
+.mx-ok{color:var(--cyan);font-weight:600}
+.mx-wait{color:var(--gold)}
+@media(max-width:760px){table.mx thead{display:none}table.mx tr{display:block;border-top:1px solid var(--line);padding:.5rem 0}table.mx td{display:block;width:auto;border-top:0;padding:.45rem 1.1rem}table.mx td::before{content:attr(data-h);display:block;font:600 .66rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}}
+.mx-exposure{list-style:none;padding:0;margin:.4rem 0 0}
+.mx-exposure li{border-left:3px solid var(--red);padding:.1rem 0 .1rem .9rem;margin:1rem 0}
+.mx-exposure p{margin:0 0 .3rem;color:var(--ink);font-weight:600}
+.mx-exposure q{display:block;color:var(--muted);font-size:.86rem;line-height:1.45;margin:.25rem 0}
+.sc-note{color:var(--muted);font-size:.86rem}
+.sc-form{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;max-width:40rem}
+@media(max-width:620px){.sc-form{grid-template-columns:1fr}}
+.sc-form label{display:block;font:600 .82rem/1.4 var(--sans);color:var(--muted)}
+.sc-form input,.sc-form textarea{width:100%;font:0.95rem/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.6rem;margin-top:.3rem}
+.sc-form .wide{grid-column:1/-1}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's sealed claims: cyan when it passed, red when it failed, gold while it is still being sealed."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">AI Native Solutions · Sovereign Compliance</p>
+    <h1>A compliance tool that <em>refuses</em> to mark a control met without proof.</h1>
+    <p class="sub">Load your own policies, logs and registers. Every obligation in ISO/IEC 42001, 27001, ISO 9001, 45001, UK GDPR and SOC 2 is mapped to the line that evidences it, or refused. You sign. The auditor re-runs it. Nothing leaves your device.</p>
+    <div class="cta"><a class="btn primary" href="#console">Map your evidence →</a><a class="btn ghost" href="#result">See the sealed proof</a></div>
+  </div>
+  <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
+</header>
+
+<section class="pad" id="console">
+  <div class="wrap sc-wrap">
+    <p class="kline reveal">The working console</p>
+    <h2 class="claim reveal">Your records. Your machine. <b>Evidenced or refused.</b></h2>
+    <p class="sc-lead reveal">Choose a standard, load your own policies, logs and registers, and the gated kernel maps each obligation to the line that evidences it, here in the browser. Where no line does, it refuses.</p>
+    <p class="sc-lead reveal">You sign each mapping. Then export the evidence pack and a receipt an auditor can run again.</p>
+
+    <div class="sc-tabs reveal" role="tablist" aria-label="Choose a workflow">
+      <button class="sc-tab" id="sc-tab-map" role="tab" aria-selected="true" type="button">Map my evidence</button>
+      <button class="sc-tab" id="sc-tab-verify" role="tab" aria-selected="false" type="button">Verify a pack (auditor)</button>
+    </div>
+
+    <div class="sc-panel reveal" id="sc-panel-map" role="tabpanel" aria-labelledby="sc-tab-map">
+      <div class="sc-grid">
+        <div class="sc-box">
+          <h3>1 · Choose the standard</h3>
+          <select class="sc-in" id="sc-regime" aria-label="The standard to map your evidence against"></select>
+          <p class="sc-note" id="sc-regime-note"></p>
+          <h3 style="margin-top:1rem">2 · Load your evidence</h3>
+          <div class="sc-drop" id="sc-drop">Drop files here (PDF, text, CSV, HTML, email), or:
+            <div class="sc-row" style="justify-content:center">
+              <span class="btn ghost sc-file-btn" role="button">Choose files<input id="sc-files" type="file" multiple aria-label="Choose evidence files to map"></span>
+              <span class="btn ghost sc-file-btn" role="button">Choose a folder<input id="sc-folder" type="file" webkitdirectory aria-label="Choose a folder of evidence to map"></span>
+            </div>
+          </div>
+          <div class="sc-row"><button class="btn primary" id="sc-sample" type="button">Load the sample evidence</button><button class="btn ghost" id="sc-reset" type="button">Clear</button></div>
+          <p class="sc-note" id="sc-filelist"></p>
+        </div>
+        <div class="sc-box">
+          <h3>3 · Your organisation</h3>
+          <label class="sc-note" for="sc-names">The names your records carry: your company, your systems. A file counts as your evidence only if it names one.</label>
+          <input class="sc-in" id="sc-names" type="text" autocomplete="organization" placeholder="Acme Ltd, Acme, Atlas platform" aria-label="Your organisation and system names, separated by commas">
+          <label class="sc-note" for="sc-words">Your own words for an obligation (optional): one line each, the reference, a colon, then words.</label>
+          <textarea class="sc-words" id="sc-words" spellcheck="false" placeholder="8.15: running list of every sign-in; 9.2: audit pack" aria-label="Your own words for an obligation, one line each"></textarea>
+          <p class="sc-note" id="sc-words-status"></p>
+        </div>
+      </div>
+      <div class="sc-row" style="margin-top:1rem"><button class="btn primary" id="sc-map" type="button">Map evidence on this device →</button><button class="btn ghost" id="sc-map-all" type="button">Map all six standards</button></div>
+      <p class="sc-summary" id="sc-summary"></p>
+      <div class="sc-filter" id="sc-filter" role="group" aria-label="Show obligations by answer"></div>
+      <div id="sc-results"></div>
+      <div class="sc-box" style="margin-top:1rem">
+        <h3>4 · Sign off, then export</h3>
+        <p class="sc-note">You make every call: agree, send to a person, or overturn, on any obligation above. Each decision is chained onto the receipt under your name. A gap with no document is acknowledged on a chain from the receipt's head.</p>
+        <p class="sc-note" id="sc-sign-status"></p>
+        <div class="sc-row"><label class="sc-reviewer-lab">Reviewer <input id="sc-reviewer" type="text" placeholder="your name" autocomplete="name" aria-label="Reviewer name for sign-off"></label></div>
+        <div class="sc-row">
+          <button class="btn primary" id="sc-export-pack" type="button" disabled>Download evidence pack</button>
+          <button class="btn primary" id="sc-export-report" type="button" disabled>Download audit report</button>
+          <button class="btn primary" id="sc-export-receipt" type="button" disabled>Download receipt</button>
+          <button class="btn ghost" id="sc-verify" type="button" disabled>Re-run the receipt here</button>
+          <button class="btn ghost" id="sc-copy" type="button" disabled>Copy summary</button>
+          <button class="btn ghost" id="sc-save" type="button" disabled>Save in this browser</button>
+        </div>
+        <p class="sc-note" id="sc-export-status">The machine record is clock-free: the same files and words give the byte-identical receipt, so anyone holding your files can map again and compare.</p>
+        <ul class="sc-checks" id="sc-check-list"></ul>
+      </div>
+    </div>
+
+    <div class="sc-panel reveal" id="sc-panel-verify" role="tabpanel" aria-labelledby="sc-tab-verify" hidden>
+      <p class="sc-note">For the auditor. Load the evidence files you were given, then the evidence pack and the receipt. The page re-runs the chain, reads every citation back from the files, and re-derives every obligation from the receipt. Nothing is uploaded.</p>
+      <div class="sc-grid">
+        <div class="sc-box">
+          <h3>The evidence files</h3>
+          <div class="sc-row">
+            <span class="btn ghost sc-file-btn" role="button">Choose files<input id="sc-v-files" type="file" multiple aria-label="Choose the evidence files the pack was made from"></span>
+            <span class="btn ghost sc-file-btn" role="button">Choose a folder<input id="sc-v-folder" type="file" webkitdirectory aria-label="Choose the folder of evidence files the pack was made from"></span>
+          </div>
+          <p class="sc-note" id="sc-v-filelist"></p>
+        </div>
+        <div class="sc-box">
+          <h3>The pack and the receipt</h3>
+          <div class="sc-row"><span class="btn ghost sc-file-btn" role="button">Choose the two JSON files<input id="sc-v-json" type="file" multiple accept=".json,application/json" aria-label="Choose the evidence pack and the receipt"></span></div>
+          <p class="sc-note" id="sc-v-jsonlist"></p>
+        </div>
+      </div>
+      <div class="sc-row"><button class="btn primary" id="sc-v-run" type="button">Re-run the pack →</button><button class="btn ghost" id="sc-v-sample" type="button">Use the sample pack</button><button class="btn ghost" id="sc-v-clear" type="button">Clear</button></div>
+      <p class="sc-summary" id="sc-v-summary"></p>
+      <ul class="sc-checks" id="sc-v-out"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="result">
+  <div class="wrap">
+    <p class="kline reveal">The result, sealed</p>
+    <h2 class="claim reveal">One sealed run. <b>Every number re-derived in your browser.</b></h2>
+    <div class="stats" id="receipts">Sealing now.</div>
+  </div>
+</section>
+
+<section class="pad" id="claims">
+  <div class="wrap">
+    <p class="kline reveal">The claims, written down first</p>
+    <h2 class="claim reveal">Nine claims, their pass marks fixed <b>before the run.</b></h2>
+    <div class="stack reveal" id="claimStack">Sealing now.</div>
+  </div>
+</section>
+
+<section class="pad alt" id="reds">
+  <div class="wrap">
+    <p class="kline reveal">Where it is weak, in the open</p>
+    <h2 class="hl reveal"><span class="a">We show the reds.</span><br><span class="b">We don't hide them.</span></h2>
+    <p class="reveal" id="redLine">Sealing now.</p>
+    <p class="reveal"><span class="tag gd">unfinished</span> The ISO standards are sold, not published. Each ISO row is paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
+    <p class="reveal"><span class="tag gd">unfinished</span> ISO 9001:2026 supersedes ISO 9001:2015. This build maps the 2015 clauses; the 2026 clause list becomes one more data file.</p>
+  </div>
+</section>
+
+<section class="pad proof" id="glass">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Judge the run again.</span></h2>
+    <p class="sub2 reveal">Your browser reads the recorded run and rules on every one of the nine claims with the same gated code that sealed them.</p>
+    <div class="glass reveal" style="text-align:left"><h3>Judge the run in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Judge it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <details class="honest reveal"><summary>What this does, and what it leaves to a person</summary><div class="in">
+      <p><b>One sealed run is one sealed run.</b> It is measured on the sample evidence set. It says nothing about files it has not seen.</p>
+      <p><b>Evidence found is not a control met.</b> The console finds the lines of your records that carry the words an auditor looks for. You sign each mapping; your auditor judges whether it satisfies the clause.</p>
+      <p><b>A failed claim stays.</b> The open red above is kept on this page, run after run.</p>
+      <p><b>A refusal is an answer.</b> Where no line of your records carries an obligation's words, the console says "no evidence found" and invents nothing.</p>
+      <p><b>No certificate is issued.</b> A certificate comes from an accredited body's audit, and a SOC 2 report from a CPA firm's. This produces the evidence those audits ask for.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works: why a cleverer model still cannot mark a control met without proof</p>
+    <h2 class="claim reveal">Three separate authorities. <b>The intelligence never writes the verdict.</b></h2>
+    <div class="sc-layers reveal">
+      <div class="sc-layer"><span class="tag cy">1 · proposes</span><b>Intelligence</b><p>Today the proposer matches the words of each standard's list in your records. A meaning layer, the-weave, is the next proposer. It can be clever and it can be wrong.</p></div>
+      <div class="sc-layer fire"><span class="tag gd">2 · verifies: the firewall</span><b>Evidence</b><p>The gated kernel checks that every citation exists, that the cited line holds the obligation's word and does not deny it, and refuses the unsupported.</p></div>
+      <div class="sc-layer"><span class="tag cy">3 · decides</span><b>Authority</b><p>The compliance officer signs the mapping or sends it to a person. The receipt records who decided.</p></div>
+    </div>
+    <p class="reveal">Traced on one real file: a customer questionnaire in the sample says "We do not operate a SIEM". The proposer matched the words of the monitoring obligation.</p>
+    <p class="reveal">The kernel read the line and saw the denial. It cannot stand as evidence, so the obligation goes to a person instead of turning green.</p>
+  </div>
+</section>
+
+<section class="pad alt" id="law">
+  <div class="wrap">
+    <p class="kline reveal">The standards it answers</p>
+    <h2 class="claim reveal">Every obligation. The feature that answers it. <b>The proof you can check.</b></h2>
+    <p class="lawline reveal" id="lawline">Sealing now.</p>
+    <p class="sc-lead reveal">Each row quotes its primary source: a clause number and title for ISO, a short fragment for SOC 2, the words of the law for the UK. A row whose citation fails that check is withheld from this page.</p>
+    <p class="sc-lead reveal">ISO standards are sold, not published. Those rows are paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
+    <div id="matrix">Sealing now.</div>
+    <p class="sc-note reveal">Read back from the sources: <a href="data/cites.json">the verification record ↗</a> · <a href="data/regimes/index.json">the data ↗</a></p>
+  </div>
+</section>
+
+<section class="pad" id="about">
+  <div class="wrap">
+    <p class="kline reveal">The case: every claim with its proof beside it</p>
+    <h2 class="claim reveal">A cloud tool asks you to trust that it checked. <b>This one refuses to mark a control met without a real artifact.</b></h2>
+    <p class="reveal">Here a control reads as evidenced only where a line of your own record is quoted to its page and line. Where none is, it says so. <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.refusal">sealing now</a></p>
+    <p class="reveal">Re-run the whole evidence pack and the auditor gets the same answer from your files. Nothing in it rests on trusting us. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a></p>
+    <p class="reveal">It can miss records written in other words, and the red above says by how much. It cannot invent a line, and an auditor can read every citation back. <a class="chip" href="data/walk.json" data-bind="chip.mapped">sealing now</a> <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+
+    <details class="honest reveal"><summary>What an unprovable "we complied" costs, quoted from its source</summary><div class="in">
+      <p>None of this is a forecast. Each line is a statute or a catalogue record, quoted from its source and checked against it.</p>
+      <div id="exposure">Sealing now.</div>
+    </div></details>
+
+    <details class="honest reveal"><summary>What it does for each role, each with its proof</summary><div class="in">
+      <p><b>What it is.</b> One console over six standards. The compliance officer picks a standard and loads policies, registers and logs; the gated kernel maps each obligation to a quoted line or refuses; the officer signs; the pack and the receipt export to the officer's own machine.</p>
+      <p><b>The CISO.</b> Your evidence never leaves the perimeter: no upload, no processor, no vendor copy. The network record is the proof, and the kernel is the same bytes as the gated product. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a> <a class="chip" href="kernels/defensible/VENDOR-HASHES.json" data-bind="chip.kernel">sealing now</a></p>
+      <p><b>The DPO and compliance officer.</b> The receipt is the accountability record: every mapping, refusal and sign-off, chained, and re-runnable by anyone holding your files. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a> <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+      <p><b>The auditor.</b> You are handed a pack and a receipt, and you do not have to take the company's word. A second tab re-runs the chain and reads every citation back from the files. <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a></p>
+      <p><b>The board.</b> The question stops being whether a vendor's dashboard is green. It becomes whether a line in your own record answers each obligation, and you can show it. <a class="chip" href="data/gates.json" data-bind="chip.gate">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.walk">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>Sovereign, versus the cloud compliance tools you pay for now</summary><div class="in">
+      <p>A hosted compliance platform asks for your policies, logs and registers. Here they stay on the machine that already holds them, so there is no upload to assess as a supplier and no processor to name. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a></p>
+      <p>Provable, not promised: a hosted tool asks you to trust its dashboard. The receipt lets anyone holding your files re-run the mapping and get the byte-identical answer. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a></p>
+      <p>The code is open under the MIT licence and you can host the page yourself, so the comparison is against a recurring subscription, not another one.</p>
+    </div></details>
+
+    <details class="honest reveal"><summary>One engine, two faces: the legal console and this one</summary><div class="in">
+      <p><b>Sovereign Law</b> reviews a disclosure bundle for a solicitor. This console maps a compliance officer's evidence to a standard. Both run the same cite-or-refuse kernel and the same data-driven matrix.</p>
+      <p>The engine is imported, not rebuilt: the kernel and the matrix are byte-identical to the live products they come from. <a class="chip" href="kernels/defensible/VENDOR-HASHES.json" data-bind="chip.kernel">sealing now</a> <a class="chip" href="kernels/matrix/VENDOR.json" data-bind="chip.engine">sealing now</a></p>
+      <p>A new standard is one data file in the regimes folder, named in its index. No engine file is touched, and the sixth ISO standard arrived exactly that way.</p>
+    </div></details>
+
+    <details class="honest reveal"><summary>How each standard was verified</summary><div class="in">
+      <p><b>ISO standards.</b> The clause number and title are read back from the contents pages of the standard's free preview, and the official ISO catalogue page is the cite. The wording of the requirements is not reproduced.</p>
+      <p><b>UK law and the ICO.</b> The words are read back from legislation.gov.uk and ico.org.uk, article by article. The Data (Use and Access) Act 2025 replaced Article 44 with Article 44A, and the transfers row cites 44A.</p>
+      <p><b>SOC 2.</b> A short fragment of each criterion is read back from the AICPA's own text, as the AICPA filed it with the U.S. SEC. A SOC 2 report is the CPA firm's, and none is claimed.</p>
+      <p>Every row is checked against its source before it is shown. A row that fails is withheld. <a class="chip" href="data/cites.json" data-bind="chip.law">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>Security and data protection, in three answers</summary><div class="in">
+      <p><b>Where the data is.</b> On your machine. The files are read, mapped and exported in the browser tab, and the live walk records every request the page makes. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a></p>
+      <p><b>What you keep.</b> The evidence pack and the receipt, saved to your own storage. You own the code (MIT licence) and can host the page yourself.</p>
+      <p><b>What an auditor gets.</b> A receipt that names your files and your words by hash, chains every decision, and re-runs to the byte: evidence of how the mapping was done that needs no trust in you or your supplier. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>The case for the board</summary><div class="in">
+      <p>You can put your whole evidence set against six standards without putting it on anyone else's machine. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a></p>
+      <p>Every number this product states is a record the board can re-derive, and the open red is on the page. The decision is not whether to trust a supplier's word. It is whether to run the gate yourself, and you can. <a class="chip" href="data/gates.json" data-bind="chip.gate">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.walk">sealing now</a></p>
+      <p>The exposure is already on the record, and so is the answer to it. <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+    </div></details>
+
+    <details class="honest reveal"><summary>The blueprint: how it is built, organ by organ</summary><div class="in">
+      <p><b>The console</b> imports the gated kernel and the matrix engine. It reimplements neither.</p>
+      <p><b>The kernel</b> is vendored byte-for-byte from the live Defensible product and runs in your tab: its PDF reader (docdec), its review seam, and its receipt chain with the reviewer's sign-off. Every vendored file is hash-pinned and checked identical to the live product.</p>
+      <p><b>The matrix</b> is vendored byte-for-byte from Sovereign Law. Each standard is a data file: obligation, primary source, feature, proof, and the words the console looks for in your records.</p>
+      <p><b>The evidence layer</b> is one mutation-gated module. It writes the kernel's brief from the data, reads the kernel's citations back as obligations, and builds the pack. It reads no file and judges no document itself.</p>
+      <p><b>The gate</b> is witness and claudedidy: every logic file is mutation-gated and sealed before it ships, and this page is held to the house standard and the page law.</p>
+      <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+      <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="pad alt" id="contact">
+  <div class="wrap">
+    <p class="kline reveal">Start a conversation</p>
+    <h2 class="claim reveal">Talk to us about a pilot.</h2>
+    <p class="reveal sc-lead">This form takes only your name, organisation and email. Never send evidence here: your records stay on your own machine.</p>
+    <form class="sc-form reveal" id="sc-contact" onsubmit="return false">
+      <div><label for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name"></div>
+      <div><label for="c-org">Your organisation</label><input id="c-org" name="organisation" type="text" autocomplete="organization"></div>
+      <div class="wide"><label for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+      <div class="wide"><button class="btn primary" id="c-send" type="button">Prepare the email</button> <span class="sc-note" id="c-status">It opens your own email app with the message ready. Nothing is sent from this page.</span></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div><div class="brand">Sovereign Compliance</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
+    <div class="taglist"><span>›</span> Evidence you own. Proof you can re-run.<br><span>›</span> Quoted to the line, or refused.</div>
+  </div>
+</footer>
+<script type="module" src="./page/console.mjs"></script>
+<script type="module">
+/*KERNELS*/
+
+/*APP*/
+</script>
+</body>
+</html>

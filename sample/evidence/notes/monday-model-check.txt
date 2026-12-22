@@ -1,0 +1,1 @@
+Every Monday an analyst at Northwind Analytics Ltd compares last week's predictions with what really happened and flags the model if it has gone off.
