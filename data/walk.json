@@ -1,0 +1,1102 @@
+{
+ "url": "http://127.0.0.1:8827/index.html",
+ "origin": "http://127.0.0.1:8827",
+ "at": "2026-12-22",
+ "regimes": [
+  {
+   "id": "iso-42001",
+   "obligations": 12,
+   "withheld": 0
+  },
+  {
+   "id": "iso-27001",
+   "obligations": 18,
+   "withheld": 0
+  },
+  {
+   "id": "iso-9001",
+   "obligations": 12,
+   "withheld": 0
+  },
+  {
+   "id": "iso-45001",
+   "obligations": 11,
+   "withheld": 0
+  },
+  {
+   "id": "uk-data-protection",
+   "obligations": 17,
+   "withheld": 0
+  },
+  {
+   "id": "soc2",
+   "obligations": 16,
+   "withheld": 0
+  }
+ ],
+ "files": 35,
+ "mapMs": 454,
+ "rows": {
+  "i42001_c4_3": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/ai-governance-policy.pdf"
+   ]
+  },
+  "i42001_c5_2": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf"
+   ]
+  },
+  "i42001_c5_3": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "policies/ai-governance-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf"
+   ]
+  },
+  "i42001_c6_1_2": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "policies/ai-governance-policy.pdf"
+   ]
+  },
+  "i42001_c6_1_4": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "policies/ai-governance-policy.pdf",
+    "policies/data-protection-policy.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf",
+    "records/dpia-churn-model.pdf"
+   ]
+  },
+  "i42001_c6_2": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i42001_c7_5_3": {
+   "status": "evidenced",
+   "cites": 20,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/health-and-safety-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "procedures/change-management-procedure.pdf",
+    "procedures/document-control-procedure.pdf",
+    "procedures/fire-evacuation-and-emergency-procedure.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "procedures/logging-and-audit-trail-procedure.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf",
+    "records/corrective-action-register.csv",
+    "records/dpia-churn-model.pdf",
+    "records/hazard-and-workplace-risk-assessments.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i42001_c8_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/ai-governance-policy.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i42001_c9_1": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/ai-governance-policy.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i42001_c9_2": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "procedures/document-control-procedure.pdf"
+   ]
+  },
+  "i42001_c9_3": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf"
+   ]
+  },
+  "i42001_c10_2": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/quality-policy.pdf",
+    "records/corrective-action-register.csv",
+    "records/incident-register.csv"
+   ]
+  },
+  "i27001_c6_1_2": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "records/hazard-and-workplace-risk-assessments.pdf",
+    "records/risk-register.csv"
+   ]
+  },
+  "i27001_c6_1_3": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i27001_c7_5_3": {
+   "status": "evidenced",
+   "cites": 20,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/health-and-safety-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "procedures/change-management-procedure.pdf",
+    "procedures/document-control-procedure.pdf",
+    "procedures/fire-evacuation-and-emergency-procedure.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "procedures/logging-and-audit-trail-procedure.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf",
+    "records/corrective-action-register.csv",
+    "records/dpia-churn-model.pdf",
+    "records/hazard-and-workplace-risk-assessments.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i27001_c9_2": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "procedures/document-control-procedure.pdf"
+   ]
+  },
+  "i27001_c9_3": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf"
+   ]
+  },
+  "i27001_c10_2": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/quality-policy.pdf",
+    "records/corrective-action-register.csv",
+    "records/incident-register.csv"
+   ]
+  },
+  "i27001_a5_1": {
+   "status": "evidenced",
+   "cites": 8,
+   "docs": [
+    "policies/ai-governance-policy.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/health-and-safety-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "records/dpia-churn-model.pdf"
+   ]
+  },
+  "i27001_a5_15": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "records/dpia-churn-model.pdf",
+    "records/ropa.csv"
+   ]
+  },
+  "i27001_a5_19": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "records/risk-register.csv",
+    "records/supplier-register.csv"
+   ]
+  },
+  "i27001_a5_23": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "records/supplier-register.csv"
+   ]
+  },
+  "i27001_a5_24": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "records/incident-register.csv"
+   ]
+  },
+  "i27001_a5_34": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf"
+   ]
+  },
+  "i27001_a6_3": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/document-control-procedure.pdf",
+    "records/training-register.csv"
+   ]
+  },
+  "i27001_a8_8": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "records/vulnerability-scan-summary.csv",
+    "suppliers/customer-security-questionnaire-response.txt"
+   ]
+  },
+  "i27001_a8_12": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i27001_a8_13": {
+   "status": "evidenced",
+   "cites": 5,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "records/backup-restore-test-log.csv",
+    "records/risk-register.csv"
+   ]
+  },
+  "i27001_a8_15": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/logging-and-audit-trail-procedure.pdf"
+   ]
+  },
+  "i27001_a8_16": {
+   "status": "to-a-person",
+   "cites": 0,
+   "docs": []
+  },
+  "i9001_c6_2": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/quality-policy.pdf"
+   ]
+  },
+  "i9001_c7_1_5": {
+   "status": "to-a-person",
+   "cites": 0,
+   "docs": []
+  },
+  "i9001_c7_2": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "procedures/document-control-procedure.pdf",
+    "records/training-register.csv"
+   ]
+  },
+  "i9001_c7_5_3": {
+   "status": "evidenced",
+   "cites": 20,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/health-and-safety-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "procedures/change-management-procedure.pdf",
+    "procedures/document-control-procedure.pdf",
+    "procedures/fire-evacuation-and-emergency-procedure.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "procedures/logging-and-audit-trail-procedure.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf",
+    "records/corrective-action-register.csv",
+    "records/dpia-churn-model.pdf",
+    "records/hazard-and-workplace-risk-assessments.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i9001_c8_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/ai-governance-policy.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i9001_c8_4": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/information-security-policy.pdf",
+    "records/risk-register.csv",
+    "records/supplier-register.csv"
+   ]
+  },
+  "i9001_c8_5_2": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i9001_c8_7": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i9001_c9_1_2": {
+   "status": "to-a-person",
+   "cites": 0,
+   "docs": []
+  },
+  "i9001_c9_2": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "procedures/document-control-procedure.pdf"
+   ]
+  },
+  "i9001_c9_3": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf"
+   ]
+  },
+  "i9001_c10_2": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/quality-policy.pdf",
+    "records/corrective-action-register.csv",
+    "records/incident-register.csv"
+   ]
+  },
+  "i45001_c5_2": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/health-and-safety-policy.pdf"
+   ]
+  },
+  "i45001_c5_4": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i45001_c6_1_2": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "records/hazard-and-workplace-risk-assessments.pdf"
+   ]
+  },
+  "i45001_c6_1_3": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i45001_c7_2": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i45001_c7_5_3": {
+   "status": "evidenced",
+   "cites": 20,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/health-and-safety-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "policies/quality-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "procedures/change-management-procedure.pdf",
+    "procedures/document-control-procedure.pdf",
+    "procedures/fire-evacuation-and-emergency-procedure.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "procedures/logging-and-audit-trail-procedure.pdf",
+    "records/ai-system-impact-assessment-churn-model.pdf",
+    "records/corrective-action-register.csv",
+    "records/dpia-churn-model.pdf",
+    "records/hazard-and-workplace-risk-assessments.pdf",
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "i45001_c8_1_2": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i45001_c8_2": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "policies/health-and-safety-policy.pdf",
+    "procedures/fire-evacuation-and-emergency-procedure.pdf",
+    "records/accident-book-extract.csv"
+   ]
+  },
+  "i45001_c9_1_2": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "i45001_c9_2": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf",
+    "procedures/document-control-procedure.pdf"
+   ]
+  },
+  "i45001_c10_2": {
+   "status": "evidenced",
+   "cites": 9,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "policies/health-and-safety-policy.pdf",
+    "policies/quality-policy.pdf",
+    "records/accident-book-extract.csv",
+    "records/corrective-action-register.csv",
+    "records/incident-register.csv"
+   ]
+  },
+  "ukdp_a5_1_e": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "procedures/document-control-procedure.pdf",
+    "records/ropa.csv"
+   ]
+  },
+  "ukdp_a5_1_f": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "records/dpia-churn-model.pdf",
+    "records/ropa.csv"
+   ]
+  },
+  "ukdp_a5_2": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "policies/data-protection-policy.pdf"
+   ]
+  },
+  "ukdp_a24_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/data-protection-policy.pdf"
+   ]
+  },
+  "ukdp_a25_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/dpia-churn-model.pdf"
+   ]
+  },
+  "ukdp_a28_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/supplier-register.csv"
+   ]
+  },
+  "ukdp_a30_1": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/ropa.csv"
+   ]
+  },
+  "ukdp_a32_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "records/dpia-churn-model.pdf"
+   ]
+  },
+  "ukdp_a33_1": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "records/incident-register.csv"
+   ]
+  },
+  "ukdp_a35_1": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/dpia-churn-model.pdf"
+   ]
+  },
+  "ukdp_a44a": {
+   "status": "to-a-person",
+   "cites": 0,
+   "docs": []
+  },
+  "ukdp_sch1_apd": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "ukdp_ico_local": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "ukdp_ico_dpia": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/dpia-churn-model.pdf"
+   ]
+  },
+  "ukdp_ico_supply": {
+   "status": "evidenced",
+   "cites": 5,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "records/risk-register.csv",
+    "records/supplier-register.csv"
+   ]
+  },
+  "ukdp_ico_docs": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/data-protection-policy.pdf",
+    "records/ropa.csv"
+   ]
+  },
+  "ukdp_ico_breach": {
+   "status": "evidenced",
+   "cites": 5,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "records/incident-register.csv"
+   ]
+  },
+  "soc2_cc2_1": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  },
+  "soc2_cc3_2": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/ai-governance-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "records/hazard-and-workplace-risk-assessments.pdf",
+    "records/risk-register.csv"
+   ]
+  },
+  "soc2_cc4_1": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "audits/management-review-minutes-2026-q4.pdf"
+   ]
+  },
+  "soc2_cc5_3": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/document-control-procedure.pdf"
+   ]
+  },
+  "soc2_cc6_1": {
+   "status": "evidenced",
+   "cites": 7,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/access-control-procedure.pdf",
+    "records/dpia-churn-model.pdf",
+    "records/ropa.csv"
+   ]
+  },
+  "soc2_cc6_2": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "procedures/access-control-procedure.pdf"
+   ]
+  },
+  "soc2_cc6_3": {
+   "status": "evidenced",
+   "cites": 5,
+   "docs": [
+    "audits/internal-audit-report-2026-q3.pdf",
+    "procedures/access-control-procedure.pdf",
+    "records/access-review-2026-q3.csv",
+    "records/corrective-action-register.csv"
+   ]
+  },
+  "soc2_cc6_7": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "policies/information-security-policy.pdf"
+   ]
+  },
+  "soc2_cc7_2": {
+   "status": "to-a-person",
+   "cites": 0,
+   "docs": []
+  },
+  "soc2_cc7_3": {
+   "status": "evidenced",
+   "cites": 6,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/data-protection-policy.pdf",
+    "policies/information-security-policy.pdf",
+    "procedures/incident-response-procedure.pdf",
+    "records/incident-register.csv"
+   ]
+  },
+  "soc2_cc7_4": {
+   "status": "evidenced",
+   "cites": 3,
+   "docs": [
+    "policies/information-security-policy.pdf",
+    "procedures/incident-response-procedure.pdf"
+   ]
+  },
+  "soc2_cc8_1": {
+   "status": "evidenced",
+   "cites": 2,
+   "docs": [
+    "procedures/change-management-procedure.pdf"
+   ]
+  },
+  "soc2_cc9_2": {
+   "status": "evidenced",
+   "cites": 4,
+   "docs": [
+    "audits/management-review-minutes-2026-q4.pdf",
+    "policies/information-security-policy.pdf",
+    "records/risk-register.csv",
+    "records/supplier-register.csv"
+   ]
+  },
+  "soc2_c1_1": {
+   "status": "refused",
+   "cites": 0,
+   "docs": []
+  },
+  "soc2_c1_2": {
+   "status": "to-a-person",
+   "cites": 0,
+   "docs": []
+  },
+  "soc2_pi1_3": {
+   "status": "evidenced",
+   "cites": 1,
+   "docs": [
+    "records/model-card-churn-score-v3.pdf"
+   ]
+  }
+ },
+ "map": {
+  "iso-42001": {
+   "total": 12,
+   "evidenced": 11,
+   "refused": 1,
+   "toAPerson": 0,
+   "citations": 59
+  },
+  "iso-27001": {
+   "total": 18,
+   "evidenced": 15,
+   "refused": 2,
+   "toAPerson": 1,
+   "citations": 90
+  },
+  "iso-9001": {
+   "total": 12,
+   "evidenced": 9,
+   "refused": 1,
+   "toAPerson": 2,
+   "citations": 48
+  },
+  "iso-45001": {
+   "total": 11,
+   "evidenced": 6,
+   "refused": 5,
+   "toAPerson": 0,
+   "citations": 41
+  },
+  "uk-data-protection": {
+   "total": 17,
+   "evidenced": 15,
+   "refused": 1,
+   "toAPerson": 1,
+   "citations": 48
+  },
+  "soc2": {
+   "total": 16,
+   "evidenced": 13,
+   "refused": 1,
+   "toAPerson": 2,
+   "citations": 45
+  },
+  "total": {
+   "total": 86,
+   "evidenced": 69,
+   "refused": 11,
+   "toAPerson": 6,
+   "citations": 331
+  }
+ },
+ "hard": [
+  {
+   "file": "notes/who-did-what.txt",
+   "set": "iso-27001",
+   "row": "i27001_a8_15",
+   "found": false
+  },
+  {
+   "file": "notes/leavers-checklist.txt",
+   "set": "soc2",
+   "row": "soc2_cc6_3",
+   "found": false
+  },
+  {
+   "file": "notes/office-walkround.txt",
+   "set": "iso-45001",
+   "row": "i45001_c6_1_2",
+   "found": false
+  },
+  {
+   "file": "notes/monday-model-check.txt",
+   "set": "iso-42001",
+   "row": "i42001_c9_1",
+   "found": false
+  }
+ ],
+ "refusal": {
+  "row": "i27001_a8_12",
+  "ref": "Annex A 8.12",
+  "status": "refused"
+ },
+ "unnamed": [
+  "downloads/generic-compliance-templates.txt"
+ ],
+ "unread": 0,
+ "ownWords": {
+  "rescued": true
+ },
+ "pack": {
+  "format": "sovereign-compliance-pack/1",
+  "obligations": 18,
+  "decided": 3,
+  "acks": 2,
+  "files": 35,
+  "summary": {
+   "total": 18,
+   "evidenced": 15,
+   "refused": 2,
+   "toAPerson": 1,
+   "citations": 90
+  }
+ },
+ "receiptExport": {
+  "format": "defensible-receipt/1",
+  "entries": 36,
+  "head": true,
+  "bundleHash": true
+ },
+ "signoff": {
+  "signoffs": 6,
+  "action": "agree",
+  "reviewer": "A. Officer",
+  "chained": true,
+  "noted": true
+ },
+ "recheck": [
+  {
+   "ok": true,
+   "text": "the receipt chain is whole: every entry is chained to the one before it (42 entries)"
+  },
+  {
+   "ok": true,
+   "text": "the pack names this receipt and the brief it was run under"
+  },
+  {
+   "ok": true,
+   "text": "every citation reads back from the files, word for word (117 citations)"
+  },
+  {
+   "ok": true,
+   "text": "every obligation re-derives from the receipt: the same status and the same lines (18 obligations)"
+  },
+  {
+   "ok": true,
+   "text": "the summary counts the obligations as they are"
+  },
+  {
+   "ok": true,
+   "text": "every sign-off in the pack is on the receipt chain"
+  },
+  {
+   "ok": true,
+   "text": "every gap acknowledgement is chained from the receipt's head (2 acknowledgements)"
+  },
+  {
+   "ok": true,
+   "text": "an acknowledgement answers a gap, never an obligation that has evidence"
+  }
+ ],
+ "receiptCheck": {
+  "citations": 117,
+  "clean": true,
+  "checks": 8
+ },
+ "exportStatus": "The pack re-runs clean on this device: the chain is whole with 6 sign-offs and 2 gap acknowledgements, and every citation reads back from your files.",
+ "verifyAll": {
+  "regimes": 6,
+  "checks": 48,
+  "failed": 0,
+  "citations": 459
+ },
+ "requests": 89,
+ "offOrigin": [],
+ "bodyCalls": [],
+ "auditor": {
+  "checks": 10,
+  "failed": 0,
+  "verified": true,
+  "tamperCaught": true
+ },
+ "tamper": {
+  "failed": 2,
+  "names": [
+   "every obligation re-derives from the receipt: the same status and the same lines",
+   "the summary counts the obligations as they are"
+  ]
+ },
+ "mobile": {
+  "scroll": 390,
+  "width": 390
+ },
+ "problems": [],
+ "steps": [
+  {
+   "name": "the page loads with no script error",
+   "ok": true
+  },
+  {
+   "name": "the working console is the first interactive section (#console before #about)",
+   "ok": true
+  },
+  {
+   "name": "the map workflow is shown by default",
+   "ok": true
+  },
+  {
+   "name": "all six standards are offered, with every obligation shown and none withheld",
+   "ok": true
+  },
+  {
+   "name": "load the sample evidence",
+   "ok": true
+  },
+  {
+   "name": "the names field filled itself from the sample",
+   "ok": true
+  },
+  {
+   "name": "a mapping quotes the exact page and line (cite-or-refuse: the cite)",
+   "ok": true
+  },
+  {
+   "name": "an obligation no file carries is refused, not invented (cite-or-refuse: the refusal)",
+   "ok": true
+  },
+  {
+   "name": "a line that denies the obligation is sent to a person, not counted as evidence",
+   "ok": true
+  },
+  {
+   "name": "a scanned file is flagged for a person to open",
+   "ok": true
+  },
+  {
+   "name": "a generic template that names no organisation is not read as evidence",
+   "ok": true
+  },
+  {
+   "name": "the sample evidence is mapped for every standard",
+   "ok": true
+  },
+  {
+   "name": "the officer's own words rescue a record written in other words",
+   "ok": true
+  },
+  {
+   "name": "the sign-off line counts the officer's decisions",
+   "ok": true
+  },
+  {
+   "name": "export the evidence pack (a real pack file, with the decisions on it)",
+   "ok": true
+  },
+  {
+   "name": "export the re-runnable receipt (a real receipt file)",
+   "ok": true
+  },
+  {
+   "name": "export the audit report (a page an auditor can read and print)",
+   "ok": true
+  },
+  {
+   "name": "a reviewer signs off a mapping and it is chained onto the receipt",
+   "ok": true
+  },
+  {
+   "name": "a gap with no document is acknowledged on a chain from the receipt's head",
+   "ok": true
+  },
+  {
+   "name": "re-run the receipt in the tab: the chain is whole and every citation reads back",
+   "ok": true
+  },
+  {
+   "name": "every standard's pack re-runs clean against the files, with no citation invented",
+   "ok": true
+  },
+  {
+   "name": "S1 · zero off-origin calls during load, mapping, signing and export",
+   "ok": true
+  },
+  {
+   "name": "S1 · zero requests carried a body (nothing was uploaded)",
+   "ok": true
+  },
+  {
+   "name": "open the auditor's tab",
+   "ok": true
+  },
+  {
+   "name": "the auditor's tab re-runs the pack against the files: every check passes",
+   "ok": true
+  },
+  {
+   "name": "a pack altered after export fails a check in the auditor's tab",
+   "ok": true
+  },
+  {
+   "name": "the sample pack re-runs clean in the auditor's tab with one click",
+   "ok": true
+  },
+  {
+   "name": "the page fits a phone: no sideways scroll at 390 px",
+   "ok": true
+  }
+ ],
+ "passed": 28,
+ "total": 28,
+ "pass": true
+}

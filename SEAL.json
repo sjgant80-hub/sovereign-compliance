@@ -1,0 +1,10 @@
+{
+ "v": "sovereign-compliance-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/claims.mjs": "842827dcfeb18ccab1f60d9f84e318ace817f7111cbf7a75aa2509ae6978b843",
+  "src/evidence.mjs": "99e3476f973d901f77c0c2f14f7ca6b0e4e73327a2db10d9b4c8445f7a3b559e",
+  "kernels/matrix/matrix.mjs": "7d8a080a056bed93cf9797d958e1edb31666b0f3a4127ab06b0d5fad4451be0d",
+  "CLAIMS.md": "b669d8925f4d7938ebc7704f4527e0babe9de0596079e3edd30b1bd051412c18"
+ }
+}

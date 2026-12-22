@@ -106,8 +106,7 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
   <div class="wrap sc-wrap">
     <p class="kline reveal">The working console</p>
     <h2 class="claim reveal">Your records. Your machine. <b>Evidenced or refused.</b></h2>
-    <p class="sc-lead reveal">Choose a standard, load your own policies, logs and registers, and the gated kernel maps each obligation to the line that evidences it, here in the browser. Where no line does, it refuses.</p>
-    <p class="sc-lead reveal">You sign each mapping. Then export the evidence pack and a receipt an auditor can run again.</p>
+    <p class="sc-lead reveal">Choose a standard and load your own records. The gated kernel maps each obligation to the line that evidences it, or refuses. You sign, and an auditor can run it again.</p>
 
     <div class="sc-tabs reveal" role="tablist" aria-label="Choose a workflow">
       <button class="sc-tab" id="sc-tab-map" role="tab" aria-selected="true" type="button">Map my evidence</button>
@@ -132,9 +131,9 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
         </div>
         <div class="sc-box">
           <h3>3 · Your organisation</h3>
-          <label class="sc-note" for="sc-names">The names your records carry: your company, your systems. A file counts as your evidence only if it names one.</label>
+          <label class="sc-note" for="sc-names">Names your records carry (company, systems). A file counts only if it names one.</label>
           <input class="sc-in" id="sc-names" type="text" autocomplete="organization" placeholder="Acme Ltd, Acme, Atlas platform" aria-label="Your organisation and system names, separated by commas">
-          <label class="sc-note" for="sc-words">Your own words for an obligation (optional): one line each, the reference, a colon, then words.</label>
+          <label class="sc-note" for="sc-words">Your own words for an obligation (optional), one line each: reference, colon, words.</label>
           <textarea class="sc-words" id="sc-words" spellcheck="false" placeholder="8.15: running list of every sign-in; 9.2: audit pack" aria-label="Your own words for an obligation, one line each"></textarea>
           <p class="sc-note" id="sc-words-status"></p>
         </div>
@@ -145,7 +144,7 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
       <div id="sc-results"></div>
       <div class="sc-box" style="margin-top:1rem">
         <h3>4 · Sign off, then export</h3>
-        <p class="sc-note">You make every call: agree, send to a person, or overturn, on any obligation above. Each decision is chained onto the receipt under your name. A gap with no document is acknowledged on a chain from the receipt's head.</p>
+        <p class="sc-note">Each decision is chained onto the receipt under your name. A gap with no document is acknowledged on a chain from the receipt's head.</p>
         <p class="sc-note" id="sc-sign-status"></p>
         <div class="sc-row"><label class="sc-reviewer-lab">Reviewer <input id="sc-reviewer" type="text" placeholder="your name" autocomplete="name" aria-label="Reviewer name for sign-off"></label></div>
         <div class="sc-row">
@@ -156,13 +155,13 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
           <button class="btn ghost" id="sc-copy" type="button" disabled>Copy summary</button>
           <button class="btn ghost" id="sc-save" type="button" disabled>Save in this browser</button>
         </div>
-        <p class="sc-note" id="sc-export-status">The machine record is clock-free: the same files and words give the byte-identical receipt, so anyone holding your files can map again and compare.</p>
+        <p class="sc-note" id="sc-export-status">The machine record is clock-free: the same files and words give the byte-identical receipt.</p>
         <ul class="sc-checks" id="sc-check-list"></ul>
       </div>
     </div>
 
     <div class="sc-panel reveal" id="sc-panel-verify" role="tabpanel" aria-labelledby="sc-tab-verify" hidden>
-      <p class="sc-note">For the auditor. Load the evidence files you were given, then the evidence pack and the receipt. The page re-runs the chain, reads every citation back from the files, and re-derives every obligation from the receipt. Nothing is uploaded.</p>
+      <p class="sc-note">For the auditor: load the files, the pack and the receipt. The page re-runs the chain and every citation. Nothing is uploaded.</p>
       <div class="sc-grid">
         <div class="sc-box">
           <h3>The evidence files</h3>
@@ -206,8 +205,8 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
     <p class="kline reveal">Where it is weak, in the open</p>
     <h2 class="hl reveal"><span class="a">We show the reds.</span><br><span class="b">We don't hide them.</span></h2>
     <p class="reveal" id="redLine">Sealing now.</p>
-    <p class="reveal"><span class="tag gd">unfinished</span> The ISO standards are sold, not published. Each ISO row is paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
-    <p class="reveal"><span class="tag gd">unfinished</span> ISO 9001:2026 supersedes ISO 9001:2015. This build maps the 2015 clauses; the 2026 clause list becomes one more data file.</p>
+    <p class="reveal"><span class="tag gd">unfinished</span> ISO standards are sold, not published: each ISO row is paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
+    <p class="reveal"><span class="tag gd">unfinished</span> ISO 9001:2026 supersedes ISO 9001:2015. This build maps the 2015 clauses; 2026 becomes one more data file.</p>
   </div>
 </section>
 
@@ -230,12 +229,14 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
     <p class="kline reveal">How it works: why a cleverer model still cannot mark a control met without proof</p>
     <h2 class="claim reveal">Three separate authorities. <b>The intelligence never writes the verdict.</b></h2>
     <div class="sc-layers reveal">
-      <div class="sc-layer"><span class="tag cy">1 · proposes</span><b>Intelligence</b><p>Today the proposer matches the words of each standard's list in your records. A meaning layer, the-weave, is the next proposer. It can be clever and it can be wrong.</p></div>
-      <div class="sc-layer fire"><span class="tag gd">2 · verifies: the firewall</span><b>Evidence</b><p>The gated kernel checks that every citation exists, that the cited line holds the obligation's word and does not deny it, and refuses the unsupported.</p></div>
+      <div class="sc-layer"><span class="tag cy">1 · proposes</span><b>Intelligence</b><p>Today it matches each standard's words in your records; the-weave, a meaning layer, is next. It can be clever, and wrong.</p></div>
+      <div class="sc-layer fire"><span class="tag gd">2 · verifies: the firewall</span><b>Evidence</b><p>The gated kernel checks each citation exists, holds the obligation's word and does not deny it. It refuses the unsupported.</p></div>
       <div class="sc-layer"><span class="tag cy">3 · decides</span><b>Authority</b><p>The compliance officer signs the mapping or sends it to a person. The receipt records who decided.</p></div>
     </div>
-    <p class="reveal">Traced on one real file: a customer questionnaire in the sample says "We do not operate a SIEM". The proposer matched the words of the monitoring obligation.</p>
-    <p class="reveal">The kernel read the line and saw the denial. It cannot stand as evidence, so the obligation goes to a person instead of turning green.</p>
+    <details class="honest reveal"><summary>Traced on one real file</summary><div class="in">
+      <p>A customer questionnaire in the sample says "We do not operate a SIEM". The proposer matched the words of the monitoring obligation.</p>
+      <p>The kernel read the line and saw the denial. It cannot stand as evidence, so the obligation goes to a person instead of turning green.</p>
+    </div></details>
   </div>
 </section>
 
@@ -244,7 +245,7 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
     <p class="kline reveal">The standards it answers</p>
     <h2 class="claim reveal">Every obligation. The feature that answers it. <b>The proof you can check.</b></h2>
     <p class="lawline reveal" id="lawline">Sealing now.</p>
-    <p class="sc-lead reveal">Each row quotes its primary source: a clause number and title for ISO, a short fragment for SOC 2, the words of the law for the UK. A row whose citation fails that check is withheld from this page.</p>
+    <p class="sc-lead reveal">Each row quotes its primary source. A row whose citation fails that check is withheld.</p>
     <p class="sc-lead reveal">ISO standards are sold, not published. Those rows are paraphrased from the public clause structure; verbatim wording pending the licensed standard.</p>
     <div id="matrix">Sealing now.</div>
     <p class="sc-note reveal">Read back from the sources: <a href="data/cites.json">the verification record ↗</a> · <a href="data/regimes/index.json">the data ↗</a></p>
@@ -255,9 +256,8 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
   <div class="wrap">
     <p class="kline reveal">The case: every claim with its proof beside it</p>
     <h2 class="claim reveal">A cloud tool asks you to trust that it checked. <b>This one refuses to mark a control met without a real artifact.</b></h2>
-    <p class="reveal">Here a control reads as evidenced only where a line of your own record is quoted to its page and line. Where none is, it says so. <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.refusal">sealing now</a></p>
-    <p class="reveal">Re-run the whole evidence pack and the auditor gets the same answer from your files. Nothing in it rests on trusting us. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a></p>
-    <p class="reveal">It can miss records written in other words, and the red above says by how much. It cannot invent a line, and an auditor can read every citation back. <a class="chip" href="data/walk.json" data-bind="chip.mapped">sealing now</a> <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
+    <p class="reveal">A control reads as evidenced only where a line of your own record is quoted to its page and line. Where none is, it says so. <a class="chip" href="data/walk.json" data-bind="chip.refusal">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a></p>
+    <p class="reveal">Re-run the pack and the auditor gets the same answer from your files. It can miss records in other words, as the red says; it cannot invent a line. <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a></p>
 
     <details class="honest reveal"><summary>What an unprovable "we complied" costs, quoted from its source</summary><div class="in">
       <p>None of this is a forecast. Each line is a statute or a catalogue record, quoted from its source and checked against it.</p>
@@ -265,7 +265,7 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
     </div></details>
 
     <details class="honest reveal"><summary>What it does for each role, each with its proof</summary><div class="in">
-      <p><b>What it is.</b> One console over six standards. The compliance officer picks a standard and loads policies, registers and logs; the gated kernel maps each obligation to a quoted line or refuses; the officer signs; the pack and the receipt export to the officer's own machine.</p>
+      <p><b>What it is.</b> One console over six standards. The compliance officer picks a standard and loads policies, registers and logs; the gated kernel maps each obligation to a quoted line or refuses; the officer signs; the pack and the receipt export to the officer's own machine. <a class="chip" href="data/walk.json" data-bind="chip.mapped">sealing now</a></p>
       <p><b>The CISO.</b> Your evidence never leaves the perimeter: no upload, no processor, no vendor copy. The network record is the proof, and the kernel is the same bytes as the gated product. <a class="chip" href="data/walk.json" data-bind="chip.offorigin">sealing now</a> <a class="chip" href="kernels/defensible/VENDOR-HASHES.json" data-bind="chip.kernel">sealing now</a></p>
       <p><b>The DPO and compliance officer.</b> The receipt is the accountability record: every mapping, refusal and sign-off, chained, and re-runnable by anyone holding your files. <a class="chip" href="data/walk.json" data-bind="chip.receipt">sealing now</a> <a class="chip law" href="#law" data-bind="chip.law">sealing now</a></p>
       <p><b>The auditor.</b> You are handed a pack and a receipt, and you do not have to take the company's word. A second tab re-runs the chain and reads every citation back from the files. <a class="chip" href="data/walk.json" data-bind="chip.auditor">sealing now</a> <a class="chip" href="data/walk.json" data-bind="chip.cites">sealing now</a></p>
@@ -285,7 +285,7 @@ table.mx q{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;ma
     </div></details>
 
     <details class="honest reveal"><summary>How each standard was verified</summary><div class="in">
-      <p><b>ISO standards.</b> The clause number and title are read back from the contents pages of the standard's free preview, and the official ISO catalogue page is the cite. The wording of the requirements is not reproduced.</p>
+      <p><b>ISO standards.</b> The clause number and title are read back from the contents pages of the standard's free preview, and the official ISO catalogue page is the cite. The requirements' own wording stays in the licensed standard.</p>
       <p><b>UK law and the ICO.</b> The words are read back from legislation.gov.uk and ico.org.uk, article by article. The Data (Use and Access) Act 2025 replaced Article 44 with Article 44A, and the transfers row cites 44A.</p>
       <p><b>SOC 2.</b> A short fragment of each criterion is read back from the AICPA's own text, as the AICPA filed it with the U.S. SEC. A SOC 2 report is the CPA firm's, and none is claimed.</p>
       <p>Every row is checked against its source before it is shown. A row that fails is withheld. <a class="chip" href="data/cites.json" data-bind="chip.law">sealing now</a></p>

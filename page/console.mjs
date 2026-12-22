@@ -26,6 +26,7 @@ const SAY = {
 const PUBLIC = 'https://sjgant80-hub.github.io/sovereign-compliance/';
 
 const S = { sets: {}, order: [], cites: null, docs: [], bundle: null, runs: {}, decisions: {}, regime: '', filter: 'all', engine: null, vdocs: [], vjson: [], vlast: null };
+const take = (e) => { const files = [...e.target.files]; e.target.value = ''; return files; };
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const getBytes = async (p) => new Uint8Array(await (await fetch(p)).arrayBuffer());
 
@@ -146,7 +147,8 @@ function render() {
   signStatus();
   if (!run || !set) return;
   const s = run.summary, u = run.review.summary;
-  const unread = u.unreadPages || u.unreadFiles ? ` · <span class="fail">${u.unreadFiles} file${u.unreadFiles === 1 ? '' : 's'} and ${u.unreadPages} page${u.unreadPages === 1 ? '' : 's'} a person must open</span>` : '';
+  const parts = [u.unreadFiles && `${u.unreadFiles} file${u.unreadFiles === 1 ? '' : 's'}`, u.unreadPages && `${u.unreadPages} page${u.unreadPages === 1 ? '' : 's'}`].filter(Boolean);
+  const unread = parts.length ? ` · <span class="fail">${parts.join(' and ')} a person must open</span>` : '';
   const unnamed = run.unnamed.length ? ` · <span class="hint">${run.unnamed.length} file${run.unnamed.length === 1 ? '' : 's'} name none of your organisation's names, so ${run.unnamed.length === 1 ? 'it is' : 'they are'} not read as your evidence</span>` : '';
   const sum = $('sc-summary'); if (sum) sum.innerHTML = `<b>${s.total}</b> obligations mapped · <span class="pass">${s.evidenced} evidenced</span> · <span class="fail">${s.refused} refused</span> · ${s.toAPerson} for a person · ${s.citations} lines cited${unread}${unnamed}. Every line is quoted to its page and line, or refused.`;
   const keys = [['all', 'All', s.total], ['evidenced', 'Evidenced', s.evidenced], ['refused', 'Refused', s.refused], ['to-a-person', 'For a person', s.toAPerson]];
@@ -248,13 +250,25 @@ async function vAddJson(list) {
   for (const f of [...list]) { try { S.vjson.push({ name: f.name, json: JSON.parse(await f.text()) }); } catch { S.vjson.push({ name: f.name, json: null }); } }
   const el = $('sc-v-jsonlist'); if (el) el.innerHTML = S.vjson.map((j) => `<span class="sc-chip ${j.json ? 'read' : 'unread'}">${esc(j.name)}</span>`).join('');
 }
+// the files are matched to the pack by what is in them: the pack names each file by name and SHA-256, so a folder picked under another name,
+// or files picked without their folders, still line up. A file the pack names that was not loaded, or one loaded that the pack does not name, is a failed check.
+function matchByHash(docs, pack) {
+  const pool = new Map();
+  for (const f of (pack.bundle && pack.bundle.files) || []) pool.set(f.sha256, [...(pool.get(f.sha256) || []), f.name]);
+  const out = [], extra = [];
+  for (const d of docs) { const names = pool.get(d.sha256); if (names && names.length) out.push({ ...d, name: names.shift() }); else { out.push(d); extra.push(d.name); } }
+  return { docs: out, extra, missing: [...pool.values()].flat() };
+}
 function runVerify() {
   const out = $('sc-v-summary');
   const pack = (S.vjson.find((j) => j.json && j.json.format === E.FORMAT) || {}).json, receipt = (S.vjson.find((j) => j.json && j.json.format === 'defensible-receipt/1') || {}).json;
   if (!pack || !receipt) { if (out) out.innerHTML = '<span class="fail">Load the evidence pack and the receipt (two JSON files).</span>'; return null; }
   if (!S.vdocs.length) { if (out) out.innerHTML = '<span class="fail">Load the evidence files the pack was made from.</span>'; return null; }
-  const v = E.verifyPack(pack, receipt, buildBundle(S.vdocs));
-  S.vlast = { ok: v.ok, checks: v.checks.length, failed: v.checks.filter((c) => !c.ok).length };
+  const m = matchByHash(S.vdocs, pack), v = E.verifyPack(pack, receipt, buildBundle(m.docs));
+  v.checks.push({ name: 'every file the pack names is among the files you loaded', ok: m.missing.length === 0, ...(m.missing.length ? { detail: m.missing.slice(0, 4).join(', ') } : {}) });
+  v.checks.push({ name: 'no file you loaded is outside the pack', ok: m.extra.length === 0, ...(m.extra.length ? { detail: m.extra.slice(0, 4).join(', ') } : {}) });
+  v.ok = v.checks.every((x) => x.ok);
+  S.vlast = { ok: v.ok, checks: v.checks.length, failed: v.checks.filter((x) => !x.ok).length };
   showChecks('sc-v-out', v);
   if (out) out.innerHTML = v.ok ? `<span class="pass">The pack re-runs clean.</span> ${v.checks.length} checks passed: the chain is whole, every citation reads back from the files, and every obligation re-derives from the receipt.` : `<span class="fail">The pack does not re-run: ${S.vlast.failed} of ${v.checks.length} checks failed.</span>`;
   return v;
@@ -300,8 +314,8 @@ async function init() {
     drop.addEventListener('dragleave', () => drop.classList.remove('over'));
     drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); if (e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files); });
   }
-  if ($('sc-files')) $('sc-files').addEventListener('change', (e) => addFiles(e.target.files));
-  if ($('sc-folder')) $('sc-folder').addEventListener('change', (e) => addFiles(e.target.files));
+  if ($('sc-files')) $('sc-files').addEventListener('change', (e) => addFiles(take(e)));
+  if ($('sc-folder')) $('sc-folder').addEventListener('change', (e) => addFiles(take(e)));
   if ($('sc-regime')) $('sc-regime').addEventListener('change', (e) => { S.regime = e.target.value; showRegimeNote(); render(); setExportState(); });
   if ($('sc-map')) $('sc-map').addEventListener('click', runMap);
   if ($('sc-map-all')) $('sc-map-all').addEventListener('click', mapAll);
@@ -315,9 +329,9 @@ async function init() {
   if ($('sc-save')) $('sc-save').addEventListener('click', saveLocal);
   if ($('sc-tab-map')) $('sc-tab-map').addEventListener('click', () => showTab('map'));
   if ($('sc-tab-verify')) $('sc-tab-verify').addEventListener('click', () => showTab('verify'));
-  if ($('sc-v-files')) $('sc-v-files').addEventListener('change', (e) => vAddFiles(e.target.files));
-  if ($('sc-v-folder')) $('sc-v-folder').addEventListener('change', (e) => vAddFiles(e.target.files));
-  if ($('sc-v-json')) $('sc-v-json').addEventListener('change', (e) => vAddJson(e.target.files));
+  if ($('sc-v-files')) $('sc-v-files').addEventListener('change', (e) => vAddFiles(take(e)));
+  if ($('sc-v-folder')) $('sc-v-folder').addEventListener('change', (e) => vAddFiles(take(e)));
+  if ($('sc-v-json')) $('sc-v-json').addEventListener('change', (e) => vAddJson(take(e)));
   if ($('sc-v-run')) $('sc-v-run').addEventListener('click', runVerify);
   if ($('sc-v-sample')) $('sc-v-sample').addEventListener('click', vSample);
   if ($('sc-v-clear')) $('sc-v-clear').addEventListener('click', vClear);

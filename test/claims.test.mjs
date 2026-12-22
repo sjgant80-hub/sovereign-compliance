@@ -169,3 +169,15 @@ test('receipts: the page\'s numbers are counts of the run', () => {
   assert.equal(K.receipts(mut((r) => { delete r.s6.failed; })).some((x) => x.was === 'auditor checks'), false, 'a check count without its failures is not a receipt');
   assert.equal(K.receipts(mut((r) => { delete r.s6.checks; })).some((x) => x.was === 'auditor checks'), false);
 });
+
+test('a receipt needs both of its numbers: with either one missing it is not shown', () => {
+  const absent = (was, f) => assert.equal(K.receipts(mut(f)).some((x) => x.was === was), false, was);
+  for (const k of ['planted', 'found']) absent('planted records', (r) => { delete r.s4.plain[k]; });
+  for (const k of ['planted', 'refused']) absent('planted gaps', (r) => { delete r.s4.gaps[k]; });
+  for (const k of ['planted', 'found']) absent('in other words', (r) => { delete r.s5.hard[k]; });
+  for (const k of ['kernelFiles', 'kernelIdentical']) absent('byte-for-byte', (r) => { delete r.engine[k]; });
+  for (const k of ['numbers', 'sourced']) absent('sourced', (r) => { delete r.s3[k]; });
+  for (const k of ['shown', 'proven']) absent('obligations', (r) => { delete r.s9[k]; });
+  for (const k of ['checks', 'failed']) absent('auditor checks', (r) => { delete r.s6[k]; });
+  absent('off-origin', (r) => { delete r.s1.offOriginDataCalls; });
+});

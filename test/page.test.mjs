@@ -24,8 +24,9 @@ test('the page meets the house standard: the ship gate', () => {
 });
 
 test('nothing on the page is dead: every button is wired, every link on the page has somewhere to go', () => {
-  const template = read('page/template.html'), app = read('page/app.js'), ids = [...template.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
-  for (const m of template.matchAll(/<button[^>]*\sid="([^"]+)"/g)) assert.ok(app.includes(`$('${m[1]}').addEventListener('click'`), `the button #${m[1]} does nothing`);
+  // every button is wired in the baked page script (app.js) or in the working console's own module (console.mjs)
+  const template = read('page/template.html'), app = read('page/app.js'), consoleJs = read('page/console.mjs'), wired = `${app}\n${consoleJs}`, ids = [...template.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  for (const m of template.matchAll(/<button[^>]*\sid="([^"]+)"/g)) assert.ok(wired.includes(`$('${m[1]}').addEventListener('click'`), `the button #${m[1]} does nothing`);
   for (const m of template.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(m[1]), `a link goes to #${m[1]}, which is not on the page`);
   const visible = html.slice(html.indexOf('<body>'), html.indexOf('<script type="module">'));
   for (const m of visible.matchAll(/href="([^"#][^"]*)"/g)) if (!/^https?:/.test(m[1])) assert.ok(existsSync(new URL(m[1], root)), `a link goes to ${m[1]}, which is not in the repository`);

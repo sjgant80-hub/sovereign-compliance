@@ -11,7 +11,7 @@ function redLine() {
   const h = S.run && S.run.s5 && S.run.s5.hard;
   if (!h || !Number.isInteger(h.found) || !Number.isInteger(h.planted)) return SEALING;
   const ok = h.found * 2 >= h.planted;
-  return `<span class="tag ${ok ? 'cy' : 'rd'}">${ok ? 'pass' : 'open red'}</span> The proposer found ${h.found} of ${h.planted} planted records written in other words. It matches the words of each standard's list, not their meaning. The meaning layer proposes next, and the kernel will still cite the line or refuse.`;
+  return `<span class="tag ${ok ? 'cy' : 'rd'}">${ok ? 'pass' : 'open red'}</span> The proposer found ${h.found} of ${h.planted} planted records written in other words: it matches words, not meaning. A meaning layer proposes next; the kernel still cites or refuses.`;
 }
 function render() {
   S.verdicts = CLAIMS.verdicts(S.run);

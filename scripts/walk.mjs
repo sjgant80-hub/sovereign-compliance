@@ -43,6 +43,7 @@ try {
   await step('the names field filled itself from the sample', () => c.run('document.querySelector("#sc-names").value.length > 10'));
   await step('a mapping quotes the exact page and line (cite-or-refuse: the cite)', () => c.run('!!document.querySelector("#sc-results .sc-cite blockquote") && document.querySelector("#sc-results .sc-cite .sc-at").textContent.indexOf("line") >= 0'));
   await step('an obligation no file carries is refused, not invented (cite-or-refuse: the refusal)', () => c.run('[...document.querySelectorAll("#sc-results .sc-refused")].some((e) => /No evidence found/.test(e.textContent))'));
+  await c.run(pick('#sc-regime', 'iso-27001') + ' && (document.querySelector("#sc-map").click(), true)');
   await step('a line that denies the obligation is sent to a person, not counted as evidence', () => c.run('[...document.querySelectorAll("#sc-results .sc-find[data-status=\\"to-a-person\\"] .sc-doubt")].some((e) => /do not stand as evidence/.test(e.textContent))'));
   await step('a scanned file is flagged for a person to open', () => c.run('/a person must open/.test(document.querySelector("#sc-summary").textContent)'));
   await step('a generic template that names no organisation is not read as evidence', () => c.run('/name none of your organisation/.test(document.querySelector("#sc-summary").textContent)'));
@@ -117,14 +118,14 @@ try {
   await c.files('sc-v-json', [join(tmp, 'evidence-pack-iso-27001.json'), join(tmp, 'compliance-receipt-iso-27001.json')]);
   await c.until('document.querySelector("#sc-v-jsonlist").children.length >= 2 && /35 files/.test(document.querySelector("#sc-v-filelist").textContent)', 60);
   await c.click('sc-v-run');
-  await step('the auditor\'s tab re-runs the pack against the files: every check passes', async () => { if (!await c.until('/re-runs clean/.test(document.querySelector("#sc-v-summary").textContent)', 30)) return false; result.auditor = await c.run('({ checks: document.querySelectorAll("#sc-v-out li").length, failed: document.querySelectorAll("#sc-v-out li.no").length })'); return result.auditor.checks >= 7 && result.auditor.failed === 0; });
+  await step('the auditor\'s tab re-runs the pack against the files: every check passes', async () => { if (!await c.until('/re-runs clean/.test(document.querySelector("#sc-v-summary").textContent)', 30)) return await c.run('document.querySelector("#sc-v-summary").textContent + " | " + [...document.querySelectorAll("#sc-v-out li.no")].map((l) => l.textContent).join(" ; ")'); result.auditor = await c.run('({ checks: document.querySelectorAll("#sc-v-out li").length, failed: document.querySelectorAll("#sc-v-out li.no").length })'); return result.auditor.checks >= 7 && result.auditor.failed === 0; });
   result.auditor = result.auditor || { checks: 0, failed: 0 };
   await c.click('sc-v-clear');
   await c.files('sc-v-files', evidenceFiles);
   await c.files('sc-v-json', [join(tmp, 'altered', 'evidence-pack-iso-27001.json'), join(tmp, 'compliance-receipt-iso-27001.json')]);
   await c.until('document.querySelector("#sc-v-jsonlist").children.length >= 2 && /35 files/.test(document.querySelector("#sc-v-filelist").textContent)', 60);
   await c.click('sc-v-run');
-  await step('a pack altered after export fails a check in the auditor\'s tab', async () => { if (!await c.until('/does not re-run/.test(document.querySelector("#sc-v-summary").textContent)', 30)) return false; result.tamper = await c.run('({ failed: document.querySelectorAll("#sc-v-out li.no").length, names: [...document.querySelectorAll("#sc-v-out li.no")].map((l) => l.textContent.slice(0, 80)) })'); return result.tamper.failed >= 1; });
+  await step('a pack altered after export fails a check in the auditor\'s tab', async () => { if (!await c.until('/does not re-run/.test(document.querySelector("#sc-v-summary").textContent)', 30)) return await c.run('document.querySelector("#sc-v-summary").textContent'); result.tamper = await c.run('({ failed: document.querySelectorAll("#sc-v-out li.no").length, names: [...document.querySelectorAll("#sc-v-out li.no")].map((l) => l.textContent.slice(0, 80)) })'); return result.tamper.failed >= 1; });
   result.auditor.verified = steps.find((s) => s.name.startsWith('the auditor\'s tab re-runs')).ok;
   result.auditor.tamperCaught = steps.find((s) => s.name.startsWith('a pack altered')).ok;
   await c.click('sc-v-clear');
