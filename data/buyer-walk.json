@@ -1,0 +1,308 @@
+{
+ "url": "https://sjgant80-hub.github.io/sovereign-compliance/",
+ "at": "2026-12-22",
+ "uk": {
+  "n": 17,
+  "evidenced": 15,
+  "refused": 1,
+  "person": 1
+ },
+ "matrix": {
+  "groups": 8,
+  "rows": 86,
+  "bad": {
+   "noCite": 0,
+   "noQuote": 0,
+   "unproven": 0,
+   "notHttps": 0
+  },
+  "line": "86 obligations · 8 regimes · 86 proven on the record · 0 unbacked",
+  "iso": 4,
+  "isoFlagged": 4
+ },
+ "chips": [
+  {
+   "k": "chip.refusal",
+   "t": "refused live: Annex A 8.12",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.cites",
+   "t": "117 of 117 citations read back",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.auditor",
+   "t": "10 checks re-run in a second tab",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.mapped",
+   "t": "69 evidenced · 11 refused · 6 for a person",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.offorigin",
+   "t": "0 off-origin calls · 0 request bodies",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.kernel",
+   "t": "25 kernel files byte-identical",
+   "href": "kernels/defensible/VENDOR-HASHES.json"
+  },
+  {
+   "k": "chip.receipt",
+   "t": "36 chained entries · re-run clean",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.law",
+   "t": "86 of 86 obligations proven",
+   "href": "#law"
+  },
+  {
+   "k": "chip.auditor",
+   "t": "10 checks re-run in a second tab",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.cites",
+   "t": "117 of 117 citations read back",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.gate",
+   "t": "mutation gate 181/181",
+   "href": "data/gates.json"
+  },
+  {
+   "k": "chip.walk",
+   "t": "28/28 live checks pass",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.offorigin",
+   "t": "0 off-origin calls · 0 request bodies",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.receipt",
+   "t": "36 chained entries · re-run clean",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.kernel",
+   "t": "25 kernel files byte-identical",
+   "href": "kernels/defensible/VENDOR-HASHES.json"
+  },
+  {
+   "k": "chip.engine",
+   "t": "1 matrix engine file byte-identical",
+   "href": "kernels/matrix/VENDOR.json"
+  },
+  {
+   "k": "chip.law",
+   "t": "86 of 86 obligations proven",
+   "href": "data/cites.json"
+  },
+  {
+   "k": "chip.offorigin",
+   "t": "0 off-origin calls · 0 request bodies",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.receipt",
+   "t": "36 chained entries · re-run clean",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.offorigin",
+   "t": "0 off-origin calls · 0 request bodies",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.gate",
+   "t": "mutation gate 181/181",
+   "href": "data/gates.json"
+  },
+  {
+   "k": "chip.walk",
+   "t": "28/28 live checks pass",
+   "href": "data/walk.json"
+  },
+  {
+   "k": "chip.law",
+   "t": "86 of 86 obligations proven",
+   "href": "#law"
+  }
+ ],
+ "exposure": {
+  "n": 3,
+  "cited": 3
+ },
+ "links": [
+  "https://www.legislation.gov.uk/eur/2016/679/article/5",
+  "https://www.legislation.gov.uk/eur/2016/679/article/24",
+  "https://www.legislation.gov.uk/eur/2016/679/article/25",
+  "https://www.legislation.gov.uk/eur/2016/679/article/28",
+  "https://www.legislation.gov.uk/eur/2016/679/article/30",
+  "https://www.legislation.gov.uk/eur/2016/679/article/32",
+  "https://www.legislation.gov.uk/eur/2016/679/article/33",
+  "https://www.legislation.gov.uk/eur/2016/679/article/35",
+  "https://www.legislation.gov.uk/eur/2016/679/article/44A",
+  "https://www.legislation.gov.uk/ukpga/2018/12/schedule/1",
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/",
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/",
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/documentation/",
+  "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+  "https://www.iso.org/standard/42001",
+  "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec42001%7Bed1.0%7Den.pdf",
+  "https://www.iso.org/standard/27001",
+  "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27001%7Bed3.0%7Den.pdf",
+  "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiec27002%7Bed3.0%7Den.pdf",
+  "https://www.iso.org/standard/62085.html",
+  "https://www.intertekinform.com/preview/783432844555.pdf?sku=865365_saig_nsai_nsai_2058210",
+  "https://www.iso.org/standard/63787.html",
+  "https://www.intertekinform.com/preview/1286998501315.pdf",
+  "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+  "https://www.sec.gov/comments/s7-09-22/s70922-20128331-291060.pdf",
+  "https://shop.standards.ie/en-ie/standards/i-s-en-iso-9001-2015-865365_saig_nsai_nsai_2058210/",
+  "https://www.legislation.gov.uk/eur/2016/679/article/83",
+  "https://www.ai-nativesolutions.com/"
+ ],
+ "mobileOverflow": 0,
+ "gaps": [],
+ "notes": [
+  {
+   "who": "dpo",
+   "what": "the console explains itself at the top"
+  },
+  {
+   "who": "dpo",
+   "what": "12 obligations mapped on the first standard"
+  },
+  {
+   "who": "dpo",
+   "what": "every evidenced obligation is quoted to its document, page and line"
+  },
+  {
+   "who": "dpo",
+   "what": "1 obligation refused where no record carries it (no evidence found)"
+  },
+  {
+   "who": "dpo",
+   "what": "1 obligation sent to a person: the line denies it, so it cannot stand as evidence"
+  },
+  {
+   "who": "dpo",
+   "what": "the transfers obligation cites Article 44A, not the omitted Article 44"
+  },
+  {
+   "who": "dpo",
+   "what": "a signed mapping is chained onto the receipt, and the pack re-runs clean on the device"
+  },
+  {
+   "who": "dpo",
+   "what": "records that name another organisation are nobody's evidence: nothing is evidenced"
+  },
+  {
+   "who": "dpo",
+   "what": "the brochure addresses the DPO and compliance officer"
+  },
+  {
+   "who": "auditor",
+   "what": "the sample pack re-runs: 10 checks pass"
+  },
+  {
+   "who": "auditor",
+   "what": "8 regime groups, 86 obligations in the matrix"
+  },
+  {
+   "who": "auditor",
+   "what": "every row links to its primary source"
+  },
+  {
+   "who": "auditor",
+   "what": "every row quotes its source"
+  },
+  {
+   "who": "auditor",
+   "what": "every row shows a proof read from the record"
+  },
+  {
+   "who": "auditor",
+   "what": "summary: 86 obligations · 8 regimes · 86 proven on the record · 0 unbacked"
+  },
+  {
+   "who": "auditor",
+   "what": "every ISO regime is flagged: paraphrased from the public clause structure, verbatim wording pending the licensed standard"
+  },
+  {
+   "who": "auditor",
+   "what": "every ISO row quotes only a clause number and title"
+  },
+  {
+   "who": "auditor",
+   "what": "the page claims no certification"
+  },
+  {
+   "who": "auditor",
+   "what": "the page says plainly that no certificate is issued"
+  },
+  {
+   "who": "auditor",
+   "what": "the ISO 9001:2026 supersession is stated, with its source"
+  },
+  {
+   "who": "ciso",
+   "what": "no request carried the visitor's files off-origin"
+  },
+  {
+   "who": "ciso",
+   "what": "zero off-origin requests at all"
+  },
+  {
+   "who": "ciso",
+   "what": "no console errors"
+  },
+  {
+   "who": "ciso",
+   "what": "the page says the engine is byte-for-byte the gated product"
+  },
+  {
+   "who": "board",
+   "what": "23 proof chips, each filled from a record"
+  },
+  {
+   "who": "board",
+   "what": "every chip links to its record"
+  },
+  {
+   "who": "board",
+   "what": "3 real exposures, each quoted from its source"
+  },
+  {
+   "who": "board",
+   "what": "the case leads with the wedge"
+  },
+  {
+   "who": "board",
+   "what": "the open red is on the page: 0 of 4 records in other words found"
+  },
+  {
+   "who": "all",
+   "what": "10 explainers all have content"
+  },
+  {
+   "who": "all",
+   "what": "the contact button prepares an email (nothing sent from the page)"
+  },
+  {
+   "who": "all",
+   "what": "on a phone nothing pushes the page sideways"
+  }
+ ],
+ "offOrigin": 0,
+ "offData": 0
+}
