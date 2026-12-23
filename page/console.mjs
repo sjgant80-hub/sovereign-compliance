@@ -13,6 +13,7 @@ import { makeReceipt } from '../kernels/defensible/src/receipt.mjs';
 import { sha256, hex } from '../kernels/defensible/vendor/light/sha256.mjs';
 import M from '../kernels/matrix/matrix.mjs';
 import E from '../src/evidence.mjs';
+import { mountRecord } from '../kernels/store/record/panel.mjs';
 import { reportHTML } from './report.mjs';
 
 const $ = (id) => document.getElementById(id);
@@ -164,6 +165,7 @@ function onSign(e) {
   const id = sel.getAttribute('data-row'), d = (S.decisions[S.regime] = S.decisions[S.regime] || {});
   if (!sel.value) delete d[id]; else d[id] = { action: sel.value };
   signStatus();
+  if (S.record) S.record.refresh();
 }
 function signStatus() {
   const el = $('sc-sign-status'); if (!el) return;
@@ -194,6 +196,7 @@ function download(name, text, type) {
 function setExportState() {
   const on = !!S.runs[S.regime];
   for (const id of ['sc-export-pack', 'sc-export-report', 'sc-export-receipt', 'sc-copy', 'sc-verify', 'sc-save']) { const el = $(id); if (el) el.disabled = !on; }
+  if (S.record) S.record.refresh();
 }
 function exportStatus(msg, bad) { const el = $('sc-export-status'); if (el) el.innerHTML = bad ? `<span class="fail">${esc(msg)}</span>` : `<span class="pass">${esc(msg)}</span>`; }
 const signedNote = (f) => `${f.signed ? ` with ${f.signed} sign-off${f.signed === 1 ? '' : 's'}` : ''}${f.acks.length ? `${f.signed ? ' and ' : ' with '}${f.acks.length} gap acknowledgement${f.acks.length === 1 ? '' : 's'}` : ''}`;
@@ -229,6 +232,15 @@ function saveLocal() {
   const run = S.runs[S.regime]; if (!run) return;
   try { localStorage.setItem('sovereign-compliance:last', JSON.stringify({ at: Date.now(), regime: S.regime, organisation: run.org.name, summary: run.summary })); exportStatus('Saved a record of this mapping in this browser only.'); } catch { exportStatus('This browser would not save locally.', true); }
 }
+
+// ---- the shared record: every cited line that stands, for every standard mapped, unless the officer overturned it or sent it to a person ----
+const pageText = (doc, page) => { const d = S.bundle && S.bundle.docs.find((x) => x.id === doc), p = d && d.pages[page - 1]; return p ? p.lines.join('\n') : ''; };
+function provedLines() {
+  return Object.values(S.runs).flatMap((run) => run.results
+    .filter((r) => r.status === 'evidenced' && !['overturn', 'defer'].includes(((S.decisions[run.id] || {})[r.id] || {}).action))
+    .flatMap((r) => r.cites.map((c) => ({ product: 'Sovereign Compliance', about: `${run.org.name}: ${E.shortTitle(run.set)} ${r.ref} ${r.title}`, says: 'is evidenced by the line', quote: c.text, source: pageText(c.doc, c.page), where: `${c.name}, page ${c.page}` }))));
+}
+const loadedPages = () => (S.bundle ? S.bundle.docs : []).flatMap((d) => d.pages.map((p) => ({ where: `${d.name}, page ${p.n}`, text: p.lines.join('\n') })));
 
 // ---- the sample: the records of a made-up organisation, so a cold visitor sees evidenced, refused and for-a-person answers at once ----
 async function loadSample() {
@@ -341,6 +353,7 @@ async function init() {
   if ($('sc-reviewer')) $('sc-reviewer').addEventListener('input', signStatus);
   if ($('sc-words')) $('sc-words').addEventListener('input', () => { clearTimeout(S.t); S.t = setTimeout(() => currentSet() && readWords(currentSet()), 300); });
   await loadRegimes();
+  S.record = mountRecord({ el: $('sc-record'), product: 'Sovereign Compliance', lines: provedLines, pages: loadedPages, owner: () => readOrg().name });
   renderFileList('sc-filelist', S.docs); renderFileList('sc-v-filelist', S.vdocs); setExportState(); signStatus();
   window.__console = { S, mapRegime, mapAll, runMap, loadSample, showTab, finalFor, runVerify, vSample, verify: async (id) => { const f = await finalFor(id); if (!f) return null; const v = E.verifyPack(f.pack, f.receipt, S.bundle); return { ok: v.ok, checks: v.checks.length, failed: v.checks.filter((x) => !x.ok).length, citations: Number(((v.checks.find((x) => x.name.startsWith('every citation')) || {}).detail || '0').split(' ')[0]) }; }, results: () => Object.fromEntries(Object.entries(S.runs).map(([id, r]) => [id, { summary: r.summary, results: r.results, docs: r.review.findings.map((f) => ({ name: f.name, call: f.call, issues: f.issues })), unnamed: r.unnamed, receiptSummary: r.review.summary }])) };
   window.__consoleReady = true;

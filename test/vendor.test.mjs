@@ -22,3 +22,10 @@ test('the compliance matrix engine is the bytes its record pins, and the bytes s
   assert.equal(sha('kernels/matrix/matrix.mjs'), rec.sha256);
   assert.equal(rec.sha256, '7d8a080a056bed93cf9797d958e1edb31666b0f3a4127ab06b0d5fad4451be0d', 'the hash sovereign-law\'s SEAL.json records for src/matrix.mjs');
 });
+test('the shared record is the bytes its record pins', () => {
+  const rec = JSON.parse(readFileSync(new URL('../kernels/store/VENDOR.json', import.meta.url), 'utf8'));
+  assert.equal(rec.source, 'sjgant80-hub/assertion-store');
+  assert.equal(rec.commit, '2438284ce3e614d9b8819c38c59ff3fc7ce3ac63');
+  assert.equal(Object.keys(rec.files).length, 7);
+  for (const [f, h] of Object.entries(rec.files)) assert.equal(sha(`kernels/store/${f}`), h, `${f} is not the vendored file`);
+});

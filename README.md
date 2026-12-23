@@ -15,6 +15,8 @@ export to their own machine, and an auditor re-runs the pack in a second tab aga
 The working tool is the first screen. Below it, one click away: the **compliance matrix** (obligation → the feature that
 answers it → the proof you can check) and the **proof-backed case** (every claim with its record beside it).
 
+**Keep what you proved.** Save the proved lines to one record per client or company, shared by Sovereign Compliance and Sovereign Law in your own browser. Look a line up later, check it against the files again, download it or delete it. The record is `kernels/store/`, byte for byte from [assertion-store](https://github.com/sjgant80-hub/assertion-store).
+
 ## The engine is imported, not rebuilt
 
 - The **cite-or-refuse kernel** (docdec PDF reader, review seam, hash-chained receipt, reviewer `sign()`) is vendored
