@@ -12,6 +12,7 @@ export const GATED = [
   ['genome/cell.mjs', ['test/page.test.mjs']],
 ];
 export const NOTHING_TO_MUTATE = {
+  'kernels/keep/**': 'what a review may put into the shared record, byte for byte from defensible-review at its pinned commit (kernels/keep/VERIFY-VENDOR.mjs); gated there',
   'kernels/store/**': 'the shared record, byte for byte from assertion-store at its pinned commit (kernels/store/VERIFY-VENDOR.mjs); its rules (record/record.mjs) and the seam kernels are gated there',
   'kernels/defensible/**': 'the cite-or-refuse kernel, byte for byte from defensible-review at its pinned commit (kernels/defensible/VERIFY-VENDOR.mjs); gated in defensible-review',
   'genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs': "the estate genome's hook template, byte for byte; gated in estate-genome",

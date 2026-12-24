@@ -14,6 +14,7 @@ import { sha256, hex } from '../kernels/defensible/vendor/light/sha256.mjs';
 import M from '../kernels/matrix/matrix.mjs';
 import E from '../src/evidence.mjs';
 import { mountRecord } from '../kernels/store/record/panel.mjs';
+import { matterFor, pagesOf } from '../kernels/keep/keep.mjs';
 import { reportHTML } from './report.mjs';
 
 const $ = (id) => document.getElementById(id);
@@ -26,7 +27,7 @@ const SAY = {
 };
 const PUBLIC = 'https://sjgant80-hub.github.io/sovereign-compliance/';
 
-const S = { sets: {}, order: [], cites: null, docs: [], bundle: null, runs: {}, decisions: {}, regime: '', filter: 'all', engine: null, vdocs: [], vjson: [], vlast: null };
+const S = { sets: {}, order: [], cites: null, docs: [], sample: false, sampleName: '', bundle: null, runs: {}, decisions: {}, regime: '', filter: 'all', engine: null, vdocs: [], vjson: [], vlast: null };
 const take = (e) => { const files = [...e.target.files]; e.target.value = ''; return files; };
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const getBytes = async (p) => new Uint8Array(await (await fetch(p)).arrayBuffer());
@@ -95,14 +96,17 @@ async function readFiles(fileList) {
 async function addFiles(fileList) {
   const files = [...fileList].filter((f) => f && f.name);
   if (!files.length) return;
+  if (S.sample) resetFiles();   // a company's own files are never read beside the made-up ones
   say(`Reading ${files.length} file${files.length === 1 ? '' : 's'} on this device…`);
   S.docs.push(...await readFiles(files));
   S.bundle = buildBundle(S.docs); S.runs = {}; S.decisions = {};
   renderFileList('sc-filelist', S.docs); render(); say(''); setExportState();
 }
 function resetFiles() {
-  S.docs = []; S.bundle = null; S.runs = {}; S.decisions = {};
+  if (S.sample && readOrg().name === S.sampleName) { $('sc-names').value = ''; $('sc-words').value = ''; }   // nor under the made-up company's name
+  S.docs = []; S.sample = false; S.bundle = null; S.runs = {}; S.decisions = {};
   renderFileList('sc-filelist', S.docs); render(); setExportState();
+  if (S.record) S.record.fresh();   // a name typed for the last company's record is not kept for the next one's files
 }
 function say(msg, bad) { const el = $('sc-summary'); if (el && msg !== undefined) el.innerHTML = msg ? (bad ? `<span class="fail">${esc(msg)}</span>` : `<span class="hint">${esc(msg)}</span>`) : ''; }
 
@@ -240,16 +244,15 @@ function provedLines() {
     .filter((r) => r.status === 'evidenced' && !['overturn', 'defer'].includes(((S.decisions[run.id] || {})[r.id] || {}).action))
     .flatMap((r) => r.cites.map((c) => ({ product: 'Sovereign Compliance', about: `${run.org.name}: ${E.shortTitle(run.set)} ${r.ref} ${r.title}`, says: 'is evidenced by the line', quote: c.text, source: pageText(c.doc, c.page), where: `${c.name}, page ${c.page}` }))));
 }
-const loadedPages = () => (S.bundle ? S.bundle.docs : []).flatMap((d) => d.pages.map((p) => ({ where: `${d.name}, page ${p.n}`, text: p.lines.join('\n') })));
 
 // ---- the sample: the records of a made-up organisation, so a cold visitor sees evidenced, refused and for-a-person answers at once ----
 async function loadSample() {
   try {
     say('Loading the sample evidence on this device…');
     const man = await (await fetch('sample/manifest.json')).json(), org = await (await fetch('sample/org.json')).json();
-    S.docs = []; S.runs = {}; S.decisions = {};
+    resetFiles();
     for (const rel of man.files) { try { S.docs.push(readDoc(rel, await getBytes('sample/evidence/' + rel))); } catch { /* skip */ } }
-    S.bundle = buildBundle(S.docs);
+    S.bundle = buildBundle(S.docs); S.sample = true; S.sampleName = org.name;
     if ($('sc-names')) $('sc-names').value = [org.name, ...org.identifiers].join(', ');
     if ($('sc-words')) $('sc-words').value = org.words || '';
     renderFileList('sc-filelist', S.docs); runMap();
@@ -353,7 +356,7 @@ async function init() {
   if ($('sc-reviewer')) $('sc-reviewer').addEventListener('input', signStatus);
   if ($('sc-words')) $('sc-words').addEventListener('input', () => { clearTimeout(S.t); S.t = setTimeout(() => currentSet() && readWords(currentSet()), 300); });
   await loadRegimes();
-  S.record = mountRecord({ el: $('sc-record'), product: 'Sovereign Compliance', lines: provedLines, pages: loadedPages, owner: () => readOrg().name });
+  S.record = mountRecord({ el: $('sc-record'), product: 'Sovereign Compliance', lines: provedLines, pages: () => pagesOf(S.bundle), owner: () => matterFor(readOrg().name, S.sampleName, S.sample) });
   renderFileList('sc-filelist', S.docs); renderFileList('sc-v-filelist', S.vdocs); setExportState(); signStatus();
   window.__console = { S, mapRegime, mapAll, runMap, loadSample, showTab, finalFor, runVerify, vSample, verify: async (id) => { const f = await finalFor(id); if (!f) return null; const v = E.verifyPack(f.pack, f.receipt, S.bundle); return { ok: v.ok, checks: v.checks.length, failed: v.checks.filter((x) => !x.ok).length, citations: Number(((v.checks.find((x) => x.name.startsWith('every citation')) || {}).detail || '0').split(' ')[0]) }; }, results: () => Object.fromEntries(Object.entries(S.runs).map(([id, r]) => [id, { summary: r.summary, results: r.results, docs: r.review.findings.map((f) => ({ name: f.name, call: f.call, issues: f.issues })), unnamed: r.unnamed, receiptSummary: r.review.summary }])) };
   window.__consoleReady = true;
