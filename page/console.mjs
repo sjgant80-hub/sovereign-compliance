@@ -27,7 +27,7 @@ const SAY = {
 };
 const PUBLIC = 'https://sjgant80-hub.github.io/sovereign-compliance/';
 
-const S = { sets: {}, order: [], cites: null, docs: [], sample: false, sampleName: '', bundle: null, runs: {}, decisions: {}, regime: '', filter: 'all', engine: null, vdocs: [], vjson: [], vlast: null };
+const S = { sets: {}, order: [], cites: null, docs: [], shut: [], sample: false, sampleName: '', bundle: null, runs: {}, decisions: {}, regime: '', filter: 'all', engine: null, vdocs: [], vshut: [], vjson: [], vlast: null };
 const take = (e) => { const files = [...e.target.files]; e.target.value = ''; return files; };
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const getBytes = async (p) => new Uint8Array(await (await fetch(p)).arrayBuffer());
@@ -79,32 +79,35 @@ function readWords(set) {
 }
 
 // ---- files ----
-function renderFileList(listId, docs) {
+// a file held by another program, or not fully on this computer yet, cannot be opened by the page: it is named, never dropped in silence
+const notOpened = (names) => (names.length ? `Not opened, so not read: ${names.join(', ')}. Close ${names.length === 1 ? 'it' : 'them'} in other programs, or finish the download, then add ${names.length === 1 ? 'it' : 'them'} again.` : '');
+function renderFileList(listId, docs, shut = []) {
   const el = $(listId); if (!el) return;
-  if (!docs.length) { el.innerHTML = '<span class="hint">No files chosen yet.</span>'; return; }
+  const not = shut.length ? `<p class="fail">${esc(notOpened(shut))}</p>` : '';
+  if (!docs.length) { el.innerHTML = not || '<span class="hint">No files chosen yet.</span>'; return; }
   const read = docs.filter((d) => d.state === 'read').length, part = docs.filter((d) => d.state === 'partial').length, un = docs.filter((d) => d.state === 'unread').length;
   el.innerHTML = `<b>${docs.length}</b> file${docs.length === 1 ? '' : 's'} read on this device · ${read} read, ${part} part-read, ${un} a person must open` +
-    `<div class="sc-chips">${docs.slice(0, 40).map((d) => `<span class="sc-chip ${d.state}">${esc((d.name || '').split('/').pop())}</span>`).join('')}${docs.length > 40 ? `<span class="sc-chip">+${docs.length - 40} more</span>` : ''}</div>`;
+    `<div class="sc-chips">${docs.slice(0, 40).map((d) => `<span class="sc-chip ${d.state}">${esc((d.name || '').split('/').pop())}</span>`).join('')}${docs.length > 40 ? `<span class="sc-chip">+${docs.length - 40} more</span>` : ''}</div>` + not;
 }
-async function readFiles(fileList) {
-  const out = [];
+/** readFiles(list, docs, shut) → adds each file to docs, or its name to shut when it cannot be opened; one that opens at a second try leaves shut */
+async function readFiles(fileList, docs, shut) {
   for (const f of [...fileList].filter((x) => x && x.name)) {
-    try { out.push(readDoc(f.webkitRelativePath || f.name, new Uint8Array(await f.arrayBuffer()))); } catch { /* a file that cannot be read is not added; nothing is uploaded to find out */ }
+    const name = f.webkitRelativePath || f.name, was = shut.indexOf(name);
+    try { docs.push(readDoc(name, new Uint8Array(await f.arrayBuffer()))); if (was >= 0) shut.splice(was, 1); } catch { if (was < 0) shut.push(name); }
   }
-  return out;
 }
 async function addFiles(fileList) {
   const files = [...fileList].filter((f) => f && f.name);
   if (!files.length) return;
   if (S.sample) resetFiles();   // a company's own files are never read beside the made-up ones
   say(`Reading ${files.length} file${files.length === 1 ? '' : 's'} on this device…`);
-  S.docs.push(...await readFiles(files));
-  S.bundle = buildBundle(S.docs); S.runs = {}; S.decisions = {};
-  renderFileList('sc-filelist', S.docs); render(); say(''); setExportState();
+  await readFiles(files, S.docs, S.shut);
+  S.bundle = S.docs.length ? buildBundle(S.docs) : null; S.runs = {}; S.decisions = {};
+  renderFileList('sc-filelist', S.docs, S.shut); render(); say(''); setExportState();
 }
 function resetFiles() {
   if (S.sample && readOrg().name === S.sampleName) { $('sc-names').value = ''; $('sc-words').value = ''; }   // nor under the made-up company's name
-  S.docs = []; S.sample = false; S.bundle = null; S.runs = {}; S.decisions = {};
+  S.docs = []; S.shut = []; S.sample = false; S.bundle = null; S.runs = {}; S.decisions = {};
   renderFileList('sc-filelist', S.docs); render(); setExportState();
   if (S.record) S.record.fresh();   // a name typed for the last company's record is not kept for the next one's files
 }
@@ -260,7 +263,7 @@ async function loadSample() {
 }
 
 // ---- the auditor: the files, the pack and the receipt in; every check, out ----
-async function vAddFiles(list) { S.vdocs.push(...await readFiles(list)); renderFileList('sc-v-filelist', S.vdocs); }
+async function vAddFiles(list) { await readFiles(list, S.vdocs, S.vshut); renderFileList('sc-v-filelist', S.vdocs, S.vshut); }
 async function vAddJson(list) {
   for (const f of [...list]) { try { S.vjson.push({ name: f.name, json: JSON.parse(await f.text()) }); } catch { S.vjson.push({ name: f.name, json: null }); } }
   const el = $('sc-v-jsonlist'); if (el) el.innerHTML = S.vjson.map((j) => `<span class="sc-chip ${j.json ? 'read' : 'unread'}">${esc(j.name)}</span>`).join('');
@@ -288,7 +291,7 @@ function runVerify() {
   if (out) out.innerHTML = v.ok ? `<span class="pass">The pack re-runs clean.</span> ${v.checks.length} checks passed: the chain is whole, every citation reads back from the files, and every obligation re-derives from the receipt.` : `<span class="fail">The pack does not re-run: ${S.vlast.failed} of ${v.checks.length} checks failed.</span>`;
   return v;
 }
-function vClear() { S.vdocs = []; S.vjson = []; S.vlast = null; renderFileList('sc-v-filelist', S.vdocs); const j = $('sc-v-jsonlist'); if (j) j.innerHTML = ''; for (const id of ['sc-v-summary', 'sc-v-out']) { const el = $(id); if (el) el.innerHTML = ''; } }
+function vClear() { S.vdocs = []; S.vshut = []; S.vjson = []; S.vlast = null; renderFileList('sc-v-filelist', S.vdocs); const j = $('sc-v-jsonlist'); if (j) j.innerHTML = ''; for (const id of ['sc-v-summary', 'sc-v-out']) { const el = $(id); if (el) el.innerHTML = ''; } }
 async function vSample() {
   try {
     const man = await (await fetch('sample/manifest.json')).json();
