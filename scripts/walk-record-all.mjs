@@ -16,9 +16,11 @@ const P = [
   ['privilege', 'privilege', async () => { await press('useLit'); await c.until('window.__build.S.info && window.__build.S.info.read === window.__build.S.info.items && !document.getElementById("bAsk").disabled', 120); await c.type('q', 'What interest runs on unpaid sums?'); await press('bAsk'); }],
 ];
 const tally = {}, seen = [];
+// privilege opens itself once more on a first visit, so that its readers can run: the page that counts is the second one
+const there = async (path) => { for (let i = 0; i < 100; i++) { try { if (await c.run(`!!(${path === 'privilege' ? "self.crossOriginIsolated && document.readyState === 'complete' && " : ''}document.getElementById('rec-owner'))`)) return; } catch { /* between the two */ } await sleep(300); } };
 try {
   for (const [path, name, sample] of P) {
-    await c.goto(`${BASE}${path}/`); await c.until("document.getElementById('rec-owner')", 30);
+    await c.goto(`${BASE}${path}/`); await there(path);
     if (seen.length) await step(`${name}: the record is offered by name, and a line each earlier product proved is found here, quoted`, async () => {
       if (!await c.until(`document.getElementById('rec-owner').value === '${WHO}' && !document.getElementById('rec-have').hidden`, 15)) return `the only record here did not open by itself: "${await c.run("document.getElementById('rec-owner').value")}"`;
       const have = await text('rec-out'); for (const [p, k] of Object.entries(tally)) if (!have.includes(`${k} from ${p}`)) return have;
