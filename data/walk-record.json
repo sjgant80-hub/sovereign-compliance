@@ -1,0 +1,152 @@
+{
+ "url": "https://sjgant80-hub.github.io/",
+ "at": "2026-12-24T00:44:46.992Z",
+ "passed": 36,
+ "of": 36,
+ "steps": [
+  {
+   "name": "compliance: the panel is there and offers nothing to save yet",
+   "ok": true
+  },
+  {
+   "name": "compliance: the sample maps",
+   "ok": true
+  },
+  {
+   "name": "it suggests whose record it is, and counts the proved lines",
+   "ok": true
+  },
+  {
+   "name": "overturning an obligation takes its lines out of the offer",
+   "ok": true
+  },
+  {
+   "name": "save: 59 lines for \"Northwind Analytics Ltd\", while the browser is still asking whether to keep them",
+   "ok": true
+  },
+  {
+   "name": "saving again adds nothing",
+   "ok": true
+  },
+  {
+   "name": "until the browser agrees, the box says to take a copy; it was asked once",
+   "ok": true
+  },
+  {
+   "name": "look up \"governance policy\": the line comes back, quoted",
+   "ok": true
+  },
+  {
+   "name": "look up something never proved: it says so",
+   "ok": true
+  },
+  {
+   "name": "compliance: a company's own files replace the made-up ones, under nobody's name",
+   "ok": true
+  },
+  {
+   "name": "compliance: a file that cannot be opened is named, and the others stay read",
+   "ok": true
+  },
+  {
+   "name": "compliance: the record opens under the name they give",
+   "ok": true
+  },
+  {
+   "name": "compliance: a name typed for one company is not kept when the sample comes in",
+   "ok": true
+  },
+  {
+   "name": "compliance: a late look at the last company's record never comes up over the next files",
+   "ok": true
+  },
+  {
+   "name": "compliance: a delete asked for on one record never falls on another",
+   "ok": true
+  },
+  {
+   "name": "law: the same record is offered by name, with the compliance lines in it",
+   "ok": true
+  },
+  {
+   "name": "law: it finds what compliance proved",
+   "ok": true
+  },
+  {
+   "name": "law: the sample reviews",
+   "ok": true
+  },
+  {
+   "name": "law: no privileged document is offered",
+   "ok": true
+  },
+  {
+   "name": "law: the sample opens its own matter's record, not the name typed before it came in",
+   "ok": true
+  },
+  {
+   "name": "law: under the company's name, its lines join the same record",
+   "ok": true
+  },
+  {
+   "name": "the record now holds lines from both products, and none from a privileged document",
+   "ok": true
+  },
+  {
+   "name": "download the record",
+   "ok": true
+  },
+  {
+   "name": "law: a person's own files replace the made-up ones, and the sample's brief still on the page opens nobody's record",
+   "ok": true
+  },
+  {
+   "name": "law: a file that cannot be opened is named, and the others stay read",
+   "ok": true
+  },
+  {
+   "name": "law: with no matter named, the proved lines wait for a name",
+   "ok": true
+  },
+  {
+   "name": "law: the matter named in the brief is the record it opens",
+   "ok": true
+  },
+  {
+   "name": "check against a changed file (corrective-action-register.csv): its lines stop being answers",
+   "ok": true
+  },
+  {
+   "name": "delete asks twice, then the record is gone",
+   "ok": true
+  },
+  {
+   "name": "load the downloaded file: every line waits to be checked, none is an answer yet",
+   "ok": true
+  },
+  {
+   "name": "once the browser agrees to keep it, the box says so",
+   "ok": true
+  },
+  {
+   "name": "with the real files loaded, checking makes them answers again",
+   "ok": true
+  },
+  {
+   "name": "a record file someone altered is refused",
+   "ok": true
+  },
+  {
+   "name": "no script error on any page",
+   "ok": true
+  },
+  {
+   "name": "nothing left the page: 327 requests, all to this address, all reads",
+   "ok": true
+  },
+  {
+   "name": "on a phone nothing runs off the side",
+   "ok": true
+  }
+ ]
+}
