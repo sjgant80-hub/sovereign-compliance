@@ -1,7 +1,7 @@
 {
  "url": "https://sjgant80-hub.github.io/sovereign-compliance/",
  "origin": "https://sjgant80-hub.github.io",
- "at": "2026-12-22",
+ "at": "2026-12-25",
  "regimes": [
   {
    "id": "iso-42001",
@@ -35,7 +35,7 @@
   }
  ],
  "files": 35,
- "mapMs": 605,
+ "mapMs": 239,
  "rows": {
   "i42001_c4_3": {
    "status": "evidenced",
@@ -961,7 +961,7 @@
   "failed": 0,
   "citations": 459
  },
- "requests": 90,
+ "requests": 106,
  "offOrigin": [],
  "bodyCalls": [],
  "auditor": {

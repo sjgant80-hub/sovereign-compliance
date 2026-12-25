@@ -1,7 +1,9 @@
 {
  "note": "Every substantive number the page AUTHORS, and where it comes from. Numbers the engine renders (the compliance matrix, the exposure list, the proof chips) are sourced by construction: a verified primary citation or a recorded artifact, checked by S9. S3 (scripts/sources.mjs) asserts that no authored number is outside this table, and that there are no invented logos or testimonials.",
  "sourced": {
-  "44": "UK GDPR Article 44 was omitted on 5 February 2026 by the Data (Use and Access) Act 2025 and replaced by Article 44A: read back from legislation.gov.uk article/44A in data/cites.json (row ukdp_a44a)"
+  "44": "UK GDPR Article 44 was omitted on 5 February 2026 by the Data (Use and Access) Act 2025 and replaced by Article 44A: read back from legislation.gov.uk article/44A in data/cites.json (row ukdp_a44a)",
+  "152": "the two readers' whole download, in megabytes: the bytes of the files they fetch, each pinned in the shared question box (kernels/store/coordinator/readers.js), add up to it (test/page.test.mjs adds them up)",
+  "5,000": "the most lines the shared record holds: its own limit (kernels/store/record/record.mjs, LIMIT.entries)"
  },
  "structural": {
   "note": "UI ordinals and claim numbers (S1-S9), counts of on-page elements, the crystal's faces, and the designations and editions of the named standards (ISO/IEC 42001:2023, ISO/IEC 27001:2022, ISO 9001:2015 and 2026, ISO 45001:2018, SOC 2): names and years, not statistics",

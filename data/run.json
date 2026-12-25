@@ -1,6 +1,6 @@
 {
  "format": "sovereign-compliance-run/1",
- "at": "2026-12-22",
+ "at": "2026-12-25",
  "live": "https://sjgant80-hub.github.io/sovereign-compliance/",
  "s1": {
   "toolLoaded": true,
@@ -111,6 +111,6 @@
    "toAPerson": 6,
    "citations": 331
   },
-  "mapMs": 605
+  "mapMs": 239
  }
 }
