@@ -14,6 +14,7 @@ import { sha256, hex } from '../kernels/defensible/vendor/light/sha256.mjs';
 import M from '../kernels/matrix/matrix.mjs';
 import E from '../src/evidence.mjs';
 import { mountRecord } from '../kernels/store/record/panel.mjs';
+import { bound } from '../kernels/store/page/lock.mjs';
 import { matterFor, pagesOf } from '../kernels/keep/keep.mjs';
 import { reportHTML } from './report.mjs';
 
@@ -354,12 +355,13 @@ async function init() {
   if ($('sc-v-sample')) $('sc-v-sample').addEventListener('click', vSample);
   if ($('sc-v-clear')) $('sc-v-clear').addEventListener('click', vClear);
   if ($('c-send')) $('c-send').addEventListener('click', prepareEmail);
+  if ($('sc-contact')) $('sc-contact').addEventListener('submit', (e) => e.preventDefault());
   if ($('sc-results')) $('sc-results').addEventListener('change', onSign);
   if ($('sc-filter')) $('sc-filter').addEventListener('click', (e) => { const b = e.target.closest ? e.target.closest('button[data-f]') : null; if (b) { S.filter = b.getAttribute('data-f'); render(); } });
   if ($('sc-reviewer')) $('sc-reviewer').addEventListener('input', signStatus);
   if ($('sc-words')) $('sc-words').addEventListener('input', () => { clearTimeout(S.t); S.t = setTimeout(() => currentSet() && readWords(currentSet()), 300); });
   await loadRegimes();
-  S.record = mountRecord({ el: $('sc-record'), product: 'Sovereign Compliance', lines: provedLines, pages: () => pagesOf(S.bundle), readers: { start: () => new Worker(new URL('../kernels/store/coordinator/readers.js', import.meta.url), { type: 'module' }) }, owner: () => matterFor(readOrg().name, S.sampleName, S.sample) });
+  S.record = mountRecord({ el: $('sc-record'), product: 'Sovereign Compliance', lines: provedLines, pages: () => pagesOf(S.bundle), readers: { start: () => bound(new URL('../kernels/store/coordinator/readers.js', import.meta.url)) }, owner: () => matterFor(readOrg().name, S.sampleName, S.sample) });
   renderFileList('sc-filelist', S.docs); renderFileList('sc-v-filelist', S.vdocs); setExportState(); signStatus();
   window.__console = { S, mapRegime, mapAll, runMap, loadSample, showTab, finalFor, runVerify, vSample, verify: async (id) => { const f = await finalFor(id); if (!f) return null; const v = E.verifyPack(f.pack, f.receipt, S.bundle); return { ok: v.ok, checks: v.checks.length, failed: v.checks.filter((x) => !x.ok).length, citations: Number(((v.checks.find((x) => x.name.startsWith('every citation')) || {}).detail || '0').split(' ')[0]) }; }, results: () => Object.fromEntries(Object.entries(S.runs).map(([id, r]) => [id, { summary: r.summary, results: r.results, docs: r.review.findings.map((f) => ({ name: f.name, call: f.call, issues: f.issues })), unnamed: r.unnamed, receiptSummary: r.review.summary }])) };
   window.__consoleReady = true;
