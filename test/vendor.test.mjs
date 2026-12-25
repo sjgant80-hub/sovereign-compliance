@@ -25,7 +25,7 @@ test('the compliance matrix engine is the bytes its record pins, and the bytes s
 test('the shared record is the bytes its record pins', () => {
   const rec = JSON.parse(readFileSync(new URL('../kernels/store/VENDOR.json', import.meta.url), 'utf8'));
   assert.equal(rec.source, 'sjgant80-hub/assertion-store');
-  assert.equal(rec.commit, 'a95fefbd6dfce69233db14f6f8999733b2795ce3');
+  assert.equal(rec.commit, '890dd17a0bcf6824014fa72b093fc49484e43398');
   assert.equal(Object.keys(rec.files).length, 16);
   for (const [f, h] of Object.entries(rec.files)) assert.equal(sha(`kernels/store/${f}`), h, `${f} is not the vendored file`);
 });
